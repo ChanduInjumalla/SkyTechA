@@ -190,22 +190,17 @@ export default function DesignCatalogPage({ catalog }: Props) {
         </div>
       </section>
 
-      {/* 3. Top Trending Designs Carousel Ribbon (Soft Blush / Rose Livspace Style) */}
+      {/* 3. Top Trending Designs Carousel Ribbon */}
       <section className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 pb-8">
-        <div className="bg-[#FFF5F5] border border-[#FDE8E8] rounded-2xl p-5 sm:p-7 shadow-xs">
+        <div className="bg-[#F6F5F2] border border-[#E5E4DF] rounded-2xl p-5 sm:p-7">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
-            <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-[#E23744] flex items-center justify-center text-white shadow-xs shrink-0">
-                <Flame className="w-5 h-5 animate-pulse" />
-              </div>
-              <div>
-                <h2 className="text-lg sm:text-xl font-display font-bold text-[#1F1F1F]">
-                  {catalog.trendingHeadline}
-                </h2>
-                <p className="text-xs text-[#757575]">
-                  {catalog.trendingSubheadline}
-                </p>
-              </div>
+            <div>
+              <h2 className="text-lg sm:text-xl font-display font-bold text-[#111317]">
+                {catalog.trendingHeadline}
+              </h2>
+              <p className="text-xs text-[#434750] mt-0.5">
+                {catalog.trendingSubheadline}
+              </p>
             </div>
 
             {/* Desktop / Mobile Prev-Next Scroll Arrows */}
@@ -329,7 +324,7 @@ export default function DesignCatalogPage({ catalog }: Props) {
                 {/* Standard Design Card */}
                 <div className="group bg-white rounded-xl overflow-hidden border border-gray-200 shadow-xs hover:shadow-lg transition-all duration-300 flex flex-col justify-between">
                   {/* Photo Container */}
-                  <div className="relative aspect-[4/3] bg-gray-100 overflow-hidden">
+                  <div className="relative aspect-[4/3] bg-gray-100 overflow-hidden rounded-t-xl">
                     <img
                       src={design.image}
                       alt={design.title}
