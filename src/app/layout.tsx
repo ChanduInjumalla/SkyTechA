@@ -33,10 +33,31 @@ const fontMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "SKY TECH WINDOWS | Precision Aluminium, uPVC & Architectural Systems Hyderabad",
+  title: "SkyTech Aluminium | Precision Aluminium, uPVC & Architectural Systems Hyderabad",
   description:
     "Leading architectural systems in Hyderabad. Aluminium Domal windows, slim profile doors, 16x45 telescopic partitions, structural glazing, ACP/HPL cladding and turnkey interior execution.",
   metadataBase: new URL("https://skytechwindows.com"),
+  icons: {
+    icon: [
+      { url: "/icon.png", type: "image/png" },
+    ],
+    apple: [
+      { url: "/apple-icon.png", type: "image/png" },
+    ],
+  },
+  openGraph: {
+    title: "SkyTech Aluminium | Precision Aluminium & Architectural Systems",
+    description:
+      "Bespoke aluminium windows, ventilators, doors, structural glazing, and turnkey architectural interiors in Hyderabad.",
+    images: [
+      {
+        url: "/images/logo/skytech-logo-dark.jpg",
+        width: 1200,
+        height: 800,
+        alt: "SkyTech Aluminium Logo",
+      },
+    ],
+  },
   keywords: [
     "aluminium windows Hyderabad",
     "Domal aluminium windows",

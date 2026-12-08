@@ -7,7 +7,7 @@ import {
   Mail,
   ArrowRight,
 } from "lucide-react";
-import { BrandBadge } from "@/components/ui/BrandLogo";
+import { BrandLogoDark } from "@/components/ui/BrandLogo";
 
 export default function Footer() {
   const currentYear = 2026;
@@ -21,15 +21,7 @@ export default function Footer() {
           {/* Brand & Exact NAP Column */}
           <div className="lg:col-span-2 space-y-4">
             <Link href="/" className="inline-flex items-center gap-3 group">
-              <BrandBadge size="md" />
-              <div>
-                <span className="font-display font-extrabold text-xl tracking-tight text-white block leading-tight">
-                  SkyTech <span className="text-[#C82333]">Aluminium</span>
-                </span>
-                <p className="text-xs text-gray-400 mt-0.5 font-medium">
-                  Aluminium • uPVC • Glass • Cladding • Interior Execution
-                </p>
-              </div>
+              <BrandLogoDark className="h-14 w-auto" />
             </Link>
 
             <p className="text-xs text-gray-400 leading-relaxed max-w-sm">
