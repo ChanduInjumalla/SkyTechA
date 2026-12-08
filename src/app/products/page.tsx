@@ -55,6 +55,25 @@ export default function ProductsPage() {
             </Link>
           ))}
         </div>
+
+        {/* Interior & Window Integration Banner */}
+        <div className="mt-10 rounded-xl border border-[#E5E4DF] bg-[#F6F5F2] p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+          <div className="max-w-2xl">
+            <h2 className="font-display font-bold text-xl text-[#111317]">
+              Windows &amp; Interior Space Integration
+            </h2>
+            <p className="mt-1.5 text-xs sm:text-sm text-[#434750]">
+              Explore how our aluminium windows, ventilators, doors, and blinds pair with living rooms, kitchens, bedrooms, and balconies.
+            </p>
+          </div>
+          <Link
+            href="/products/interior-glazing"
+            className="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-[#111317] hover:bg-black text-white text-xs font-semibold shrink-0 self-start sm:self-auto transition-colors"
+          >
+            <span>Explore Room-by-Room Guide</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
       </section>
     </div>
   );

@@ -347,13 +347,6 @@ export default function DesignCatalogPage({ catalog }: Props) {
                         }`}
                       />
                     </button>
-
-                    {/* Optional Price Badge */}
-                    {design.priceEstimate && (
-                      <div className="absolute bottom-2.5 left-2.5 bg-black/75 backdrop-blur-xs text-white text-[11px] font-medium px-2.5 py-0.5 rounded-full">
-                        Est. {design.priceEstimate}
-                      </div>
-                    )}
                   </div>
 
                   {/* Card Content */}
