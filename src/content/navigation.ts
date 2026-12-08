@@ -83,52 +83,57 @@ export interface OfferingCard {
 
 export const EXPLORE_OFFERINGS: OfferingCard[] = [
   {
-    title: "Modular Interiors",
-    subtitle: "Kitchens, wardrobes and storage",
-    href: "/modular-kitchens",
-    image: "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=240&q=80",
+    title: "Windows",
+    subtitle: "Sliding, Corner, Casement & Fixed Systems",
+    href: "/products/windows",
+    image: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=320&q=80",
   },
   {
-    title: "Full Home Interiors",
-    subtitle: "End-to-end home interiors",
-    href: "/interior-designing",
-    image: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=240&q=80",
+    title: "Ventilators",
+    subtitle: "Oxygen Series Exhaust & Louver Systems",
+    href: "/products/ventilators",
+    image: "https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=320&q=80",
   },
   {
-    title: "Luxury interiors",
-    subtitle: "Homes that redefine elegance",
-    href: "/architectural-designing",
-    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=240&q=80",
+    title: "Doors",
+    subtitle: "Urban, Vogue & Finesse Aluminium Doors",
+    href: "/products/doors",
+    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=320&q=80",
   },
   {
-    title: "Value Interiors",
-    subtitle: "Quality interiors at affordable prices",
-    href: "/execution-works",
-    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=240&q=80",
+    title: "Features",
+    subtitle: "Louvers, Grills, Railings & Blinds",
+    href: "/products/features",
+    image: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=320&q=80",
   },
 ];
 
 export const KITCHEN_OFFERINGS = {
   main: [
-    { title: "Know Your Kitchen", href: "/modular-kitchens" },
-    { title: "Kitchen Price Estimate", href: "/contact-us" },
+    { title: "Sliding Windows", href: "/products/windows/sliding" },
+    { title: "Corner Windows", href: "/products/windows/corner" },
   ],
   components: [
-    { title: "Cabinets", href: "/modular-kitchens" },
-    { title: "Handles", href: "/modular-kitchens" },
-    { title: "Finishes", href: "/modular-kitchens" },
+    { title: "Tilt & Turn Windows", href: "/products/windows/tilt-and-turn" },
+    { title: "Vertical Slide Windows", href: "/products/windows/vertical-slide" },
+    { title: "Casement Windows", href: "/products/windows/casement" },
+    { title: "Top Hung Windows", href: "/products/windows/top-hung" },
+    { title: "Fixed Windows", href: "/products/windows/fixed" },
+    { title: "Sliding & Folding", href: "/products/windows/sliding-and-folding" },
   ],
 };
 
 export const WARDROBE_OFFERINGS = {
   main: [
-    { title: "Know Your Wardrobe", href: "/aluminium-wardrobes" },
-    { title: "Wardrobe Price Estimate", href: "/contact-us" },
+    { title: "Aluminium Doors", href: "/products/doors" },
+    { title: "12mm Glass Partitions", href: "/12mm-glass-partitions" },
   ],
   components: [
-    { title: "Cabinets", href: "/aluminium-wardrobes" },
-    { title: "Handles", href: "/aluminium-wardrobes" },
-    { title: "Finishes", href: "/aluminium-wardrobes" },
+    { title: "Structural Glazing", href: "/structural-glazing" },
+    { title: "Glass Railings", href: "/products/features/railings" },
+    { title: "Movable Louvers", href: "/products/features/movable-louvers" },
+    { title: "Skylights", href: "/products/features/skylights" },
+    { title: "Invisible Grills", href: "/products/features/invisible-grills" },
   ],
 };
 

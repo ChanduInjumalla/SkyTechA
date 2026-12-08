@@ -493,44 +493,36 @@ export default function Header() {
                         </div>
                       </div>
 
-                      {/* Middle: Kitchen */}
+                      {/* Middle: Windows & Glazing */}
                       <div className="w-[215px]">
                         <div className="text-[11px] font-bold text-gray-400 uppercase tracking-wider mb-4 h-4 flex items-center">
-                          Kitchen
+                          Windows &amp; Glazing
                         </div>
                         <div className="space-y-3">
-                          <Link
-                            href="/modular-kitchens"
-                            onClick={() => {
-                              setActiveDropdown(null);
-                              setActiveTier2Dropdown(null);
-                            }}
-                            className="block text-[13px] font-medium text-gray-800 hover:text-[#E23744] whitespace-nowrap transition-colors"
-                          >
-                            Know Your Kitchen
-                          </Link>
-
-                          <Link
-                            href="/#estimate-calculator"
-                            onClick={() => {
-                              setActiveDropdown(null);
-                              setActiveTier2Dropdown(null);
-                            }}
-                            className="block text-[13px] font-medium text-gray-800 hover:text-[#E23744] whitespace-nowrap transition-colors"
-                          >
-                            Kitchen Price Calculator
-                          </Link>
+                          {KITCHEN_OFFERINGS.main.map((item, idx) => (
+                            <Link
+                              key={idx}
+                              href={item.href}
+                              onClick={() => {
+                                setActiveDropdown(null);
+                                setActiveTier2Dropdown(null);
+                              }}
+                              className="block text-[13px] font-medium text-gray-800 hover:text-[#C82333] whitespace-nowrap transition-colors"
+                            >
+                              {item.title}
+                            </Link>
+                          ))}
 
                           <div>
                             <button
                               type="button"
                               onClick={() => setKitchenComponentsOpen(!kitchenComponentsOpen)}
                               className={`w-full flex items-center justify-between text-[13px] font-medium transition-colors group cursor-pointer ${
-                                kitchenComponentsOpen ? "text-[#E23744]" : "text-gray-800 hover:text-[#E23744]"
+                                kitchenComponentsOpen ? "text-[#C82333]" : "text-gray-800 hover:text-[#C82333]"
                               }`}
                               aria-expanded={kitchenComponentsOpen}
                             >
-                              <span className="whitespace-nowrap">Kitchen Components</span>
+                              <span className="whitespace-nowrap">All Window Systems</span>
                               <span className="text-sm font-semibold ml-2 select-none">
                                 {kitchenComponentsOpen ? "—" : "+"}
                               </span>
@@ -558,33 +550,25 @@ export default function Header() {
                         </div>
                       </div>
 
-                      {/* Right: Wardrobe */}
+                      {/* Right: Doors & Glass */}
                       <div className="w-[215px]">
                         <div className="text-[11px] font-bold text-gray-400 uppercase tracking-wider mb-4 h-4 flex items-center">
-                          Wardrobe
+                          Doors &amp; Glass
                         </div>
                         <div className="space-y-3">
-                          <Link
-                            href="/aluminium-wardrobes"
-                            onClick={() => {
-                              setActiveDropdown(null);
-                              setActiveTier2Dropdown(null);
-                            }}
-                            className="block text-[13px] font-medium text-gray-800 hover:text-[#E23744] whitespace-nowrap transition-colors"
-                          >
-                            Know Your Wardrobe
-                          </Link>
-
-                          <Link
-                            href="/#estimate-calculator"
-                            onClick={() => {
-                              setActiveDropdown(null);
-                              setActiveTier2Dropdown(null);
-                            }}
-                            className="block text-[13px] font-medium text-gray-800 hover:text-[#E23744] whitespace-nowrap transition-colors"
-                          >
-                            Wardrobe Price Calculator
-                          </Link>
+                          {WARDROBE_OFFERINGS.main.map((item, idx) => (
+                            <Link
+                              key={idx}
+                              href={item.href}
+                              onClick={() => {
+                                setActiveDropdown(null);
+                                setActiveTier2Dropdown(null);
+                              }}
+                              className="block text-[13px] font-medium text-gray-800 hover:text-[#C82333] whitespace-nowrap transition-colors"
+                            >
+                              {item.title}
+                            </Link>
+                          ))}
 
                           <div>
                             <button
@@ -595,7 +579,7 @@ export default function Header() {
                               }`}
                               aria-expanded={wardrobeComponentsOpen}
                             >
-                              <span className="whitespace-nowrap">Wardrobe Components</span>
+                              <span className="whitespace-nowrap">Glass &amp; Features</span>
                               <span className="text-sm font-semibold ml-2 select-none">
                                 {wardrobeComponentsOpen ? "—" : "+"}
                               </span>
