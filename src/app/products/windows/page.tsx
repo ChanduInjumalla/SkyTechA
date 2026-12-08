@@ -30,9 +30,9 @@ export default function WindowsCategoryPage() {
               <Link
                 key={sub.slug}
                 href={`/products/windows/${sub.slug}`}
-                className="group flex flex-col bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-xs hover:shadow-[0_14px_34px_rgba(0,0,0,0.09)] hover:-translate-y-1.5 hover:border-[#E23744]/40 transition-all duration-300"
+                className="group flex flex-col bg-white rounded-xl border border-[#E5E4DF] overflow-hidden shadow-xs hover:shadow-[0_14px_34px_rgba(0,0,0,0.08)] hover:-translate-y-1 hover:border-[#111317]/25 transition-all duration-300"
               >
-                <div className="relative aspect-[4/3] bg-[#F4F5F7] overflow-hidden">
+                <div className="relative aspect-[4/3] bg-[#F4F5F8] overflow-hidden">
                   <img
                     src={sub.cardImage}
                     alt={`SkyTech Aluminium ${sub.name}`}
@@ -43,15 +43,15 @@ export default function WindowsCategoryPage() {
 
                 <div className="p-5 flex-1 flex flex-col justify-between gap-4">
                   <div>
-                    <h3 className="font-display font-bold text-lg text-[#1F1F1F] group-hover:text-[#E23744] transition-colors">
+                    <h3 className="font-display font-bold text-lg text-[#111317]">
                       {sub.name}
                     </h3>
-                    <p className="mt-1.5 text-xs text-[#555555] leading-relaxed line-clamp-3">
+                    <p className="mt-1.5 text-xs text-[#434750] leading-relaxed line-clamp-3">
                       {sub.shortDescription}
                     </p>
                   </div>
 
-                  <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#E23744] group-hover:gap-2.5 transition-all">
+                  <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#111317] group-hover:gap-2.5 transition-all">
                     <span>Explore Products</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </span>

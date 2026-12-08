@@ -64,8 +64,8 @@ export default function ProductModelCard({ model, onOpenPdf }: ProductModelCardP
               <p className="text-[11px] font-bold uppercase tracking-wider text-[#E23744]">
                 {model.modelCode}
               </p>
-              <h3 className="font-display font-bold text-base sm:text-lg text-[#1F1F1F] mt-0.5 leading-snug">
-                <Link href={modelUrl} className="hover:text-[#E23744] transition-colors">
+              <h3 className="font-display font-bold text-base sm:text-lg text-[#111317] mt-0.5 leading-snug">
+                <Link href={modelUrl} className="hover:underline">
                   {model.name}
                 </Link>
               </h3>

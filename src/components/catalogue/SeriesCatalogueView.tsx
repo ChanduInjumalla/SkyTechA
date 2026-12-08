@@ -40,7 +40,6 @@ export default function SeriesCatalogueView({
         >
           {seriesList.map((series) => {
             const isActive = series.slug === activeSeries;
-            const count = models.filter((m) => m.seriesSlug === series.slug).length;
             return (
               <button
                 key={series.slug}
@@ -48,20 +47,13 @@ export default function SeriesCatalogueView({
                 role="tab"
                 aria-selected={isActive}
                 onClick={() => setActiveSeries(series.slug)}
-                className={`px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C82333] ${
+                className={`px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#111317] ${
                   isActive
                     ? "bg-[#111317] text-white border border-[#111317] shadow-sm"
                     : "bg-white text-[#434750] border border-[#E5E4DF] hover:border-[#111317] hover:text-[#111317]"
                 }`}
               >
                 <span>{series.name}</span>
-                <span
-                  className={`ml-2 px-1.5 py-0.5 rounded-full text-[10px] ${
-                    isActive ? "bg-white/20 text-white" : "bg-gray-100 text-gray-600"
-                  }`}
-                >
-                  {count}
-                </span>
               </button>
             );
           })}
@@ -70,21 +62,16 @@ export default function SeriesCatalogueView({
 
       {/* Active Series Header */}
       {currentSeries && (
-        <div className="mb-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-          <div>
-            <p className="text-xs font-bold uppercase tracking-wider text-[#E23744]">
-              {currentSeries.tagline}
-            </p>
-            <h2 className="font-display font-bold text-2xl sm:text-3xl text-[#1F1F1F] mt-1">
-              {currentSeries.name}
-            </h2>
-            <p className="text-sm text-[#555555] mt-1.5 max-w-2xl">
-              {currentSeries.description}
-            </p>
-          </div>
-          <span className="text-xs font-semibold text-[#4A4A4A] bg-[#F4F5F7] px-3.5 py-1.5 rounded-full border border-gray-200 self-start sm:self-auto">
-            Showing {filteredModels.length} {filteredModels.length === 1 ? "model" : "models"}
-          </span>
+        <div className="mb-8">
+          <p className="text-xs font-bold uppercase tracking-wider text-[#C82333]">
+            {currentSeries.tagline}
+          </p>
+          <h2 className="font-display font-bold text-2xl sm:text-3xl text-[#111317] mt-1">
+            {currentSeries.name}
+          </h2>
+          <p className="text-sm text-[#434750] mt-1.5 max-w-2xl">
+            {currentSeries.description}
+          </p>
         </div>
       )}
 

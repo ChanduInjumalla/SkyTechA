@@ -27,9 +27,9 @@ export default function ProductsPage() {
             <Link
               key={category.slug}
               href={category.href}
-              className="group flex flex-col bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-xs hover:shadow-[0_14px_34px_rgba(0,0,0,0.09)] hover:-translate-y-1.5 hover:border-[#E23744]/40 transition-all duration-300"
+              className="group flex flex-col bg-white rounded-xl border border-[#E5E4DF] overflow-hidden shadow-xs hover:shadow-[0_14px_34px_rgba(0,0,0,0.08)] hover:-translate-y-1 hover:border-[#111317]/25 transition-all duration-300"
             >
-              <div className="relative aspect-[4/3] bg-[#F4F5F7] overflow-hidden">
+              <div className="relative aspect-[4/3] bg-[#F4F5F8] overflow-hidden">
                 <img
                   src={category.cardImage}
                   alt={`SkyTech Aluminium ${category.name}`}
@@ -39,15 +39,15 @@ export default function ProductsPage() {
 
               <div className="p-5 flex-1 flex flex-col justify-between gap-4">
                 <div>
-                  <h2 className="font-display font-bold text-xl text-[#1F1F1F] group-hover:text-[#E23744] transition-colors">
+                  <h2 className="font-display font-bold text-xl text-[#111317]">
                     {category.name}
                   </h2>
-                  <p className="mt-2 text-xs sm:text-sm text-[#555555] leading-relaxed">
+                  <p className="mt-2 text-xs sm:text-sm text-[#434750] leading-relaxed">
                     {category.description}
                   </p>
                 </div>
 
-                <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#E23744] group-hover:bg-[#C92531] text-white text-xs font-semibold self-start transition-colors">
+                <span className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#111317] group-hover:bg-black text-white text-xs font-semibold self-start transition-colors">
                   <span>Know More</span>
                   <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
                 </span>
