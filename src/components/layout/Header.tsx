@@ -17,6 +17,7 @@ import {
   MAIN_CATEGORIES,
   WINDOW_SUBCATEGORIES,
 } from "@/content/catalogue";
+import { PRISM_CATEGORIES } from "@/content/prismCatalog";
 import MobileDrawer from "@/components/layout/MobileDrawer";
 import Button from "@/components/ui/Button";
 import { BrandBadge } from "@/components/ui/BrandLogo";
@@ -126,39 +127,45 @@ export default function Header() {
 
                 {activeDropdown === "products" && (
                   <div
-                    className="absolute top-full left-0 mt-2 w-[560px] bg-white rounded-2xl shadow-[0_16px_48px_rgba(0,0,0,0.12)] border border-gray-100 p-5 z-[60]"
+                    className="absolute top-full left-0 mt-2 w-[780px] bg-white rounded-2xl shadow-[0_16px_48px_rgba(0,0,0,0.12)] border border-gray-100 p-5 z-[60]"
                     onMouseEnter={() => handleMouseEnter("products")}
                     onMouseLeave={handleMouseLeave}
                   >
-                    <div className="grid grid-cols-2 gap-6">
+                    <div className="grid grid-cols-3 gap-6">
                       <div>
-                        <p className="px-2.5 pb-1.5 text-[11px] font-bold uppercase tracking-wider text-[#E23744]">
-                          Key Categories
+                        <p className="px-2.5 pb-1.5 text-[11px] font-bold uppercase tracking-wider text-[#C82333]">
+                          Architectural Systems
                         </p>
                         <div className="space-y-1">
                           <Link
                             href="/products"
                             onClick={() => setActiveDropdown(null)}
-                            className="block px-2.5 py-1.5 rounded-md text-[13px] font-semibold text-[#1F1F1F] hover:text-[#E23744] hover:bg-[#FDF2F3] transition-colors"
+                            className="block px-2.5 py-1.5 rounded-md text-[13px] font-semibold text-[#111317] hover:bg-[#F6F5F2] transition-colors"
                           >
-                            All Key Products (85 Models)
+                            All Products
                           </Link>
                           {MAIN_CATEGORIES.map((cat) => (
                             <Link
                               key={cat.slug}
                               href={cat.href}
                               onClick={() => setActiveDropdown(null)}
-                              className="flex items-center justify-between px-2.5 py-1.5 rounded-md text-[13px] font-medium text-[#222222] hover:text-[#E23744] hover:bg-[#FDF2F3] transition-colors"
+                              className="block px-2.5 py-1.5 rounded-md text-[13px] font-medium text-[#222222] hover:bg-[#F6F5F2] transition-colors"
                             >
-                              <span>{cat.name}</span>
-                              <span className="text-[11px] text-gray-400">{cat.modelCount}</span>
+                              {cat.name}
                             </Link>
                           ))}
+                          <Link
+                            href="/products/interior-glazing"
+                            onClick={() => setActiveDropdown(null)}
+                            className="block px-2.5 py-1.5 rounded-md text-[13px] font-medium text-[#222222] hover:bg-[#F6F5F2] transition-colors"
+                          >
+                            Interior Integration
+                          </Link>
                         </div>
                       </div>
 
                       <div>
-                        <p className="px-2.5 pb-1.5 text-[11px] font-bold uppercase tracking-wider text-[#1F1F1F]">
+                        <p className="px-2.5 pb-1.5 text-[11px] font-bold uppercase tracking-wider text-[#111317]">
                           Windows Subcategories
                         </p>
                         <div className="space-y-0.5">
@@ -167,9 +174,27 @@ export default function Header() {
                               key={sub.slug}
                               href={`/products/windows/${sub.slug}`}
                               onClick={() => setActiveDropdown(null)}
-                              className="block px-2.5 py-1.5 rounded-md text-[13px] font-normal text-[#222222] hover:text-[#E23744] hover:bg-[#FDF2F3] transition-colors"
+                              className="block px-2.5 py-1.5 rounded-md text-[13px] font-normal text-[#222222] hover:bg-[#F6F5F2] transition-colors"
                             >
                               {sub.name}
+                            </Link>
+                          ))}
+                        </div>
+                      </div>
+
+                      <div>
+                        <p className="px-2.5 pb-1.5 text-[11px] font-bold uppercase tracking-wider text-[#111317]">
+                          Mirrors, Wardrobes &amp; Glass
+                        </p>
+                        <div className="space-y-0.5 max-h-[260px] overflow-y-auto pr-1">
+                          {PRISM_CATEGORIES.map((cat) => (
+                            <Link
+                              key={cat.slug}
+                              href={`/products/collection/${cat.slug}`}
+                              onClick={() => setActiveDropdown(null)}
+                              className="block px-2.5 py-1.5 rounded-md text-[13px] font-normal text-[#222222] hover:bg-[#F6F5F2] transition-colors"
+                            >
+                              {cat.name}
                             </Link>
                           ))}
                         </div>

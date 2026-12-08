@@ -5,6 +5,7 @@ import {
   WINDOW_SUBCATEGORIES,
   getModelUrl,
 } from "@/content/catalogue";
+import { PRISM_CATEGORIES } from "@/content/prismCatalog";
 
 const BASE_URL = "https://skytechwindows.com";
 
@@ -46,5 +47,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.75,
   }));
 
-  return [...staticRoutes, ...categoryRoutes, ...subcategoryRoutes, ...modelRoutes];
+  const collectionRoutes = PRISM_CATEGORIES.map((cat) => ({
+    url: `${BASE_URL}/products/collection/${cat.slug}`,
+    lastModified: now,
+    changeFrequency: "weekly" as const,
+    priority: 0.85,
+  }));
+
+  return [...staticRoutes, ...categoryRoutes, ...subcategoryRoutes, ...collectionRoutes, ...modelRoutes];
 }

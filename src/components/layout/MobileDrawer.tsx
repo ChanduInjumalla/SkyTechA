@@ -9,6 +9,7 @@ import {
   SERVICES_COL2,
 } from "@/content/navigation";
 import { MAIN_CATEGORIES, WINDOW_SUBCATEGORIES } from "@/content/catalogue";
+import { PRISM_CATEGORIES } from "@/content/prismCatalog";
 import { CONTACT_LINKS } from "@/content/business";
 import { X, ChevronRight, ChevronLeft, Phone, MessageCircle } from "lucide-react";
 import { BrandBadge } from "@/components/ui/BrandLogo";
@@ -18,7 +19,7 @@ interface MobileDrawerProps {
   onClose: () => void;
 }
 
-type DrillView = "root" | "windows" | "design" | "services";
+type DrillView = "root" | "windows" | "collections" | "design" | "services";
 
 export default function MobileDrawer({ isOpen, onClose }: MobileDrawerProps) {
   const [view, setView] = useState<DrillView>("root");
@@ -118,6 +119,15 @@ export default function MobileDrawer({ isOpen, onClose }: MobileDrawerProps) {
               <nav className="border-t border-[#E5E4DF] divide-y divide-[#E5E4DF]">
                 <button
                   type="button"
+                  onClick={() => setView("collections")}
+                  className="w-full flex items-center justify-between py-3.5 text-sm font-semibold text-[#111317] hover:text-[#C82333] transition-colors"
+                >
+                  <span>Mirrors, Wardrobes &amp; Glass</span>
+                  <ChevronRight className="w-4 h-4 text-[#6B7280]" />
+                </button>
+
+                <button
+                  type="button"
                   onClick={() => setView("design")}
                   className="w-full flex items-center justify-between py-3.5 text-sm font-semibold text-[#111317] hover:text-[#C82333] transition-colors"
                 >
@@ -185,6 +195,36 @@ export default function MobileDrawer({ isOpen, onClose }: MobileDrawerProps) {
                     className="flex items-center justify-between py-3.5 text-sm font-medium text-[#111317] hover:text-[#C82333] transition-colors"
                   >
                     <span>{sub.name}</span>
+                    <ChevronRight className="w-4 h-4 text-[#6B7280]" />
+                  </Link>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {view === "collections" && (
+            <div className="space-y-2">
+              <div className="pb-3 mb-2 border-b border-[#E5E4DF] flex items-center justify-between">
+                <h3 className="font-display font-bold text-lg text-[#111317]">
+                  Mirrors, Wardrobes &amp; Glass
+                </h3>
+                <Link
+                  href="/products"
+                  onClick={handleClose}
+                  className="text-xs font-semibold text-[#C82333]"
+                >
+                  View All
+                </Link>
+              </div>
+              <div className="divide-y divide-[#E5E4DF]">
+                {PRISM_CATEGORIES.map((cat) => (
+                  <Link
+                    key={cat.slug}
+                    href={`/products/collection/${cat.slug}`}
+                    onClick={handleClose}
+                    className="flex items-center justify-between py-3 text-sm font-medium text-[#111317] hover:text-[#C82333] transition-colors"
+                  >
+                    <span>{cat.name}</span>
                     <ChevronRight className="w-4 h-4 text-[#6B7280]" />
                   </Link>
                 ))}
