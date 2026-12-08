@@ -72,9 +72,9 @@ export default function HomeHero() {
         </div>
       ))}
 
-      {/* Minimalist Architectural Hero Copy (Vertically Centered, Wide Container) */}
-      <div className="relative z-20 h-full max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 flex flex-col justify-center">
-        <div className="max-w-2xl space-y-5">
+      {/* Centered Architectural Hero Copy (Vertically & Horizontally Centered) */}
+      <div className="relative z-20 h-full max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 flex flex-col justify-center items-center text-center">
+        <div className="max-w-3xl space-y-5 flex flex-col items-center">
           <h1 className="font-display font-bold text-3xl sm:text-5xl lg:text-[54px] text-white tracking-[-0.03em] leading-[1.08]">
             {activeSlide.heading}
           </h1>
