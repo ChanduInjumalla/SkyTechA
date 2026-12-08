@@ -73,7 +73,7 @@ export default function OneStopShopGrid() {
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6 sm:mb-8">
           <div className="max-w-2xl">
             <h2 className="text-2xl sm:text-3xl md:text-[32px] font-bold text-[#111317] tracking-tight leading-snug">
-              One-stop shop for all things interiors
+              Mirrors, Wardrobes, Partitions &amp; Glass
             </h2>
             <p className="text-xs sm:text-sm text-[#434750] mt-2 leading-relaxed font-normal">
               Explore our LED mirrors, designer mirrors, aluminium wardrobes, SS PVD partitions, shower cubicles, and decorative architectural glass.
@@ -141,19 +141,17 @@ export default function OneStopShopGrid() {
                   )}
                 </div>
 
-                <div className="p-4 flex-1 flex flex-col justify-between gap-3">
-                  <div>
-                    <h3 className="font-display font-bold text-sm sm:text-base text-[#111317] leading-snug">
+                <div className="p-4 flex items-center justify-between gap-3">
+                  <div className="min-w-0">
+                    <h3 className="font-display font-bold text-sm sm:text-base text-[#111317] leading-snug truncate">
                       {cat.name}
                     </h3>
-                    <p className="text-xs text-[#434750] mt-1 line-clamp-2 leading-relaxed">
+                    <p className="text-xs text-[#434750] mt-0.5 truncate">
                       {CATEGORY_SUBTITLES[cat.slug] ?? `Explore ${cat.name} designs`}
                     </p>
                   </div>
 
-                  <div className="flex items-center justify-end pt-2 border-t border-[#E5E4DF]">
-                    <ChevronRight className="w-4 h-4 text-[#111317] transition-transform duration-200 group-hover:translate-x-1" />
-                  </div>
+                  <ChevronRight className="w-4 h-4 text-[#111317] shrink-0 transition-transform duration-200 group-hover:translate-x-1" />
                 </div>
               </Link>
             ))}

@@ -104,7 +104,7 @@ export const EXPLORE_OFFERINGS: OfferingCard[] = [
     title: "Wardrobes & Showers",
     subtitle: "Aluminium Closets & PVD Shower Cubicles",
     href: "/products/collection/aluminium-wardrobe",
-    image: "https://prismglass1.ragecoffee.in/wp-content/uploads/2026/06/83-1.png",
+    image: "https://prismglass1.ragecoffee.in/wp-content/uploads/2026/06/Openable-wardrobe-image.png",
   },
 ];
 
