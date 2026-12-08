@@ -13,6 +13,10 @@ import {
   WARDROBE_OFFERINGS,
   PRICE_CALCULATOR_LINKS,
 } from "@/content/navigation";
+import {
+  MAIN_CATEGORIES,
+  WINDOW_SUBCATEGORIES,
+} from "@/content/catalogue";
 import MobileDrawer from "@/components/layout/MobileDrawer";
 import Button from "@/components/ui/Button";
 import { BrandBadge } from "@/components/ui/BrandLogo";
@@ -24,7 +28,7 @@ import {
 } from "lucide-react";
 
 export default function Header() {
-  const [activeDropdown, setActiveDropdown] = useState<"design-ideas" | "services" | "more" | null>(null);
+  const [activeDropdown, setActiveDropdown] = useState<"products" | "design-ideas" | "services" | "more" | null>(null);
   const [activeTier2Dropdown, setActiveTier2Dropdown] = useState<"offerings" | "calculators" | null>(null);
   const [kitchenComponentsOpen, setKitchenComponentsOpen] = useState(false);
   const [wardrobeComponentsOpen, setWardrobeComponentsOpen] = useState(false);
@@ -41,7 +45,7 @@ export default function Header() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const handleMouseEnter = (dropdown: "design-ideas" | "services" | "more") => {
+  const handleMouseEnter = (dropdown: "products" | "design-ideas" | "services" | "more") => {
     if (timeoutRef.current) clearTimeout(timeoutRef.current);
     if (tier2TimeoutRef.current) clearTimeout(tier2TimeoutRef.current);
     setActiveTier2Dropdown(null);
@@ -79,7 +83,7 @@ export default function Header() {
       >
         {/* Tier 1: Livspace Corporate White Navigation Bar with subtle elevation shadow */}
         <div className="relative z-20 bg-white shadow-[0_3px_12px_rgba(0,0,0,0.06)] border-b border-gray-100">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
             <div className="flex items-center justify-between h-18 sm:h-20">
             {/* Clean Minimalist Brand Logo & Name */}
             <Link
@@ -95,7 +99,86 @@ export default function Header() {
             </Link>
 
             {/* Desktop Navigation Links - Centered & Spacious */}
-            <nav className="hidden lg:flex items-center gap-6 xl:gap-8 mx-auto">
+            <nav className="hidden lg:flex items-center gap-4 xl:gap-6 mx-auto">
+              {/* 0. Products Mega Dropdown */}
+              <div
+                className="relative"
+                onMouseEnter={() => handleMouseEnter("products")}
+                onMouseLeave={handleMouseLeave}
+              >
+                <button
+                  type="button"
+                  onClick={() => setActiveDropdown(activeDropdown === "products" ? null : "products")}
+                  className={`flex items-center gap-1.5 px-3 py-2 text-[15px] font-semibold tracking-normal transition-colors rounded-md ${
+                    activeDropdown === "products"
+                      ? "text-[#E23744]"
+                      : "text-[#222222] hover:text-[#E23744]"
+                  }`}
+                  aria-expanded={activeDropdown === "products"}
+                >
+                  <span>Products</span>
+                  <ChevronDown
+                    className={`w-4 h-4 transition-transform duration-200 ${
+                      activeDropdown === "products" ? "rotate-180 text-[#E23744]" : "text-gray-400"
+                    }`}
+                  />
+                </button>
+
+                {activeDropdown === "products" && (
+                  <div
+                    className="absolute top-full left-0 mt-2 w-[560px] bg-white rounded-2xl shadow-[0_16px_48px_rgba(0,0,0,0.12)] border border-gray-100 p-5 z-[60]"
+                    onMouseEnter={() => handleMouseEnter("products")}
+                    onMouseLeave={handleMouseLeave}
+                  >
+                    <div className="grid grid-cols-2 gap-6">
+                      <div>
+                        <p className="px-2.5 pb-1.5 text-[11px] font-bold uppercase tracking-wider text-[#E23744]">
+                          Key Categories
+                        </p>
+                        <div className="space-y-1">
+                          <Link
+                            href="/products"
+                            onClick={() => setActiveDropdown(null)}
+                            className="block px-2.5 py-1.5 rounded-md text-[13px] font-semibold text-[#1F1F1F] hover:text-[#E23744] hover:bg-[#FDF2F3] transition-colors"
+                          >
+                            All Key Products (85 Models)
+                          </Link>
+                          {MAIN_CATEGORIES.map((cat) => (
+                            <Link
+                              key={cat.slug}
+                              href={cat.href}
+                              onClick={() => setActiveDropdown(null)}
+                              className="flex items-center justify-between px-2.5 py-1.5 rounded-md text-[13px] font-medium text-[#222222] hover:text-[#E23744] hover:bg-[#FDF2F3] transition-colors"
+                            >
+                              <span>{cat.name}</span>
+                              <span className="text-[11px] text-gray-400">{cat.modelCount}</span>
+                            </Link>
+                          ))}
+                        </div>
+                      </div>
+
+                      <div>
+                        <p className="px-2.5 pb-1.5 text-[11px] font-bold uppercase tracking-wider text-[#1F1F1F]">
+                          Windows Subcategories
+                        </p>
+                        <div className="space-y-0.5">
+                          {WINDOW_SUBCATEGORIES.map((sub) => (
+                            <Link
+                              key={sub.slug}
+                              href={`/products/windows/${sub.slug}`}
+                              onClick={() => setActiveDropdown(null)}
+                              className="block px-2.5 py-1.5 rounded-md text-[13px] font-normal text-[#222222] hover:text-[#E23744] hover:bg-[#FDF2F3] transition-colors"
+                            >
+                              {sub.name}
+                            </Link>
+                          ))}
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                )}
+              </div>
+
               {/* 1. Design Ideas Dropdown Anchor */}
               <div
                 className="relative"

@@ -33,7 +33,7 @@ const ESTIMATOR_OPTIONS: EstimatorOption[] = [
     tagline: "Turnkey architectural interior solutions engineered with precision windows, custom carpentry, and bespoke finishes.",
     badge: "Turnkey Solution",
     priceStarting: "From ₹1,350 / sq.ft",
-    image: "/images/inspiration/living-room.jpg",
+    image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80",
     href: "/price-calculator",
     deliveryTime: "35-45 Days",
     features: [
@@ -48,7 +48,7 @@ const ESTIMATOR_OPTIONS: EstimatorOption[] = [
     tagline: "High-moisture resilient kitchens with German Blum/Hettich hardware, quartz slabs, and sleek aluminium glass cabinets.",
     badge: "710 BWP Marine Ply",
     priceStarting: "From ₹2.25 Lakhs",
-    image: "/images/inspiration/kitchen.jpg",
+    image: "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80",
     href: "/price-calculator",
     deliveryTime: "25-30 Days",
     features: [
@@ -63,7 +63,7 @@ const ESTIMATOR_OPTIONS: EstimatorOption[] = [
     tagline: "Floor-to-ceiling sliding & walk-in closets with anodized slim aluminium profiles and smart sensor LED illumination.",
     badge: "Domal Slim Profile",
     priceStarting: "From ₹1,150 / sq.ft",
-    image: "/images/inspiration/wardrobe.jpg",
+    image: "https://images.unsplash.com/photo-1558997519-83ea9252edf8?auto=format&fit=crop&w=900&q=80",
     href: "/price-calculator",
     deliveryTime: "20-25 Days",
     features: [
@@ -180,7 +180,7 @@ export default function PriceEstimatorSection() {
         </div>
 
         {/* 3 Architectural Category Cards (Bespoke Professional Design) */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8 max-w-[1440px] mx-auto">
           {ESTIMATOR_OPTIONS.map((item) => (
             <div
               key={item.id}

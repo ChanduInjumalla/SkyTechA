@@ -17,56 +17,56 @@ const CAROUSEL_CARDS: OneStopCard[] = [
     id: "modular-interiors",
     title: "Modular Interiors",
     subtitle: "Functional kitchen, wardrobe and storage",
-    image: "/images/one-stop/modular-interiors.jpg",
+    image: "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=80",
     href: "/modular-kitchens",
   },
   {
     id: "full-home-interiors",
     title: "Full Home Interiors",
     subtitle: "Turnkey interior solutions for your home",
-    image: "/images/one-stop/full-home-interiors.jpg",
+    image: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80",
     href: "/interior-designing",
   },
   {
     id: "luxury-interiors",
     title: "Luxury Interiors",
     subtitle: "Tailored interiors that redefine elegance",
-    image: "/images/one-stop/luxury-interiors.jpg",
+    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
     href: "/architectural-designing",
   },
   {
     id: "value-interiors",
     title: "Value Interiors",
     subtitle: "Quality interiors at affordable prices",
-    image: "/images/one-stop/value-interiors.jpg",
+    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80",
     href: "/execution-works",
   },
   {
     id: "renovations",
     title: "Renovations",
     subtitle: "Expert solutions to upgrade your home",
-    image: "/images/one-stop/renovations.jpg",
+    image: "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     href: "/execution-works",
   },
   {
     id: "aluminium-windows",
     title: "Aluminium & Domal Windows",
     subtitle: "Heavy-duty acoustic sliding & casement profiles",
-    image: "/images/one-stop/aluminium-domal.jpg",
-    href: "/aluminium-domal-windows",
+    image: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=900&q=80",
+    href: "/products/windows",
   },
   {
     id: "upvc-windows",
     title: "uPVC Windows & Doors",
     subtitle: "Weatherproof acoustic multi-chamber systems",
-    image: "/images/one-stop/upvc-windows.jpg",
+    image: "https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?auto=format&fit=crop&w=900&q=80",
     href: "/upvc-windows",
   },
   {
     id: "glass-partitions",
     title: "Glass Partitions & Facades",
     subtitle: "12mm toughened glass, balustrades & ACP cladding",
-    image: "/images/one-stop/glass-partitions.jpg",
+    image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80",
     href: "/12mm-glass-partitions",
   },
 ];
@@ -112,14 +112,14 @@ export default function OneStopShopGrid() {
   };
 
   return (
-    <section className="pt-8 sm:pt-10 pb-4 sm:pb-6 bg-white select-none">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Livspace Section Header (Matching Screenshots 1 & 2) */}
-        <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-8">
-          <h2 className="text-2xl sm:text-3xl md:text-[32px] font-bold text-[#222222] tracking-tight leading-snug">
+    <section className="pt-10 sm:pt-14 pb-6 sm:pb-8 bg-white select-none">
+      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
+        {/* Clean Section Header */}
+        <div className="max-w-2xl mb-6 sm:mb-8">
+          <h2 className="text-2xl sm:text-3xl md:text-[32px] font-bold text-[#111317] tracking-tight leading-snug">
             One-stop shop for all things interiors
           </h2>
-          <p className="text-xs sm:text-sm text-[#555555] mt-2 leading-relaxed max-w-2xl mx-auto font-normal">
+          <p className="text-xs sm:text-sm text-[#434750] mt-2 leading-relaxed font-normal">
             Be it end-to-end interiors, renovation or modular solutions, we have it all for your home or office. With a wide range of furniture &amp; decor, we have your back from start to finish.
           </p>
         </div>

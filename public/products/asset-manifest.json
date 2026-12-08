@@ -1,0 +1,286 @@
+{
+  "generatedAt": "2026-12-08T12:21:39.183Z",
+  "count": 40,
+  "assets": [
+    {
+      "path": "/products/categories/windows-card.svg",
+      "description": "Windows main category visual",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/categories/windows-banner.svg",
+      "description": "Windows category banner",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/categories/ventilators-card.svg",
+      "description": "Ventilators main category visual",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/categories/ventilators-banner.svg",
+      "description": "Ventilators category banner",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/categories/doors-card.svg",
+      "description": "Doors main category visual",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/categories/doors-banner.svg",
+      "description": "Doors category banner",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/categories/features-card.svg",
+      "description": "Features main category visual",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/categories/features-banner.svg",
+      "description": "Features category banner",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/windows/sliding/banner.svg",
+      "description": "Sliding windows banner",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/windows/sliding/card.svg",
+      "description": "Sliding windows card",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/windows/sliding/d-series/d-series-profile.svg",
+      "description": "D Series 3D profile render",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/windows/sliding/slim-series/slim-series-profile.svg",
+      "description": "Slim Series 3D profile render",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/windows/sliding/elegance-series/elegance-series-profile.svg",
+      "description": "Elegance Series 3D profile render",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/windows/sliding/luxury-series/luxury-series-profile.svg",
+      "description": "Luxury Series 3D profile render",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/windows/corner/banner.svg",
+      "description": "Corner windows banner",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/windows/corner/card.svg",
+      "description": "Corner windows card",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/windows/tilt-and-turn/banner.svg",
+      "description": "Tilt & Turn banner",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/windows/tilt-and-turn/card.svg",
+      "description": "Tilt & Turn card",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/windows/vertical-slide/banner.svg",
+      "description": "Vertical Slide banner",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/windows/vertical-slide/card.svg",
+      "description": "Vertical Slide card",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/windows/casement/banner.svg",
+      "description": "Casement banner",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/windows/casement/card.svg",
+      "description": "Casement card",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/windows/top-hung/banner.svg",
+      "description": "Top Hung banner",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/windows/top-hung/card.svg",
+      "description": "Top Hung card",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/windows/fixed/banner.svg",
+      "description": "Fixed windows banner",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/windows/fixed/card.svg",
+      "description": "Fixed windows card",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/windows/sliding-and-folding/banner.svg",
+      "description": "Sliding & Folding banner",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/windows/sliding-and-folding/card.svg",
+      "description": "Sliding & Folding card",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/ventilators/oxygen-series/ventilator-louver.svg",
+      "description": "Oxygen Series louver ventilator render",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/ventilators/oxygen-series/ventilator-sash.svg",
+      "description": "Oxygen Series sash ventilator render",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/doors/door-profile.svg",
+      "description": "Architectural aluminium door render",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/features/georgian-bars.svg",
+      "description": "Georgian Bars visual",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/features/invisible-grills.svg",
+      "description": "Invisible Grills visual",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/features/movable-louvers.svg",
+      "description": "Movable Louvers visual",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/features/railings.svg",
+      "description": "Railings visual",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/features/zip-screen.svg",
+      "description": "ZIP Screen visual",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/features/pleated-mesh.svg",
+      "description": "Retractable Pleated Mesh visual",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/features/motorized-blinds.svg",
+      "description": "Motorized Blinds visual",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/features/skylights.svg",
+      "description": "Skylights visual",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    },
+    {
+      "path": "/products/features/manual-blinds.svg",
+      "description": "Manual Blinds visual",
+      "origin": "Original SkyTech Aluminium Illustrative Vector Render",
+      "reusePermission": "Original project asset",
+      "verificationStatus": "illustrative-awaiting-studio-photography"
+    }
+  ]
+}
