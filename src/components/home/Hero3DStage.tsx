@@ -95,11 +95,11 @@ export default function Hero3DStage() {
     try {
       const gl = canvas.getContext("webgl2") || canvas.getContext("webgl");
       if (!gl) {
-        setWebglSupported(false);
+        queueMicrotask(() => setWebglSupported(false));
         return;
       }
     } catch {
-      setWebglSupported(false);
+      queueMicrotask(() => setWebglSupported(false));
       return;
     }
 
@@ -117,7 +117,7 @@ export default function Hero3DStage() {
       renderer.toneMappingExposure = 1.2;
       rendererRef.current = renderer;
     } catch {
-      setWebglSupported(false);
+      queueMicrotask(() => setWebglSupported(false));
       return;
     }
 

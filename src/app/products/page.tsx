@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CategoryHeroBanner from "@/components/catalogue/CategoryHeroBanner";
-import { MAIN_CATEGORIES } from "@/content/catalogue";
-import { PRISM_CATEGORIES } from "@/content/prismCatalog";
+import ProductSearchBar, { SearchableProductItem } from "@/components/catalogue/ProductSearchBar";
+import { ALL_PRODUCT_MODELS, MAIN_CATEGORIES, getModelUrl } from "@/content/catalogue";
+import { PRISM_CATEGORIES, PRISM_PRODUCTS } from "@/content/prismCatalog";
 import { ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -12,8 +13,26 @@ export const metadata: Metadata = {
 };
 
 export default function ProductsPage() {
+  const searchItems: SearchableProductItem[] = [
+    ...ALL_PRODUCT_MODELS.map((m) => ({
+      title: `${m.seriesName} ${m.name}`,
+      subtitle: `${m.subcategoryName ?? m.categoryName} • ${m.modelCode}`,
+      href: getModelUrl(m),
+    })),
+    ...PRISM_PRODUCTS.map((p) => {
+      const catSlug = p.categories[0] || "led-mirror";
+      const catName = PRISM_CATEGORIES.find((c) => c.slug === catSlug)?.name ?? catSlug;
+      return {
+        title: p.name,
+        subtitle: catName,
+        href: `/products/collection/${catSlug}/${p.slug}`,
+        image: p.images[0],
+      };
+    }),
+  ];
+
   return (
-    <div className="w-full bg-white flex-1">
+    <div className="w-full bg-[#FAF9F5] flex-1">
       <CategoryHeroBanner
         title="Our Key Products"
         subtitle="Explore our complete architectural range of aluminium windows, ventilators, doors, and integrated shading & safety features — engineered for modern living."
@@ -22,7 +41,11 @@ export default function ProductsPage() {
         breadcrumbs={[{ label: "Products" }]}
       />
 
-      <section className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-8 sm:py-12">
+      <section className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 pt-8 sm:pt-10 pb-2">
+        <ProductSearchBar items={searchItems} />
+      </section>
+
+      <section className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-6 sm:py-10">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {MAIN_CATEGORIES.map((category) => (
             <Link

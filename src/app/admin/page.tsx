@@ -79,26 +79,28 @@ export default function AdminDashboardPage() {
 
   // Load from localStorage or initialize
   useEffect(() => {
-    try {
-      const savedProducts = localStorage.getItem("skytech_admin_products");
-      if (savedProducts) {
-        setProducts(JSON.parse(savedProducts));
-      } else {
-        setProducts(INITIAL_PRODUCTS);
-        localStorage.setItem("skytech_admin_products", JSON.stringify(INITIAL_PRODUCTS));
-      }
+    queueMicrotask(() => {
+      try {
+        const savedProducts = localStorage.getItem("skytech_admin_products");
+        if (savedProducts) {
+          setProducts(JSON.parse(savedProducts));
+        } else {
+          setProducts(INITIAL_PRODUCTS);
+          localStorage.setItem("skytech_admin_products", JSON.stringify(INITIAL_PRODUCTS));
+        }
 
-      const savedLeads = localStorage.getItem("skytech_admin_leads");
-      if (savedLeads) {
-        setLeads(JSON.parse(savedLeads));
-      } else {
+        const savedLeads = localStorage.getItem("skytech_admin_leads");
+        if (savedLeads) {
+          setLeads(JSON.parse(savedLeads));
+        } else {
+          setLeads(INITIAL_LEADS);
+          localStorage.setItem("skytech_admin_leads", JSON.stringify(INITIAL_LEADS));
+        }
+      } catch {
+        setProducts(INITIAL_PRODUCTS);
         setLeads(INITIAL_LEADS);
-        localStorage.setItem("skytech_admin_leads", JSON.stringify(INITIAL_LEADS));
       }
-    } catch {
-      setProducts(INITIAL_PRODUCTS);
-      setLeads(INITIAL_LEADS);
-    }
+    });
   }, []);
 
   const showToast = (msg: string) => {
@@ -204,7 +206,7 @@ export default function AdminDashboardPage() {
         specs: formData.specs || "Standard Aluminium Specification",
         dimensions: formData.dimensions || "Custom Sizing",
         image: formData.image || PRESET_IMAGES[0].url,
-        status: (formData.status as any) || "Made to Order",
+        status: (formData.status as Product["status"]) || "Made to Order",
         warranty: formData.warranty || "10 Years Warranty",
         description: formData.description || "Architectural aluminium system fabricated at SkyTech Hayathnagar facility.",
         features: featuresList.length > 0 ? featuresList : ["Custom Engineered", "Factory Direct"],
@@ -541,7 +543,7 @@ export default function AdminDashboardPage() {
 
                     <select
                       value={lead.status}
-                      onChange={(e) => handleUpdateLeadStatus(lead.id, e.target.value as any)}
+                      onChange={(e) => handleUpdateLeadStatus(lead.id, e.target.value as LeadInquiry["status"])}
                       className={`text-xs font-bold px-2.5 py-1 rounded-full border focus:outline-none ${
                         lead.status === "New"
                           ? "bg-red-50 text-red-700 border-red-200"
@@ -792,7 +794,7 @@ export default function AdminDashboardPage() {
                   <label className="block font-semibold text-gray-700 mb-1">Status</label>
                   <select
                     value={formData.status}
-                    onChange={(e) => setFormData({ ...formData, status: e.target.value as any })}
+                    onChange={(e) => setFormData({ ...formData, status: e.target.value as Product["status"] })}
                     className="w-full px-3.5 py-2 border border-gray-200 rounded-xl focus:outline-none focus:border-[#E23744]"
                   >
                     <option value="Made to Order">Made to Order</option>
