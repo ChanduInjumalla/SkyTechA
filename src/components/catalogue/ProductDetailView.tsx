@@ -33,18 +33,33 @@ export default function ProductDetailView({
 }: ProductDetailViewProps) {
   const [pdfModalOpen, setPdfModalOpen] = useState(false);
 
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    name: `SkyTech Aluminium ${model.seriesName} ${model.name}`,
-    sku: model.modelCode,
-    brand: {
-      "@type": "Brand",
-      name: "SkyTech Aluminium",
+  const jsonLd = [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      name: `SkyTech Aluminium ${model.seriesName} ${model.name}`,
+      sku: model.modelCode,
+      brand: {
+        "@type": "Brand",
+        name: "SkyTech Aluminium",
+      },
+      category: model.subcategoryName ?? model.categoryName,
+      description: model.description,
     },
-    category: model.subcategoryName ?? model.categoryName,
-    description: model.description,
-  };
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://skytechwindows.com" },
+        ...breadcrumbs.map((b, idx) => ({
+          "@type": "ListItem",
+          position: idx + 2,
+          name: b.label,
+          ...(b.href ? { item: `https://skytechwindows.com${b.href}` } : {}),
+        })),
+      ],
+    },
+  ];
 
   return (
     <div className="w-full bg-white">

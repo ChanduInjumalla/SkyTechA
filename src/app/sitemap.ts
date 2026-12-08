@@ -74,6 +74,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/projects",
     "/price-calculators",
     "/design-ideas",
+    "/help",
+    "/terms-and-conditions",
+    "/privacy-policy",
   ].map((route) => ({
     url: `${BASE_URL}${route}`,
     lastModified: now,

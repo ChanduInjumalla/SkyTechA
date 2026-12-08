@@ -241,13 +241,21 @@ export default function Footer() {
             <span>Proprietor: Yousuf Shaik</span>
           </div>
 
-          <div className="flex items-center gap-4 text-xs font-medium">
-            <Link href="/contact-us" className="hover:text-white transition-colors">
-              Contact & Map
+          <div className="flex flex-wrap items-center justify-center gap-4 text-xs font-medium">
+            <Link href="/help" className="hover:text-white transition-colors">
+              Help
             </Link>
             <span className="text-white/20">•</span>
-            <Link href="/hayathnagar-hyderabad" className="hover:text-white transition-colors">
-              Local Authority Hub
+            <Link href="/terms-and-conditions" className="hover:text-white transition-colors">
+              Terms &amp; Conditions
+            </Link>
+            <span className="text-white/20">•</span>
+            <Link href="/privacy-policy" className="hover:text-white transition-colors">
+              Privacy Policy
+            </Link>
+            <span className="text-white/20">•</span>
+            <Link href="/contact-us" className="hover:text-white transition-colors">
+              Contact &amp; Map
             </Link>
           </div>
         </div>
