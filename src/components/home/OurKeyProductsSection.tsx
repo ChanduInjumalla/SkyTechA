@@ -31,7 +31,7 @@ export default function OurKeyProductsSection() {
       aria-labelledby="our-key-products-heading"
       className="w-full py-10 sm:py-16 bg-white border-b border-gray-100"
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
         {/* Clean Minimalist Heading */}
         <div className="max-w-2xl mb-6 sm:mb-10">
           <h2

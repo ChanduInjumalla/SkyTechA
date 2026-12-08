@@ -83,7 +83,7 @@ export default function Header() {
       >
         {/* Tier 1: Livspace Corporate White Navigation Bar with subtle elevation shadow */}
         <div className="relative z-20 bg-white shadow-[0_3px_12px_rgba(0,0,0,0.06)] border-b border-gray-100">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
             <div className="flex items-center justify-between h-18 sm:h-20">
             {/* Clean Minimalist Brand Logo & Name */}
             <Link

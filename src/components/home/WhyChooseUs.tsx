@@ -1,100 +1,57 @@
 import React from "react";
-import { ShieldCheck, Layers, Ruler, Award, Factory, CheckCircle2 } from "lucide-react";
 
-const PILLARS = [
+const STANDARDS = [
   {
-    index: "01",
-    title: "6063-T6 Architectural Alloy",
-    description:
-      "Virgin-grade extruded aluminium profiles engineered for structural rigidity, coastal corrosion resistance, and slim sightlines.",
-    icon: Layers,
+    metric: "6063-T6",
+    label: "Architectural Alloy",
+    detail: "Virgin-grade extruded aluminium profiles built for structural rigidity and coastal weather resistance.",
   },
   {
-    index: "02",
-    title: "10-Year Structural Warranty",
-    description:
-      "Backed by factory-controlled powder coating, PVDF, and anodized finishes designed for decades of thermal stability.",
-    icon: ShieldCheck,
+    metric: "10 Years",
+    label: "Structural Warranty",
+    detail: "Factory-backed coverage across powder coatings, anodized finishes, and precision sliding hardware.",
   },
   {
-    index: "03",
-    title: "Laser Site Measurements",
-    description:
-      "Millimeter-accurate site surveys across Hyderabad ensuring airtight EPDM gasket compression and zero water ingress.",
-    icon: Ruler,
+    metric: "146-Point",
+    label: "Quality Inspection",
+    detail: "Multi-stage workshop and laser site verification ensuring airtight EPDM sealing and smooth glide.",
   },
   {
-    index: "04",
-    title: "146-Point QC Inspection",
-    description:
-      "Every frame, corner cleat, roller carriage, and multi-point lock undergoes multi-stage workshop and site verification.",
-    icon: CheckCircle2,
-  },
-  {
-    index: "05",
-    title: "In-House Hyderabad Fabrication",
-    description:
-      "Direct manufacturing control from our Hayathnagar workshop — eliminating middlemen and ensuring predictable timelines.",
-    icon: Factory,
-  },
-  {
-    index: "06",
-    title: "45-Day Turnkey Execution",
-    description:
-      "Synchronized delivery of fenestration, 12mm toughened glass, and bespoke architectural interiors under one engineering team.",
-    icon: Award,
+    metric: "45 Days",
+    label: "Turnkey Handover",
+    detail: "In-house Hyderabad fabrication and dedicated engineering teams for predictable project delivery.",
   },
 ];
 
 export default function WhyChooseUs() {
   return (
-    <section className="w-full py-16 sm:py-20 bg-[#0E1014] text-white border-y border-white/10">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Editorial Dark Header */}
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-10 mb-12 border-b border-white/10">
-          <div className="max-w-2xl">
-            <div className="inline-flex items-center gap-2.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-gray-400 mb-3">
-              <span className="w-5 h-[2px] bg-[#C82333]" />
-              <span>Engineering Standards</span>
-            </div>
-            <h2 className="font-display font-bold text-3xl sm:text-4xl text-white tracking-[-0.025em]">
-              Why Architects &amp; Builders Choose SkyTech
+    <section className="w-full py-12 sm:py-16 bg-[#F6F5F2] border-y border-[#E5E4DF]">
+      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-8 border-b border-[#E5E4DF]">
+          <div>
+            <h2 className="font-display font-bold text-2xl sm:text-3xl text-[#111317] tracking-[-0.02em]">
+              Engineering &amp; Quality Standards
             </h2>
+            <p className="mt-1.5 text-xs sm:text-sm text-[#434750]">
+              Direct factory fabrication from Hayathnagar, Hyderabad with millimeter precision.
+            </p>
           </div>
-          <p className="text-sm text-gray-400 max-w-md leading-relaxed">
-            Built around precision fabrication, European-grade hardware compatibility, and transparent project accountability.
-          </p>
         </div>
 
-        {/* 6-Pillar Architectural Grid (2-col on mobile, 3-col on desktop) */}
-        <div className="grid grid-cols-2 lg:grid-cols-3 gap-px bg-white/10 border border-white/10 rounded-xl overflow-hidden">
-          {PILLARS.map((pillar) => {
-            const Icon = pillar.icon;
-            return (
-              <div
-                key={pillar.index}
-                className="bg-[#12151B] hover:bg-[#181C24] transition-colors p-4 sm:p-7 flex flex-col justify-between gap-4 sm:gap-6"
-              >
-                <div className="flex items-center justify-between">
-                  <span className="font-mono text-[11px] sm:text-xs font-semibold text-[#C82333]">
-                    {pillar.index}
-                  </span>
-                  <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-gray-200">
-                    <Icon className="w-4 h-4 sm:w-5 sm:h-5" />
-                  </div>
-                </div>
-
-                <div>
-                  <h3 className="font-display font-bold text-sm sm:text-lg text-white tracking-tight">
-                    {pillar.title}
-                  </h3>
-                  <p className="hidden sm:block mt-2 text-xs sm:text-sm text-gray-400 leading-relaxed">
-                    {pillar.description}
-                  </p>
-                </div>
-              </div>
-            );
-          })}
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 pt-8">
+          {STANDARDS.map((item) => (
+            <div key={item.metric} className="space-y-2">
+              <p className="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-[#111317] tracking-tight">
+                {item.metric}
+              </p>
+              <p className="text-xs sm:text-sm font-bold text-[#C82333] uppercase tracking-wider">
+                {item.label}
+              </p>
+              <p className="hidden sm:block text-xs sm:text-sm text-[#434750] leading-relaxed">
+                {item.detail}
+              </p>
+            </div>
+          ))}
         </div>
       </div>
     </section>

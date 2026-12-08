@@ -180,7 +180,7 @@ export default function PriceEstimatorSection() {
         </div>
 
         {/* 3 Architectural Category Cards (Bespoke Professional Design) */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8 max-w-[1440px] mx-auto">
           {ESTIMATOR_OPTIONS.map((item) => (
             <div
               key={item.id}

@@ -72,8 +72,8 @@ export default function HomeHero() {
         </div>
       ))}
 
-      {/* Minimalist Architectural Hero Copy */}
-      <div className="relative z-20 h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-end pb-10 sm:pb-16">
+      {/* Minimalist Architectural Hero Copy (Vertically Centered, Wide Container) */}
+      <div className="relative z-20 h-full max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 flex flex-col justify-center">
         <div className="max-w-2xl space-y-5">
           <h1 className="font-display font-bold text-3xl sm:text-5xl lg:text-[54px] text-white tracking-[-0.03em] leading-[1.08]">
             {activeSlide.heading}

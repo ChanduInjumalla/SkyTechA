@@ -112,14 +112,14 @@ export default function OneStopShopGrid() {
   };
 
   return (
-    <section className="pt-8 sm:pt-10 pb-4 sm:pb-6 bg-white select-none">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Livspace Section Header (Matching Screenshots 1 & 2) */}
-        <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-8">
-          <h2 className="text-2xl sm:text-3xl md:text-[32px] font-bold text-[#222222] tracking-tight leading-snug">
+    <section className="pt-10 sm:pt-14 pb-6 sm:pb-8 bg-white select-none">
+      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
+        {/* Clean Section Header */}
+        <div className="max-w-2xl mb-6 sm:mb-8">
+          <h2 className="text-2xl sm:text-3xl md:text-[32px] font-bold text-[#111317] tracking-tight leading-snug">
             One-stop shop for all things interiors
           </h2>
-          <p className="text-xs sm:text-sm text-[#555555] mt-2 leading-relaxed max-w-2xl mx-auto font-normal">
+          <p className="text-xs sm:text-sm text-[#434750] mt-2 leading-relaxed font-normal">
             Be it end-to-end interiors, renovation or modular solutions, we have it all for your home or office. With a wide range of furniture &amp; decor, we have your back from start to finish.
           </p>
         </div>
