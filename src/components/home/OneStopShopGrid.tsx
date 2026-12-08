@@ -68,7 +68,7 @@ export default function OneStopShopGrid() {
   };
 
   return (
-    <section className="pt-10 sm:pt-14 pb-8 sm:pb-10 bg-white md:bg-[#F9F8F6] select-none border-b border-[#E5E4DF] md:border-y">
+    <section className="pt-10 sm:pt-14 pb-8 sm:pb-10 bg-[#FAF9F5] md:bg-[#F5F3EE] select-none border-b border-[#E5E4DF] md:border-y">
       <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
         {/* Clean Section Header */}
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6 sm:mb-8">

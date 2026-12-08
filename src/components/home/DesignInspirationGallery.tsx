@@ -125,7 +125,7 @@ export default function DesignInspirationGallery() {
   };
 
   return (
-    <section className="pt-4 sm:pt-6 pb-10 sm:pb-14 bg-white overflow-hidden">
+    <section className="pt-4 sm:pt-6 pb-10 sm:pb-14 bg-[#FAF9F5] overflow-hidden">
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
         {/* Header Row (Exact Livspace Clone) */}
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2.5 sm:gap-4 mb-5 sm:mb-6">

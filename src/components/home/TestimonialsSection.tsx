@@ -71,7 +71,7 @@ export default function TestimonialsSection() {
   }, [selectedCategory]);
 
   return (
-    <section id="reviews" className="py-12 sm:py-16 bg-white border-b border-[#E5E4DF]">
+    <section id="reviews" className="py-12 sm:py-16 bg-[#FAF9F5] border-b border-[#E5E4DF]">
       <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
         {/* Clean Editorial Header + Minimal Filter Tabs */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-5 pb-8 mb-8 border-b border-[#E5E4DF]">

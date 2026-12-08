@@ -8,7 +8,7 @@ import { MessageSquare, Phone, MapPin, CheckCircle2 } from "lucide-react";
 
 export default function ConsultationCtaSection() {
   return (
-    <section className="py-16 sm:py-20 bg-white">
+    <section className="py-16 sm:py-20 bg-[#FAF9F5]">
       <SectionContainer>
         <div className="relative rounded-3xl overflow-hidden bg-gradient-to-br from-[#1F1F1F] via-[#2A2A2A] to-[#141414] text-white p-8 sm:p-12 md:p-16 shadow-2xl">
           {/* Subtle Ambient Background Elements */}

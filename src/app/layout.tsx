@@ -80,7 +80,7 @@ export default function RootLayout({
       data-scroll-behavior="smooth"
       className={`${fontDisplay.variable} ${fontBody.variable} ${fontMono.variable}`}
     >
-      <body className="min-h-screen flex flex-col bg-white text-[#1F1F1F] selection:bg-[#E23744]/20 selection:text-[#E23744] antialiased">
+      <body className="min-h-screen flex flex-col bg-[#FAF9F5] text-[#1F1F1F] selection:bg-[#E23744]/20 selection:text-[#E23744] antialiased">
         {/* Skip to Main Content Link for A11y */}
         <a
           href="#main-content"

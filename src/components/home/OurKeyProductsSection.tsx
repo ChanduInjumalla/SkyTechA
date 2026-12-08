@@ -29,7 +29,7 @@ export default function OurKeyProductsSection() {
     <section
       ref={sectionRef}
       aria-labelledby="our-key-products-heading"
-      className="w-full py-10 sm:py-16 bg-white border-b border-gray-100"
+      className="w-full py-10 sm:py-16 bg-[#FAF9F5] border-b border-gray-100"
     >
       <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
         {/* Clean Minimalist Heading */}

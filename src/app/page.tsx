@@ -10,7 +10,7 @@ import FaqSection from "@/components/home/FaqSection";
 
 export default function HomePage() {
   return (
-    <div className="w-full flex flex-col flex-1 bg-white">
+    <div className="w-full flex flex-col flex-1 bg-[#FAF9F5]">
       {/* 1. Full Hero Carousel Banner */}
       <HomeHero />
 

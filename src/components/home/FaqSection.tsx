@@ -53,7 +53,7 @@ export default function FaqSection() {
   const [openId, setOpenId] = useState<string | null>("accuracy");
 
   return (
-    <section id="faq" className="py-12 sm:py-16 bg-white">
+    <section id="faq" className="py-12 sm:py-16 bg-[#FAF9F5]">
       <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
           {/* Left Sticky Editorial Column */}
