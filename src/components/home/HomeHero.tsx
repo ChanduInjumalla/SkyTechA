@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
-import { ChevronLeft, ChevronRight, ArrowRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 interface HeroSlide {
   id: number;
@@ -49,10 +49,6 @@ export default function HomeHero() {
     return () => clearInterval(timer);
   }, []);
 
-  const nextSlide = () => setCurrentSlide((prev) => (prev + 1) % HERO_SLIDES.length);
-  const prevSlide = () =>
-    setCurrentSlide((prev) => (prev - 1 + HERO_SLIDES.length) % HERO_SLIDES.length);
-
   const activeSlide = HERO_SLIDES[currentSlide];
 
   return (
@@ -90,24 +86,25 @@ export default function HomeHero() {
           </div>
         </div>
 
-        {/* Minimal Slide Controls */}
-        <div className="absolute bottom-8 sm:bottom-14 right-4 sm:right-8 flex items-center gap-2">
-          <button
-            type="button"
-            onClick={prevSlide}
-            aria-label="Previous slide"
-            className="w-9 h-9 rounded-full bg-black/35 hover:bg-black/60 backdrop-blur-sm border border-white/20 text-white flex items-center justify-center transition-colors"
-          >
-            <ChevronLeft className="w-4 h-4" />
-          </button>
-          <button
-            type="button"
-            onClick={nextSlide}
-            aria-label="Next slide"
-            className="w-9 h-9 rounded-full bg-black/35 hover:bg-black/60 backdrop-blur-sm border border-white/20 text-white flex items-center justify-center transition-colors"
-          >
-            <ChevronRight className="w-4 h-4" />
-          </button>
+        {/* Centered Slide Dot Indicators (Phone & Desktop) */}
+        <div className="absolute bottom-5 sm:bottom-7 left-1/2 -translate-x-1/2 flex items-center gap-2">
+          {HERO_SLIDES.map((slide, idx) => {
+            const isActive = idx === currentSlide;
+            return (
+              <button
+                key={slide.id}
+                type="button"
+                onClick={() => setCurrentSlide(idx)}
+                aria-label={`Go to slide ${idx + 1}`}
+                aria-current={isActive ? "true" : undefined}
+                className={`h-2.5 rounded-full transition-all duration-300 border ${
+                  isActive
+                    ? "w-7 bg-[#C82333] border-[#C82333]"
+                    : "w-2.5 bg-black/30 border-white/80 hover:bg-white/40"
+                }`}
+              />
+            );
+          })}
         </div>
       </div>
     </section>
