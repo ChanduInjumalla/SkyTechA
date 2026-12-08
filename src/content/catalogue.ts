@@ -39,7 +39,7 @@ export const MAIN_CATEGORIES: MainCategoryDefinition[] = [
     headline: "Oxygen Series Aluminium Ventilators",
     description:
       "Purpose-built bathroom, kitchen, and utility ventilation systems combining exhaust fan provisions, adjustable louvers, and frosted glass sashes.",
-    cardImage: "https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1000&q=85",
+    cardImage: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1000&q=85",
     bannerImage: "/products/categories/ventilators-banner.svg",
     href: "/products/ventilators",
     modelCount: 9,
@@ -50,7 +50,7 @@ export const MAIN_CATEGORIES: MainCategoryDefinition[] = [
     headline: "Architectural Aluminium Door Systems",
     description:
       "Full-height hinged and architectural aluminium door profiles across Urban, Vogue, Vogue Plus, Finesse, and Finesse Plus series.",
-    cardImage: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85",
+    cardImage: "https://prismglass1.ragecoffee.in/wp-content/uploads/2026/08/Synchro-Sliding-Partition.webp",
     bannerImage: "/products/categories/doors-banner.svg",
     href: "/products/doors",
     modelCount: 12,

@@ -89,22 +89,22 @@ export const EXPLORE_OFFERINGS: OfferingCard[] = [
     image: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=320&q=80",
   },
   {
-    title: "Ventilators",
-    subtitle: "Oxygen Series Exhaust & Louver Systems",
-    href: "/products/ventilators",
-    image: "https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=320&q=80",
+    title: "LED & Designer Mirrors",
+    subtitle: "Backlit, Laser-Etched & SS PVD Mirrors",
+    href: "/products/collection/led-mirror",
+    image: "https://prismglass1.ragecoffee.in/wp-content/uploads/2026/06/92-2.png",
   },
   {
-    title: "Doors",
-    subtitle: "Urban, Vogue & Finesse Aluminium Doors",
+    title: "Doors & Partitions",
+    subtitle: "Aluminium Doors, Synchro & SS PVD Partitions",
     href: "/products/doors",
-    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=320&q=80",
+    image: "https://prismglass1.ragecoffee.in/wp-content/uploads/2026/08/Synchro-Sliding-Partition.webp",
   },
   {
-    title: "Features",
-    subtitle: "Louvers, Grills, Railings & Blinds",
-    href: "/products/features",
-    image: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=320&q=80",
+    title: "Wardrobes & Showers",
+    subtitle: "Aluminium Closets & PVD Shower Cubicles",
+    href: "/products/collection/aluminium-wardrobe",
+    image: "https://prismglass1.ragecoffee.in/wp-content/uploads/2026/06/83-1.png",
   },
 ];
 

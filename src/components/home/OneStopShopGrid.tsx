@@ -2,74 +2,27 @@
 
 import React, { useRef, useState, useEffect, useCallback } from "react";
 import Link from "next/link";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight, ArrowRight } from "lucide-react";
+import { PRISM_CATEGORIES } from "@/content/prismCatalog";
 
-interface OneStopCard {
-  id: string;
-  title: string;
-  subtitle: string;
-  image: string;
-  href: string;
-}
-
-const CAROUSEL_CARDS: OneStopCard[] = [
-  {
-    id: "modular-interiors",
-    title: "Modular Interiors",
-    subtitle: "Functional kitchen, wardrobe and storage",
-    image: "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=80",
-    href: "/modular-kitchens",
-  },
-  {
-    id: "full-home-interiors",
-    title: "Full Home Interiors",
-    subtitle: "Turnkey interior solutions for your home",
-    image: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80",
-    href: "/interior-designing",
-  },
-  {
-    id: "luxury-interiors",
-    title: "Luxury Interiors",
-    subtitle: "Tailored interiors that redefine elegance",
-    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
-    href: "/architectural-designing",
-  },
-  {
-    id: "value-interiors",
-    title: "Value Interiors",
-    subtitle: "Quality interiors at affordable prices",
-    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80",
-    href: "/execution-works",
-  },
-  {
-    id: "renovations",
-    title: "Renovations",
-    subtitle: "Expert solutions to upgrade your home",
-    image: "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
-    href: "/execution-works",
-  },
-  {
-    id: "aluminium-windows",
-    title: "Aluminium & Domal Windows",
-    subtitle: "Heavy-duty acoustic sliding & casement profiles",
-    image: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=900&q=80",
-    href: "/products/windows",
-  },
-  {
-    id: "upvc-windows",
-    title: "uPVC Windows & Doors",
-    subtitle: "Weatherproof acoustic multi-chamber systems",
-    image: "https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?auto=format&fit=crop&w=900&q=80",
-    href: "/upvc-windows",
-  },
-  {
-    id: "glass-partitions",
-    title: "Glass Partitions & Facades",
-    subtitle: "12mm toughened glass, balustrades & ACP cladding",
-    image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80",
-    href: "/12mm-glass-partitions",
-  },
-];
+const CATEGORY_SUBTITLES: Record<string, string> = {
+  "led-mirror": "Backlit & laser-etched smart mirrors",
+  "designer-mirror": "SS PVD & decorative wall mirrors",
+  "aluminium-wardrobe": "Slim-frame glass & aluminium closets",
+  "openable-wardrobe-series": "Hinged architectural wardrobe systems",
+  "sliding-wardrobe": "Smooth-glide aluminium sliding closets",
+  "shelf-series": "Modular open shelving & walk-in systems",
+  "wardrobe-accessories": "Soft-close racks, safes & organizers",
+  "aluminium-partition": "Slim-profile acoustic room dividers",
+  "ss-pvd-fix-partition": "PVD-coated stainless fixed glass walls",
+  "synchro-sliding-partition": "Synchronized multi-panel glass doors",
+  "aluminium-shower-cubicle": "Moisture-proof framed shower enclosures",
+  "ss-pvd-shower-cubicle": "Luxury PVD finish shower cubicles",
+  "framless-shower": "Minimalist toughened glass enclosures",
+  "3d-embossed-glass": "Textured architectural feature glass",
+  "fabric-lamination-glass": "Laminated fabric safety & decor glass",
+  "stain-glass": "Artistic stained architectural glazing",
+};
 
 export default function OneStopShopGrid() {
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -106,27 +59,37 @@ export default function OneStopShopGrid() {
 
   const handleScroll = (direction: "left" | "right") => {
     if (!scrollRef.current) return;
-    const cardStep = 320; // Scroll by one card step
-    const delta = direction === "left" ? -cardStep : cardStep;
-    scrollRef.current.scrollBy({ left: delta, behavior: "smooth" });
+    const cardStep = 340;
+    scrollRef.current.scrollBy({
+      left: direction === "left" ? -cardStep : cardStep,
+      behavior: "smooth",
+    });
   };
 
   return (
-    <section className="pt-10 sm:pt-14 pb-6 sm:pb-8 bg-white select-none">
+    <section className="pt-10 sm:pt-14 pb-8 sm:pb-10 bg-white select-none border-b border-[#E5E4DF]">
       <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
         {/* Clean Section Header */}
-        <div className="max-w-2xl mb-6 sm:mb-8">
-          <h2 className="text-2xl sm:text-3xl md:text-[32px] font-bold text-[#111317] tracking-tight leading-snug">
-            One-stop shop for all things interiors
-          </h2>
-          <p className="text-xs sm:text-sm text-[#434750] mt-2 leading-relaxed font-normal">
-            Be it end-to-end interiors, renovation or modular solutions, we have it all for your home or office. With a wide range of furniture &amp; decor, we have your back from start to finish.
-          </p>
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6 sm:mb-8">
+          <div className="max-w-2xl">
+            <h2 className="text-2xl sm:text-3xl md:text-[32px] font-bold text-[#111317] tracking-tight leading-snug">
+              One-stop shop for all things interiors
+            </h2>
+            <p className="text-xs sm:text-sm text-[#434750] mt-2 leading-relaxed font-normal">
+              Explore our LED mirrors, designer mirrors, aluminium wardrobes, SS PVD partitions, shower cubicles, and decorative architectural glass.
+            </p>
+          </div>
+          <Link
+            href="/products"
+            className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#C82333] hover:text-[#A71D2A] transition-colors shrink-0"
+          >
+            <span>View All Categories</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </Link>
         </div>
 
-        {/* Carousel Container with Circular Floating Arrow Controls */}
+        {/* Carousel Container */}
         <div className="relative group/carousel">
-          {/* Circular Left Arrow Button (Desktop & Tablet) */}
           <button
             type="button"
             onClick={(e) => {
@@ -135,14 +98,13 @@ export default function OneStopShopGrid() {
               handleScroll("left");
             }}
             aria-label="Scroll left"
-            className={`hidden md:flex absolute -left-3 sm:-left-5 top-[40%] -translate-y-1/2 z-30 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white shadow-[0_4px_16px_rgba(0,0,0,0.12)] border border-gray-100 items-center justify-center text-[#222222] hover:text-black hover:scale-105 active:scale-95 transition-all cursor-pointer ${
+            className={`hidden md:flex absolute -left-3 sm:-left-5 top-[42%] -translate-y-1/2 z-30 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white shadow-[0_4px_16px_rgba(0,0,0,0.12)] border border-gray-100 items-center justify-center text-[#111317] hover:scale-105 active:scale-95 transition-all cursor-pointer ${
               canScrollLeft ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
             }`}
           >
             <ChevronLeft className="w-5 h-5" strokeWidth={2.5} />
           </button>
 
-          {/* Circular Right Arrow Button (Desktop & Tablet) */}
           <button
             type="button"
             onClick={(e) => {
@@ -151,51 +113,46 @@ export default function OneStopShopGrid() {
               handleScroll("right");
             }}
             aria-label="Scroll right"
-            className={`hidden md:flex absolute -right-3 sm:-right-5 top-[40%] -translate-y-1/2 z-30 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white shadow-[0_4px_16px_rgba(0,0,0,0.12)] border border-gray-100 items-center justify-center text-[#222222] hover:text-black hover:scale-105 active:scale-95 transition-all cursor-pointer ${
+            className={`hidden md:flex absolute -right-3 sm:-right-5 top-[42%] -translate-y-1/2 z-30 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white shadow-[0_4px_16px_rgba(0,0,0,0.12)] border border-gray-100 items-center justify-center text-[#111317] hover:scale-105 active:scale-95 transition-all cursor-pointer ${
               canScrollRight ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
             }`}
           >
             <ChevronRight className="w-5 h-5" strokeWidth={2.5} />
           </button>
 
-          {/* Cards Horizontal Scroll Track */}
           <div
             ref={scrollRef}
-            className="flex gap-3.5 sm:gap-5 overflow-x-auto scroll-smooth py-2 px-1 snap-x snap-mandatory [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+            className="flex gap-4 sm:gap-5 overflow-x-auto scroll-smooth py-2 px-1 snap-x snap-mandatory [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           >
-            {CAROUSEL_CARDS.map((card) => (
+            {PRISM_CATEGORIES.map((cat) => (
               <Link
-                key={card.id}
-                href={card.href}
-                className="group snap-start shrink-0 w-[240px] sm:w-[270px] lg:w-[280px] bg-white rounded-xl border border-gray-100 shadow-[0_2px_14px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_24px_rgba(0,0,0,0.09)] transition-all duration-300 flex flex-col overflow-hidden hover:-translate-y-0.5 cursor-pointer"
+                key={cat.slug}
+                href={`/products/collection/${cat.slug}`}
+                className="group snap-start shrink-0 w-[210px] sm:w-[250px] lg:w-[265px] bg-white rounded-xl border border-[#E5E4DF] overflow-hidden hover:border-[#111317]/25 hover:shadow-[0_12px_28px_rgba(0,0,0,0.08)] hover:-translate-y-1 transition-all duration-300 flex flex-col"
               >
-                {/* Image Section (Clean Proportion) */}
-                <div className="relative h-40 sm:h-48 md:h-50 w-full overflow-hidden bg-gray-100">
-                  <img
-                    src={card.image}
-                    alt={card.title}
-                    className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
-                    loading="lazy"
-                  />
+                <div className="relative aspect-[4/3] w-full bg-[#F4F5F8] overflow-hidden">
+                  {cat.image && (
+                    <img
+                      src={cat.image}
+                      alt={cat.name}
+                      loading="lazy"
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
+                    />
+                  )}
                 </div>
 
-                {/* Card Information Section */}
-                <div className="p-4 sm:p-5 flex-1 flex flex-col items-center text-center justify-between bg-white">
+                <div className="p-4 flex-1 flex flex-col justify-between gap-3">
                   <div>
-                    <h3 className="text-base sm:text-lg font-bold text-[#222222] group-hover:text-[#E23744] transition-colors leading-snug">
-                      {card.title}
+                    <h3 className="font-display font-bold text-sm sm:text-base text-[#111317] leading-snug">
+                      {cat.name}
                     </h3>
-                    <p className="text-xs text-[#666666] mt-1.5 leading-relaxed max-w-[220px]">
-                      {card.subtitle}
+                    <p className="text-xs text-[#434750] mt-1 line-clamp-2 leading-relaxed">
+                      {CATEGORY_SUBTITLES[cat.slug] ?? `Explore ${cat.name} designs`}
                     </p>
                   </div>
 
-                  {/* Centered Chevron Right */}
-                  <div className="mt-4 flex items-center justify-center">
-                    <ChevronRight
-                      className="w-4 h-4 text-[#222222] group-hover:text-[#E23744] group-hover:translate-x-1 transition-transform"
-                      strokeWidth={2.5}
-                    />
+                  <div className="flex items-center justify-end pt-2 border-t border-[#E5E4DF]">
+                    <ChevronRight className="w-4 h-4 text-[#111317] transition-transform duration-200 group-hover:translate-x-1" />
                   </div>
                 </div>
               </Link>
@@ -203,15 +160,12 @@ export default function OneStopShopGrid() {
           </div>
         </div>
 
-        {/* Bottom Scroll Progress Track with Sliding Dark Pill */}
-        <div className="flex justify-center mt-6 sm:mt-7">
-          <div className="w-24 sm:w-32 h-1 bg-gray-200 rounded-full relative overflow-hidden">
+        {/* Scroll Progress Bar */}
+        <div className="mt-4 flex justify-center">
+          <div className="w-24 sm:w-28 h-[3px] bg-gray-200 rounded-full overflow-hidden">
             <div
-              className="h-full bg-[#222222] rounded-full absolute top-0 left-0 transition-transform duration-100 ease-out"
-              style={{
-                width: "35%",
-                transform: `translateX(${scrollProgress * (100 / 0.35 - 100)}%)`,
-              }}
+              className="h-full bg-[#111317] rounded-full transition-all duration-150"
+              style={{ width: `${Math.max(20, scrollProgress * 100)}%` }}
             />
           </div>
         </div>
