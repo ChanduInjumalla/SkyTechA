@@ -54,9 +54,9 @@ export default function PdfViewerModal({ model, onClose }: PdfViewerModalProps) 
         onClick={(e) => e.stopPropagation()}
       >
         {/* Modal Header */}
-        <div className="flex flex-wrap items-center justify-between gap-3 px-4 sm:px-6 py-3.5 bg-[#1F1F1F] text-white border-b border-white/10">
+        <div className="flex flex-wrap items-center justify-between gap-3 px-4 sm:px-6 py-3.5 bg-[#0E1014] text-white border-b border-white/10">
           <div className="flex items-center gap-3 min-w-0">
-            <div className="w-9 h-9 rounded-lg bg-[#E23744] flex items-center justify-center shrink-0">
+            <div className="w-9 h-9 rounded-lg bg-[#C82333] flex items-center justify-center shrink-0">
               <FileText className="w-4 h-4 text-white" />
             </div>
             <div className="min-w-0">

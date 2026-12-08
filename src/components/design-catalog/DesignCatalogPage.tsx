@@ -135,7 +135,7 @@ export default function DesignCatalogPage({ catalog }: Props) {
         aria-label="Breadcrumb"
         className="border-b border-gray-100 bg-[#FAFAFA] py-2.5 px-4 sm:px-6 lg:px-8 text-xs text-[#757575]"
       >
-        <div className="max-w-7xl mx-auto flex items-center gap-1.5 flex-wrap">
+        <div className="max-w-[1440px] mx-auto flex items-center gap-1.5 flex-wrap">
           <Link href="/" className="hover:text-[#E23744] transition-colors">
             Home
           </Link>
@@ -147,7 +147,7 @@ export default function DesignCatalogPage({ catalog }: Props) {
       </nav>
 
       {/* 2. Category Header / Introduction */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-6">
+      <section className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 pt-8 pb-6">
         <div className="max-w-4xl space-y-3">
           <p className="text-xs uppercase tracking-wider font-semibold text-[#888888]">
             Showing {catalog.totalResults} Results for
@@ -191,7 +191,7 @@ export default function DesignCatalogPage({ catalog }: Props) {
       </section>
 
       {/* 3. Top Trending Designs Carousel Ribbon (Soft Blush / Rose Livspace Style) */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
+      <section className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 pb-8">
         <div className="bg-[#FFF5F5] border border-[#FDE8E8] rounded-2xl p-5 sm:p-7 shadow-xs">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
             <div className="flex items-center gap-3">
@@ -292,7 +292,7 @@ export default function DesignCatalogPage({ catalog }: Props) {
 
       {/* 4. Filter Chips Bar */}
       <section className="sticky top-[72px] sm:top-[80px] z-30 bg-white/95 backdrop-blur-md border-y border-gray-200 py-3 shadow-xs">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
           <div className="flex items-center gap-2 overflow-x-auto scrollbar-none py-1">
             <span className="text-xs font-bold text-[#757575] uppercase tracking-wider shrink-0 mr-1 hidden sm:inline">
               Filter by:
@@ -319,7 +319,7 @@ export default function DesignCatalogPage({ catalog }: Props) {
       </section>
 
       {/* 5. Main Design Grid with In-Grid Promotional Banners (Exact Livspace Pattern) */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <section className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-10">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
           {filteredDesigns.map((design, index) => {
             const isLiked = wishlist[design.id] || false;
@@ -525,7 +525,7 @@ export default function DesignCatalogPage({ catalog }: Props) {
       </section>
 
       {/* 6. "Designs for Every Budget" Lead Capture Block (Exact Image 5 Re-Creation) */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <section className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-10">
         <div className="bg-[#2C1F38] rounded-2xl overflow-hidden shadow-xl grid grid-cols-1 lg:grid-cols-12">
           {/* Left Visual Column */}
           <div className="lg:col-span-7 relative min-h-[300px] sm:min-h-[420px] lg:min-h-full bg-gray-900">
