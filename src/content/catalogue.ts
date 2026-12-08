@@ -28,7 +28,7 @@ export const MAIN_CATEGORIES: MainCategoryDefinition[] = [
     headline: "Architectural Aluminium Window Systems",
     description:
       "Precision-engineered sliding, corner, tilt & turn, vertical slide, casement, top-hung, fixed, and folding window systems across 55 configurations.",
-    cardImage: "/products/categories/windows-card.svg",
+    cardImage: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1000&q=85",
     bannerImage: "/products/categories/windows-banner.svg",
     href: "/products/windows",
     modelCount: 55,
@@ -39,7 +39,7 @@ export const MAIN_CATEGORIES: MainCategoryDefinition[] = [
     headline: "Oxygen Series Aluminium Ventilators",
     description:
       "Purpose-built bathroom, kitchen, and utility ventilation systems combining exhaust fan provisions, adjustable louvers, and frosted glass sashes.",
-    cardImage: "/products/categories/ventilators-card.svg",
+    cardImage: "https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1000&q=85",
     bannerImage: "/products/categories/ventilators-banner.svg",
     href: "/products/ventilators",
     modelCount: 9,
@@ -50,7 +50,7 @@ export const MAIN_CATEGORIES: MainCategoryDefinition[] = [
     headline: "Architectural Aluminium Door Systems",
     description:
       "Full-height hinged and architectural aluminium door profiles across Urban, Vogue, Vogue Plus, Finesse, and Finesse Plus series.",
-    cardImage: "/products/categories/doors-card.svg",
+    cardImage: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85",
     bannerImage: "/products/categories/doors-banner.svg",
     href: "/products/doors",
     modelCount: 12,
@@ -61,7 +61,7 @@ export const MAIN_CATEGORIES: MainCategoryDefinition[] = [
     headline: "Architectural Enhancements & Screening",
     description:
       "Complementary glazing bars, invisible safety grills, movable louvers, glass railings, ZIP screens, pleated meshes, skylights, and blinds.",
-    cardImage: "/products/categories/features-card.svg",
+    cardImage: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1000&q=85",
     bannerImage: "/products/categories/features-banner.svg",
     href: "/products/features",
     modelCount: 9,

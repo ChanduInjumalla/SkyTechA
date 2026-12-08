@@ -66,29 +66,29 @@ export default function WhyChooseUs() {
           </p>
         </div>
 
-        {/* 6-Pillar Architectural Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-white/10 border border-white/10 rounded-xl overflow-hidden">
+        {/* 6-Pillar Architectural Grid (2-col on mobile, 3-col on desktop) */}
+        <div className="grid grid-cols-2 lg:grid-cols-3 gap-px bg-white/10 border border-white/10 rounded-xl overflow-hidden">
           {PILLARS.map((pillar) => {
             const Icon = pillar.icon;
             return (
               <div
                 key={pillar.index}
-                className="bg-[#12151B] hover:bg-[#181C24] transition-colors p-7 sm:p-8 flex flex-col justify-between gap-6"
+                className="bg-[#12151B] hover:bg-[#181C24] transition-colors p-4 sm:p-7 flex flex-col justify-between gap-4 sm:gap-6"
               >
                 <div className="flex items-center justify-between">
-                  <span className="font-mono text-xs font-semibold text-[#C82333]">
+                  <span className="font-mono text-[11px] sm:text-xs font-semibold text-[#C82333]">
                     {pillar.index}
                   </span>
-                  <div className="w-10 h-10 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-gray-200">
-                    <Icon className="w-5 h-5" />
+                  <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-gray-200">
+                    <Icon className="w-4 h-4 sm:w-5 sm:h-5" />
                   </div>
                 </div>
 
                 <div>
-                  <h3 className="font-display font-bold text-lg text-white tracking-tight">
+                  <h3 className="font-display font-bold text-sm sm:text-lg text-white tracking-tight">
                     {pillar.title}
                   </h3>
-                  <p className="mt-2 text-xs sm:text-sm text-gray-400 leading-relaxed">
+                  <p className="hidden sm:block mt-2 text-xs sm:text-sm text-gray-400 leading-relaxed">
                     {pillar.description}
                   </p>
                 </div>
