@@ -1,30 +1,32 @@
 @import "tailwindcss";
 
 :root {
-  /* Livspace MNC Brand Color Space */
+  /* SkyTech Aluminium Architectural MNC Color System */
   --bg-primary: #FFFFFF;
-  --bg-secondary: #F8F9FA;
+  --bg-secondary: #F6F5F2;
   --bg-surface: #FFFFFF;
   --bg-card: #FFFFFF;
-  --bg-subtle: #F4F5F7;
-  
-  --border-light: #EBEBEB;
-  --border-subtle: #E2E4E8;
-  --border-focus: #E23744;
-  
-  --text-primary: #1F1F1F;
-  --text-secondary: #4A4A4A;
-  --text-muted: #757575;
+  --bg-subtle: #EFEDE8;
+  --bg-obsidian: #0E1014;
+  --bg-slate: #161920;
+
+  --border-light: #E5E4DF;
+  --border-subtle: #D8D6CF;
+  --border-focus: #C82333;
+
+  --text-primary: #111317;
+  --text-secondary: #434750;
+  --text-muted: #6B7280;
   --text-inverse: #FFFFFF;
-  
-  /* Livspace Signature Coral Red Accent */
-  --accent-red: #E23744;
-  --accent-red-hover: #C92531;
+
+  /* SkyTech Signature Crimson Accent (Restrained Architectural Use) */
+  --accent-red: #C82333;
+  --accent-red-hover: #A71D2A;
   --accent-red-light: #FDF2F3;
-  --accent-red-subtle: rgba(226, 55, 68, 0.08);
+  --accent-red-subtle: rgba(200, 35, 51, 0.08);
 
   /* Secondary Accents */
-  --accent-gold: #B8860B;
+  --accent-gold: #A68A5B;
   --accent-teal: #0D7A68;
   --whatsapp-green: #25D366;
   --whatsapp-hover: #1EBE5D;

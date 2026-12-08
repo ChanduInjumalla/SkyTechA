@@ -17,23 +17,24 @@ export default function CategoryHeroBanner({
   breadcrumbs,
 }: CategoryHeroBannerProps) {
   return (
-    <section className="relative w-full bg-[#16181D] text-white overflow-hidden border-b border-gray-200">
+    <section className="relative w-full bg-[#0E1014] text-white overflow-hidden border-b border-white/10">
       <div
-        className="absolute inset-0 opacity-25 bg-cover bg-center pointer-events-none"
+        className="absolute inset-0 opacity-20 bg-cover bg-center pointer-events-none"
         style={{ backgroundImage: `url('${bannerImage}')` }}
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-[#121317] via-[#121317]/90 to-[#121317]/65 pointer-events-none" />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#0E1014] via-[#0E1014]/92 to-[#0E1014]/70 pointer-events-none" />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 lg:py-16">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
         <CatalogueBreadcrumbs items={breadcrumbs} light />
 
-        <div className="mt-5 max-w-3xl">
+        <div className="mt-6 max-w-3xl">
           {badgeText && (
-            <span className="inline-block px-3 py-1 rounded-full bg-[#E23744]/20 border border-[#E23744]/40 text-[#FF8A93] text-[11px] font-bold uppercase tracking-wider mb-3">
-              {badgeText}
-            </span>
+            <div className="inline-flex items-center gap-2.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-gray-300 mb-3">
+              <span className="w-5 h-[2px] bg-[#C82333]" />
+              <span>{badgeText}</span>
+            </div>
           )}
-          <h1 className="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight text-white">
+          <h1 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-[-0.03em] text-white">
             {title}
           </h1>
           <p className="mt-3 text-sm sm:text-base text-gray-300 leading-relaxed max-w-2xl">

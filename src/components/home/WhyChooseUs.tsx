@@ -1,119 +1,100 @@
-"use client";
-
 import React from "react";
+import { ShieldCheck, Layers, Ruler, Award, Factory, CheckCircle2 } from "lucide-react";
 
-interface WhyChooseUsCard {
-  id: string;
-  text: string;
-  image: string;
-  alt: string;
-}
-
-const CARDS: WhyChooseUsCard[] = [
+const PILLARS = [
   {
-    id: "happy-homes",
-    text: "1,00,000+ happy homes",
-    image: "/images/why-choose-us/happy-homes.jpg",
-    alt: "1,00,000+ happy homes",
+    index: "01",
+    title: "6063-T6 Architectural Alloy",
+    description:
+      "Virgin-grade extruded aluminium profiles engineered for structural rigidity, coastal corrosion resistance, and slim sightlines.",
+    icon: Layers,
   },
   {
-    id: "cities",
-    text: "100+ cities",
-    image: "/images/why-choose-us/cities.jpg",
-    alt: "100+ cities",
+    index: "02",
+    title: "10-Year Structural Warranty",
+    description:
+      "Backed by factory-controlled powder coating, PVDF, and anodized finishes designed for decades of thermal stability.",
+    icon: ShieldCheck,
   },
   {
-    id: "catalogue-products",
-    text: "20 lakh+ catalogue products",
-    image: "/images/why-choose-us/catalogue-products.jpg",
-    alt: "20 lakh+ catalogue products",
+    index: "03",
+    title: "Laser Site Measurements",
+    description:
+      "Millimeter-accurate site surveys across Hyderabad ensuring airtight EPDM gasket compression and zero water ingress.",
+    icon: Ruler,
   },
   {
-    id: "designers",
-    text: "2,000+ designers",
-    image: "/images/why-choose-us/designers.jpg",
-    alt: "2,000+ designers",
+    index: "04",
+    title: "146-Point QC Inspection",
+    description:
+      "Every frame, corner cleat, roller carriage, and multi-point lock undergoes multi-stage workshop and site verification.",
+    icon: CheckCircle2,
   },
   {
-    id: "warranty",
-    text: "Lifetime warranty¹",
-    image: "/images/why-choose-us/warranty.png",
-    alt: "Lifetime warranty¹",
+    index: "05",
+    title: "In-House Hyderabad Fabrication",
+    description:
+      "Direct manufacturing control from our Hayathnagar workshop — eliminating middlemen and ensuring predictable timelines.",
+    icon: Factory,
   },
   {
-    id: "move-in",
-    text: "45-day move-in guarantee²",
-    image: "/images/why-choose-us/move-in-guarantee.jpg",
-    alt: "45-day move-in guarantee²",
-  },
-  {
-    id: "quality-checks",
-    text: "146 quality checks",
-    image: "/images/why-choose-us/quality-checks.jpg",
-    alt: "146 quality checks",
+    index: "06",
+    title: "45-Day Turnkey Execution",
+    description:
+      "Synchronized delivery of fenestration, 12mm toughened glass, and bespoke architectural interiors under one engineering team.",
+    icon: Award,
   },
 ];
 
 export default function WhyChooseUs() {
-  // Triple items for seamless continuous 60fps infinite right-to-left loop
-  const infiniteCards = [...CARDS, ...CARDS, ...CARDS];
-
   return (
-    <section className="py-8 sm:py-10 bg-[#FBFBFC] border-b border-gray-100 overflow-hidden select-none">
-      {/* Self-contained 60fps GPU Hardware-Accelerated Right-to-Left Infinite Marquee */}
-      <style>{`
-        @keyframes whyChooseUsScroll {
-          0% {
-            transform: translate3d(0, 0, 0);
-          }
-          100% {
-            transform: translate3d(-33.333333%, 0, 0);
-          }
-        }
-        .why-choose-us-scroller {
-          display: flex !important;
-          width: max-content !important;
-          animation: whyChooseUsScroll 28s linear infinite !important;
-          will-change: transform;
-        }
-        .why-choose-us-scroller:hover {
-          animation-play-state: paused;
-        }
-      `}</style>
+    <section className="w-full py-16 sm:py-20 bg-[#0E1014] text-white border-y border-white/10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Editorial Dark Header */}
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-10 mb-12 border-b border-white/10">
+          <div className="max-w-2xl">
+            <div className="inline-flex items-center gap-2.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-gray-400 mb-3">
+              <span className="w-5 h-[2px] bg-[#C82333]" />
+              <span>Engineering Standards</span>
+            </div>
+            <h2 className="font-display font-bold text-3xl sm:text-4xl text-white tracking-[-0.025em]">
+              Why Architects &amp; Builders Choose SkyTech
+            </h2>
+          </div>
+          <p className="text-sm text-gray-400 max-w-md leading-relaxed">
+            Built around precision fabrication, European-grade hardware compatibility, and transparent project accountability.
+          </p>
+        </div>
 
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Section Title */}
-        <h2 className="text-2xl sm:text-3xl lg:text-[32px] font-bold text-[#1F1F1F] tracking-tight font-display text-center mb-6 sm:mb-7">
-          Why choose us
-        </h2>
-
-        {/* Moving Marquee Container (Always Scrolling Right to Left) */}
-        <div className="relative w-full overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_3%,black_97%,transparent)]">
-          <div className="why-choose-us-scroller flex gap-4 sm:gap-6 py-2">
-            {infiniteCards.map((card, idx) => (
+        {/* 6-Pillar Architectural Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-white/10 border border-white/10 rounded-xl overflow-hidden">
+          {PILLARS.map((pillar) => {
+            const Icon = pillar.icon;
+            return (
               <div
-                key={`${card.id}-${idx}`}
-                className="w-[185px] sm:w-[195px] h-[175px] sm:h-[185px] p-5 sm:p-6 bg-white rounded-xl sm:rounded-2xl border border-gray-100/90 shadow-[0_2px_10px_rgba(0,0,0,0.03)] hover:shadow-[0_8px_24px_rgba(0,0,0,0.06)] hover:border-gray-200 transition-all duration-300 flex flex-col items-center justify-center text-center gap-3 shrink-0 group cursor-pointer"
+                key={pillar.index}
+                className="bg-[#12151B] hover:bg-[#181C24] transition-colors p-7 sm:p-8 flex flex-col justify-between gap-6"
               >
-                {/* 80x80 Livspace Icon Badge */}
-                <div className="w-18 h-18 sm:w-20 sm:h-20 shrink-0 flex items-center justify-center overflow-hidden transition-transform duration-300 group-hover:scale-105">
-                  <img
-                    src={card.image}
-                    alt={card.alt}
-                    width={80}
-                    height={80}
-                    className="w-full h-full object-contain"
-                    loading="lazy"
-                  />
+                <div className="flex items-center justify-between">
+                  <span className="font-mono text-xs font-semibold text-[#C82333]">
+                    {pillar.index}
+                  </span>
+                  <div className="w-10 h-10 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-gray-200">
+                    <Icon className="w-5 h-5" />
+                  </div>
                 </div>
 
-                {/* Card Text */}
-                <p className="text-[14px] sm:text-[15px] font-normal text-[#41303E] leading-snug w-full text-center">
-                  {card.text}
-                </p>
+                <div>
+                  <h3 className="font-display font-bold text-lg text-white tracking-tight">
+                    {pillar.title}
+                  </h3>
+                  <p className="mt-2 text-xs sm:text-sm text-gray-400 leading-relaxed">
+                    {pillar.description}
+                  </p>
+                </div>
               </div>
-            ))}
-          </div>
+            );
+          })}
         </div>
       </div>
     </section>

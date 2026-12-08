@@ -48,10 +48,10 @@ export default function SeriesCatalogueView({
                 role="tab"
                 aria-selected={isActive}
                 onClick={() => setActiveSeries(series.slug)}
-                className={`px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E23744] ${
+                className={`px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C82333] ${
                   isActive
-                    ? "bg-[#E23744] text-white shadow-md shadow-[#E23744]/20"
-                    : "bg-white text-[#333333] border border-gray-200 hover:border-[#E23744] hover:text-[#E23744]"
+                    ? "bg-[#111317] text-white border border-[#111317] shadow-sm"
+                    : "bg-white text-[#434750] border border-[#E5E4DF] hover:border-[#111317] hover:text-[#111317]"
                 }`}
               >
                 <span>{series.name}</span>

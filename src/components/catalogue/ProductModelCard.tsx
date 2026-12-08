@@ -15,7 +15,7 @@ export default function ProductModelCard({ model, onOpenPdf }: ProductModelCardP
   const modelUrl = getModelUrl(model);
 
   return (
-    <article className="group bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-xs hover:shadow-[0_12px_32px_rgba(0,0,0,0.08)] hover:-translate-y-1 transition-all duration-300 flex flex-col">
+    <article className="group bg-white rounded-xl border border-[#E5E4DF] overflow-hidden hover:border-[#111317]/30 hover:shadow-[0_16px_36px_rgba(17,19,23,0.08)] hover:-translate-y-1 transition-all duration-300 flex flex-col">
       {/* Clickable Visual Header -> opens PDF viewer or model page */}
       <div
         role={onOpenPdf ? "button" : undefined}

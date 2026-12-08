@@ -1,44 +1,58 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import Button from "@/components/ui/Button";
-import { CONTACT_LINKS } from "@/content/business";
-import {
-  ChevronLeft,
-  ChevronRight,
-  MessageSquare,
-} from "lucide-react";
+import Link from "next/link";
+import { ChevronLeft, ChevronRight, ArrowRight, ShieldCheck } from "lucide-react";
 
 interface HeroSlide {
   id: number;
+  eyebrow: string;
   heading: string;
+  subcopy: string;
   ctaText: string;
   ctaHref: string;
+  secondaryText: string;
+  secondaryHref: string;
   image: string;
 }
 
 const HERO_SLIDES: HeroSlide[] = [
   {
     id: 1,
-    heading: "Want to know how much your windows & interiors will cost?",
-    ctaText: "CALCULATE NOW",
-    ctaHref: "/contact-us",
+    eyebrow: "ARCHITECTURAL FENESTRATION & INTERIORS",
+    heading: "Precision Aluminium Systems Engineered for Modern Architecture.",
+    subcopy:
+      "Bespoke sliding, casement, and structural glazing profiles fabricated to millimeter tolerances for luxury residences and commercial towers.",
+    ctaText: "Explore Product Catalogue",
+    ctaHref: "/products",
+    secondaryText: "Estimate Project Cost",
+    secondaryHref: "/contact-us",
     image:
       "https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?auto=format&fit=crop&w=2000&q=85",
   },
   {
     id: 2,
-    heading: "Introducing Hyderabad's first 10-year warranty*",
-    ctaText: "BOOK FREE CONSULTATION",
-    ctaHref: "/contact-us",
+    eyebrow: "10-YEAR STRUCTURAL WARRANTY • HYDERABAD",
+    heading: "Seamless Indoor–Outdoor Living with Minimal Sightlines.",
+    subcopy:
+      "From slim-interlock villa sliders to acoustic multi-chamber uPVC and 12mm toughened glass partitions.",
+    ctaText: "View Window Systems",
+    ctaHref: "/products/windows",
+    secondaryText: "Book Site Measurement",
+    secondaryHref: "/contact-us",
     image:
       "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=85",
   },
   {
     id: 3,
-    heading: "Home to beautiful windows & interiors",
-    ctaText: "BOOK FREE CONSULTATION",
+    eyebrow: "TURNKEY DESIGN, FABRICATION & EXECUTION",
+    heading: "One Architectural Partner From Blueprint to Handover.",
+    subcopy:
+      "Integrated aluminium fenestration, custom kitchens, anodized wardrobes, and facade cladding under unified engineering supervision.",
+    ctaText: "Consult Our Engineers",
     ctaHref: "/contact-us",
+    secondaryText: "View Recent Projects",
+    secondaryHref: "/projects",
     image:
       "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=2000&q=85",
   },
@@ -50,92 +64,106 @@ export default function HomeHero() {
   useEffect(() => {
     const timer = setInterval(() => {
       setCurrentSlide((prev) => (prev + 1) % HERO_SLIDES.length);
-    }, 6500);
+    }, 7000);
     return () => clearInterval(timer);
   }, []);
 
-  const nextSlide = () => {
-    setCurrentSlide((prev) => (prev + 1) % HERO_SLIDES.length);
-  };
-
-  const prevSlide = () => {
+  const nextSlide = () => setCurrentSlide((prev) => (prev + 1) % HERO_SLIDES.length);
+  const prevSlide = () =>
     setCurrentSlide((prev) => (prev - 1 + HERO_SLIDES.length) % HERO_SLIDES.length);
-  };
 
   const activeSlide = HERO_SLIDES[currentSlide];
 
   return (
-    <div className="relative w-full bg-[#F8F9FA]">
-      {/* 1. 60-65 Viewport Height Livspace Hero Banner */}
-      <section className="relative w-full h-[62vh] sm:h-[65vh] min-h-[420px] max-h-[620px] overflow-hidden bg-gray-900 select-none">
-        {/* Background Image Carousel with Smooth Fade */}
+    <div className="relative w-full bg-[#0E1014]">
+      <section className="relative w-full h-[68vh] sm:h-[74vh] min-h-[480px] max-h-[680px] overflow-hidden bg-[#0E1014] select-none">
         {HERO_SLIDES.map((slide, idx) => (
           <div
             key={slide.id}
-            className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${idx === currentSlide ? "opacity-100 z-10" : "opacity-0 z-0 pointer-events-none"
-              }`}
+            className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
+              idx === currentSlide ? "opacity-100 z-10" : "opacity-0 z-0 pointer-events-none"
+            }`}
           >
             <div
-              className="absolute inset-0 bg-cover bg-center transform transition-transform duration-7000 ease-out scale-105"
+              className="absolute inset-0 bg-cover bg-center transform transition-transform duration-[8000ms] ease-out scale-105"
               style={{ backgroundImage: `url(${slide.image})` }}
             />
-            {/* Livspace Signature Dark Gradient Overlay for Maximum Text Contrast */}
-            <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/45 to-black/30" />
-            <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/40 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#0E1014]/92 via-[#0E1014]/65 to-[#0E1014]/25" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#0E1014]/90 via-transparent to-[#0E1014]/35" />
           </div>
         ))}
 
-        {/* Content Container (Positioned comfortably in lower section) */}
-        <div className="relative z-20 h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-end items-center text-center pb-8 sm:pb-12 md:pb-14">
-          <div className="max-w-4xl w-full space-y-3.5 sm:space-y-5">
-            {/* Main Punchy H1 (Semantic SEO - Exact Livspace Style) */}
-            <h1 className="text-xl sm:text-3xl md:text-5xl font-display font-extrabold text-white tracking-tight drop-shadow-md break-words leading-tight px-2 max-w-[95vw] sm:max-w-[90vw] mx-auto">
+        {/* Editorial Left-Aligned MNC Hero Content */}
+        <div className="relative z-20 h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-between py-10 sm:py-14">
+          <div />
+
+          <div className="max-w-3xl space-y-5">
+            <div className="inline-flex items-center gap-2.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-white/80">
+              <span className="w-6 h-[2px] bg-[#C82333]" />
+              <span>{activeSlide.eyebrow}</span>
+            </div>
+
+            <h1 className="font-display font-bold text-3xl sm:text-5xl lg:text-[54px] text-white tracking-[-0.03em] leading-[1.08]">
               {activeSlide.heading}
             </h1>
 
-            {/* Single Red Cylinder CTA Button (Exact Livspace Style) */}
-            <div className="pt-1 flex items-center justify-center">
-              <Button
-                variant="primary"
-                size="lg"
+            <p className="text-sm sm:text-base text-gray-300 max-w-2xl leading-relaxed font-normal">
+              {activeSlide.subcopy}
+            </p>
+
+            <div className="pt-2 flex flex-wrap items-center gap-3.5">
+              <Link
                 href={activeSlide.ctaHref}
-                className="bg-[#E23744] hover:bg-[#C92531] text-white font-bold px-7 sm:px-9 py-2.5 sm:py-3.5 rounded-full text-xs sm:text-sm shadow-xl tracking-wider uppercase transition-transform hover:scale-105 active:scale-95 w-auto"
+                className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-lg bg-[#C82333] hover:bg-[#A71D2A] text-white text-xs sm:text-sm font-semibold tracking-wide transition-colors shadow-lg shadow-black/25"
               >
-                {activeSlide.ctaText}
-              </Button>
+                <span>{activeSlide.ctaText}</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+
+              <Link
+                href={activeSlide.secondaryHref}
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/20 text-white text-xs sm:text-sm font-semibold tracking-wide transition-colors"
+              >
+                <span>{activeSlide.secondaryText}</span>
+              </Link>
             </div>
           </div>
-        </div>
 
-        {/* Carousel Arrow Controls (Visible on mobile, tablet & desktop) */}
-        <button
-          onClick={prevSlide}
-          aria-label="Previous slide"
-          className="flex absolute left-2 sm:left-6 top-1/2 -translate-y-1/2 z-30 w-8 h-8 sm:w-11 sm:h-11 rounded-full bg-white/85 hover:bg-white text-gray-900 items-center justify-center shadow-md transition-all hover:scale-105 active:scale-95 cursor-pointer backdrop-blur-xs"
-        >
-          <ChevronLeft className="w-5 h-5 sm:w-6 sm:h-6" />
-        </button>
-        <button
-          onClick={nextSlide}
-          aria-label="Next slide"
-          className="flex absolute right-2 sm:right-6 top-1/2 -translate-y-1/2 z-30 w-8 h-8 sm:w-11 sm:h-11 rounded-full bg-white/85 hover:bg-white text-gray-900 items-center justify-center shadow-md transition-all hover:scale-105 active:scale-95 cursor-pointer backdrop-blur-xs"
-        >
-          <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6" />
-        </button>
+          {/* Bottom Architectural Spec & Slide Control Bar */}
+          <div className="flex flex-wrap items-center justify-between gap-4 pt-6 border-t border-white/15">
+            <div className="hidden sm:flex items-center gap-6 text-xs text-gray-300">
+              <span className="inline-flex items-center gap-2">
+                <ShieldCheck className="w-4 h-4 text-[#C82333]" />
+                <span>85 Technical Systems</span>
+              </span>
+              <span className="text-white/20">|</span>
+              <span>6063-T6 Extrusion Profiles</span>
+              <span className="text-white/20">|</span>
+              <span>Hayathnagar Fabrication Hub, Hyderabad</span>
+            </div>
 
-        {/* Carousel Indicator Dots */}
-        <div className="absolute bottom-3 sm:bottom-4 left-1/2 -translate-x-1/2 z-30 flex items-center gap-2">
-          {HERO_SLIDES.map((_, idx) => (
-            <button
-              key={idx}
-              onClick={() => setCurrentSlide(idx)}
-              aria-label={`Go to slide ${idx + 1}`}
-              className={`transition-all duration-300 rounded-full cursor-pointer ${idx === currentSlide
-                  ? "w-7 h-2 bg-[#E23744]"
-                  : "w-2 h-2 bg-white/60 hover:bg-white"
-                }`}
-            />
-          ))}
+            <div className="flex items-center gap-3 ml-auto">
+              <span className="font-mono text-xs text-white/70 mr-1">
+                0{currentSlide + 1} / 0{HERO_SLIDES.length}
+              </span>
+              <button
+                type="button"
+                onClick={prevSlide}
+                aria-label="Previous slide"
+                className="w-9 h-9 rounded-lg bg-white/10 hover:bg-white/20 border border-white/15 text-white flex items-center justify-center transition-colors"
+              >
+                <ChevronLeft className="w-4 h-4" />
+              </button>
+              <button
+                type="button"
+                onClick={nextSlide}
+                aria-label="Next slide"
+                className="w-9 h-9 rounded-lg bg-white/10 hover:bg-white/20 border border-white/15 text-white flex items-center justify-center transition-colors"
+              >
+                <ChevronRight className="w-4 h-4" />
+              </button>
+            </div>
+          </div>
         </div>
       </section>
     </div>
