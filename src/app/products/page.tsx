@@ -21,7 +21,7 @@ export default function ProductsPage() {
         breadcrumbs={[{ label: "Products" }]}
       />
 
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <section className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-8 sm:py-12">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {MAIN_CATEGORIES.map((category) => (
             <Link

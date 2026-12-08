@@ -24,16 +24,7 @@ export default function WindowsCategoryPage() {
         ]}
       />
 
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
-        <div className="mb-8 sm:mb-10 max-w-2xl">
-          <h2 className="font-display font-bold text-2xl sm:text-3xl text-[#1F1F1F]">
-            Window Categories
-          </h2>
-          <p className="mt-2 text-sm sm:text-base text-[#555555]">
-            Select a window system below to explore profile series, interactive mechanism previews, and individual model technical brochures.
-          </p>
-        </div>
-
+      <section className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-8 sm:py-10">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {WINDOW_SUBCATEGORIES.map((sub) => (
               <Link
