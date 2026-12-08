@@ -1,5 +1,6 @@
 import React from "react";
 import HomeHero from "@/components/home/HomeHero";
+import OurKeyProductsSection from "@/components/home/OurKeyProductsSection";
 import OneStopShopGrid from "@/components/home/OneStopShopGrid";
 import DesignInspirationGallery from "@/components/home/DesignInspirationGallery";
 import WhyChooseUs from "@/components/home/WhyChooseUs";
@@ -13,7 +14,10 @@ export default function HomePage() {
       {/* 1. Full Hero Carousel Banner */}
       <HomeHero />
 
-      {/* 2. One-Stop Shop for All Things Interiors (Carousel Slider) */}
+      {/* 2. NEW: Our Key Products Section */}
+      <OurKeyProductsSection />
+
+      {/* 3. One-Stop Shop for All Things Interiors (Carousel Slider) */}
       <OneStopShopGrid />
 
       {/* 3. Design Inspiration & Recent Hyderabad Projects Gallery */}

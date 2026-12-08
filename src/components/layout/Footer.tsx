@@ -103,32 +103,37 @@ export default function Footer() {
           {/* Aluminium & uPVC Columns */}
           <div className="space-y-3">
             <span className="text-xs font-bold uppercase tracking-wider text-[#1F1F1F] block">
-              Aluminium & uPVC
+              Product Catalogue
             </span>
             <ul className="space-y-2 text-xs text-[#555555]">
               <li>
-                <Link href="/aluminium-windows" className="hover:text-[#E23744] transition-colors">
-                  Aluminium Windows
+                <Link href="/products" className="hover:text-[#E23744] transition-colors font-semibold text-[#1F1F1F]">
+                  All Products (85 Models)
                 </Link>
               </li>
               <li>
-                <Link href="/aluminium-domal-windows" className="hover:text-[#E23744] transition-colors">
-                  Domal Windows Series
+                <Link href="/products/windows" className="hover:text-[#E23744] transition-colors">
+                  Windows (55 Models)
                 </Link>
               </li>
               <li>
-                <Link href="/aluminium-sliding-windows" className="hover:text-[#E23744] transition-colors">
-                  Sliding Windows
+                <Link href="/products/windows/sliding" className="hover:text-[#E23744] transition-colors">
+                  Sliding Windows (25 Models)
                 </Link>
               </li>
               <li>
-                <Link href="/profile-doors-45mm" className="hover:text-[#E23744] transition-colors">
-                  45mm Profile Doors
+                <Link href="/products/ventilators" className="hover:text-[#E23744] transition-colors">
+                  Ventilators – Oxygen Series
                 </Link>
               </li>
               <li>
-                <Link href="/telescopic-partitions-16x45" className="hover:text-[#E23744] transition-colors">
-                  Telescopic Partition 16x45
+                <Link href="/products/doors" className="hover:text-[#E23744] transition-colors">
+                  Doors (5 Series)
+                </Link>
+              </li>
+              <li>
+                <Link href="/products/features" className="hover:text-[#E23744] transition-colors">
+                  Features &amp; Screening
                 </Link>
               </li>
               <li>

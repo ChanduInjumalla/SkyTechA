@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F3F5F8"/>
+    </linearGradient>
+    <linearGradient id="aluDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3A3F47"/>
+      <stop offset="50%" stop-color="#22262C"/>
+      <stop offset="100%" stop-color="#14171A"/>
+    </linearGradient>
+    <linearGradient id="aluSilver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E5E9F0"/>
+      <stop offset="50%" stop-color="#BCC4D0"/>
+      <stop offset="100%" stop-color="#8B95A5"/>
+    </linearGradient>
+    <linearGradient id="aluBronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8C735B"/>
+      <stop offset="50%" stop-color="#5D4A38"/>
+      <stop offset="100%" stop-color="#3B2E22"/>
+    </linearGradient>
+    <linearGradient id="aluNavy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4A5A7B"/>
+      <stop offset="50%" stop-color="#33405C"/>
+      <stop offset="100%" stop-color="#1F273B"/>
+    </linearGradient>
+    <linearGradient id="glassGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DDF2F8" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#B8E0EC" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#90CBDD" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="frostedGlass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EBF2F7" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#D4E1EC" stop-opacity="0.88"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#studioBg)"/>
+  
+      <ellipse cx="400" cy="495" rx="230" ry="26" fill="#0F172A" opacity="0.08"/>
+      <g filter="url(#softShadow)">
+        <!-- Bottom Track Base -->
+        <polygon points="150,420 560,260 660,310 250,470" fill="url(#aluBronze)"/>
+        <polygon points="150,420 250,470 250,492 150,442" fill="#181C22"/>
+        <polygon points="250,470 660,310 660,332 250,492" fill="#2A303B"/>
+        <!-- SS Roller Rail -->
+        <line x1="205" y1="432" x2="600" y2="278" stroke="#E2E8F0" stroke-width="4" stroke-linecap="round"/>
+        <line x1="230" y1="445" x2="625" y2="291" stroke="#CBD5E1" stroke-width="4" stroke-linecap="round"/>
+        <!-- Back Sash Extrusion + Glass -->
+        <polygon points="210,165 480,60 480,295 210,400" fill="url(#glassGrad)" stroke="#7DD3FC" stroke-width="2"/>
+        <polygon points="335,116 368,103 368,338 335,351" fill="url(#aluBronze)"/>
+        <polygon points="368,103 386,112 386,347 368,338" fill="#141820"/>
+        <!-- Front Interlock Extrusion + Glass -->
+        <polygon points="285,205 605,80 605,315 285,440" fill="url(#glassGrad)" stroke="#7DD3FC" stroke-width="2"/>
+        <polygon points="365,173 402,159 402,394 365,408" fill="url(#aluBronze)"/>
+        <polygon points="402,159 422,169 422,404 402,394" fill="#1E242E"/>
+        <!-- Hollow Chamber Cutaway Top -->
+        <polygon points="335,116 368,103 386,112 353,125" fill="#E2E8F0"/>
+        <polygon points="344,116 365,108 375,113 354,121" fill="#1E293B"/>
+        <polygon points="365,173 402,159 422,169 385,183" fill="#E2E8F0"/>
+        <polygon points="374,173 398,164 410,170 386,179" fill="#1E293B"/>
+      </g>
+      <rect x="36" y="36" width="8" height="36" rx="4" fill="#E23744"/>
+    
+</svg>

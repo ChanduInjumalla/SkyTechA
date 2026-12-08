@@ -25,6 +25,10 @@ import {
   Eye,
   Info,
 } from "lucide-react";
+import {
+  MAIN_CATEGORIES,
+  WINDOW_SUBCATEGORIES,
+} from "@/content/catalogue";
 import Button from "@/components/ui/Button";
 import { BrandBadge } from "@/components/ui/BrandLogo";
 
@@ -35,12 +39,12 @@ interface MobileDrawerProps {
 
 export default function MobileDrawer({ isOpen, onClose }: MobileDrawerProps) {
   const [openSection, setOpenSection] = useState<
-    "design" | "windows" | "calculators" | "more" | null
-  >(null);
+    "products" | "design" | "windows" | "calculators" | "more" | null
+  >("products");
 
   if (!isOpen) return null;
 
-  const toggleSection = (section: "design" | "windows" | "calculators" | "more") => {
+  const toggleSection = (section: "products" | "design" | "windows" | "calculators" | "more") => {
     setOpenSection(openSection === section ? null : section);
   };
 
@@ -85,6 +89,61 @@ export default function MobileDrawer({ isOpen, onClose }: MobileDrawerProps) {
           
           {/* Main Navigation Rows */}
           <div className="py-2 space-y-1">
+            {/* 0. Products Catalogue Dropdown */}
+            <div>
+              <button
+                type="button"
+                onClick={() => toggleSection("products")}
+                className="w-full flex items-center justify-between py-3 px-2 text-base font-bold text-[#E23744] hover:bg-gray-50 rounded-lg transition-colors"
+              >
+                <span className="flex items-center gap-2.5">
+                  <Layers className="w-4 h-4 text-[#E23744]" />
+                  <span>Products Catalogue</span>
+                </span>
+                <ChevronDown
+                  className={`w-4 h-4 text-gray-400 transition-transform ${
+                    openSection === "products" ? "rotate-180 text-[#E23744]" : ""
+                  }`}
+                />
+              </button>
+              {openSection === "products" && (
+                <div className="pl-9 pr-2 pb-3 space-y-1.5">
+                  <Link
+                    href="/products"
+                    onClick={onClose}
+                    className="block py-1.5 text-sm font-semibold text-[#1F1F1F] hover:text-[#E23744]"
+                  >
+                    All Products (85 Models)
+                  </Link>
+                  {MAIN_CATEGORIES.map((cat) => (
+                    <Link
+                      key={cat.slug}
+                      href={cat.href}
+                      onClick={onClose}
+                      className="block py-1.5 text-sm font-medium text-[#333333] hover:text-[#E23744]"
+                    >
+                      {cat.name} ({cat.modelCount})
+                    </Link>
+                  ))}
+                  <div className="pt-1 border-t border-gray-100">
+                    <p className="text-[10px] font-bold uppercase tracking-wider text-gray-400 py-1">
+                      Windows Subcategories
+                    </p>
+                    {WINDOW_SUBCATEGORIES.map((sub) => (
+                      <Link
+                        key={sub.slug}
+                        href={`/products/windows/${sub.slug}`}
+                        onClick={onClose}
+                        className="block py-1 text-xs text-[#555555] hover:text-[#E23744]"
+                      >
+                        {sub.name}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </div>
+
             {/* 1. Design Ideas Dropdown */}
             <div>
               <button
