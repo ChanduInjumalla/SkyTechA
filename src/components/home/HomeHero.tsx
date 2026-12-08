@@ -56,7 +56,7 @@ export default function HomeHero() {
   const activeSlide = HERO_SLIDES[currentSlide];
 
   return (
-    <section className="relative w-full h-[64vh] sm:h-[72vh] min-h-[440px] max-h-[660px] overflow-hidden bg-[#0E1014] select-none">
+    <section className="relative w-full h-[46vh] min-h-[340px] sm:h-[68vh] sm:min-h-[480px] max-h-[660px] overflow-hidden bg-[#0E1014] select-none">
       {HERO_SLIDES.map((slide, idx) => (
         <div
           key={slide.id}

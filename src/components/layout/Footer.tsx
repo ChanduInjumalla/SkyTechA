@@ -16,20 +16,20 @@ export default function Footer() {
     <footer className="bg-[#0E1014] border-t border-white/10 text-gray-400 mt-auto">
 
       {/* Main Footer Directory */}
-      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-14">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
+      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-8 sm:py-10">
+        <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-5 gap-6 sm:gap-8">
           {/* Brand & Exact NAP Column */}
-          <div className="lg:col-span-2 space-y-4">
+          <div className="col-span-2 space-y-3">
             <Link href="/" className="inline-flex items-center gap-3 group">
-              <BrandLogoDark className="h-14 w-auto" />
+              <BrandLogoDark className="h-11 sm:h-12 w-auto" />
             </Link>
 
             <p className="text-xs text-gray-400 leading-relaxed max-w-sm">
-              Custom fabrication and engineering systems for luxury residences, commercial high-rises, retail spaces, and institutional facilities across Hyderabad.
+              Precision architectural aluminium, uPVC, glass, and turnkey interior systems across Hyderabad.
             </p>
 
             {/* Strict NAP Verification */}
-            <div className="pt-2 space-y-2.5 text-xs text-gray-300">
+            <div className="pt-1 space-y-1.5 text-xs text-gray-300">
               <div className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-[#C82333] shrink-0 mt-0.5" />
                 <address className="not-italic leading-relaxed text-gray-300">
@@ -232,7 +232,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom Rights & Local Authority Row */}
-        <div className="mt-12 pt-6 border-t border-white/10 flex flex-col md:flex-row items-center justify-between text-xs text-gray-500 gap-4">
+        <div className="mt-8 pt-5 border-t border-white/10 flex flex-col md:flex-row items-center justify-between text-xs text-gray-500 gap-3">
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
             <span>© {currentYear} SKY TECH WINDOWS. All rights reserved.</span>
             <span className="hidden md:inline text-white/20">•</span>

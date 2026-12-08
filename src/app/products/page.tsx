@@ -35,9 +35,6 @@ export default function ProductsPage() {
                   alt={`SkyTech Aluminium ${category.name}`}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
-                <span className="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/95 text-[#1F1F1F] text-[11px] font-bold shadow-xs">
-                  {category.modelCount} Models
-                </span>
               </div>
 
               <div className="p-5 flex-1 flex flex-col justify-between gap-4">

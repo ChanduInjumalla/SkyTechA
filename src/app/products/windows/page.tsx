@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CategoryHeroBanner from "@/components/catalogue/CategoryHeroBanner";
-import { WINDOW_SUBCATEGORIES, getModelsBySubcategory } from "@/content/catalogue";
+import { WINDOW_SUBCATEGORIES } from "@/content/catalogue";
 import { ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -35,9 +35,7 @@ export default function WindowsCategoryPage() {
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {WINDOW_SUBCATEGORIES.map((sub) => {
-            const count = getModelsBySubcategory(sub.slug).length;
-            return (
+          {WINDOW_SUBCATEGORIES.map((sub) => (
               <Link
                 key={sub.slug}
                 href={`/products/windows/${sub.slug}`}
@@ -50,9 +48,6 @@ export default function WindowsCategoryPage() {
                     loading="lazy"
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
-                  <span className="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/95 text-[#1F1F1F] text-[11px] font-bold shadow-xs">
-                    {count} {count === 1 ? "Model" : "Models"}
-                  </span>
                 </div>
 
                 <div className="p-5 flex-1 flex flex-col justify-between gap-4">
@@ -71,8 +66,7 @@ export default function WindowsCategoryPage() {
                   </span>
                 </div>
               </Link>
-            );
-          })}
+          ))}
         </div>
       </section>
     </div>

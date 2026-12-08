@@ -105,37 +105,37 @@ export default function TestimonialsSection() {
           </div>
         </div>
 
-        {/* Clean Responsive Grid: 1 col phone, 2 col tablet, 4 col desktop (or 2 col when filtered) */}
+        {/* Clean Responsive Grid: 2 col phone/tablet, 4 col desktop (or 2 col when filtered) */}
         <div
-          className={`grid gap-6 ${
+          className={`grid gap-3 sm:gap-6 ${
             filteredReviews.length <= 2
-              ? "grid-cols-1 md:grid-cols-2"
-              : "grid-cols-1 sm:grid-cols-2 lg:grid-cols-4"
+              ? "grid-cols-2"
+              : "grid-cols-2 lg:grid-cols-4"
           }`}
         >
           {filteredReviews.map((review) => (
             <article
               key={review.id}
-              className="flex flex-col justify-between p-6 rounded-xl border border-[#E5E4DF] bg-[#FAF9F7]"
+              className="flex flex-col justify-between p-3.5 sm:p-6 rounded-xl border border-[#E5E4DF] bg-[#FAF9F7]"
             >
               <div>
-                <div className="flex items-center gap-1 mb-4">
+                <div className="flex items-center gap-0.5 sm:gap-1 mb-2.5 sm:mb-4">
                   {Array.from({ length: review.rating }).map((_, idx) => (
                     <Star
                       key={idx}
-                      className="w-3.5 h-3.5 fill-[#C82333] text-[#C82333]"
+                      className="w-3 h-3 sm:w-3.5 sm:h-3.5 fill-[#C82333] text-[#C82333]"
                     />
                   ))}
                 </div>
-                <p className="text-xs sm:text-sm text-[#111317] leading-relaxed">
+                <p className="text-[11px] sm:text-sm text-[#111317] leading-relaxed line-clamp-5 sm:line-clamp-none">
                   &ldquo;{review.quote}&rdquo;
                 </p>
               </div>
 
-              <div className="mt-6 pt-4 border-t border-[#E5E4DF]">
-                <p className="text-xs font-bold text-[#111317]">{review.clientType}</p>
-                <p className="text-[11px] text-[#6B7280] mt-0.5">
-                  {review.project} • {review.location}
+              <div className="mt-3 sm:mt-6 pt-3 sm:pt-4 border-t border-[#E5E4DF]">
+                <p className="text-[11px] sm:text-xs font-bold text-[#111317]">{review.clientType}</p>
+                <p className="text-[10px] sm:text-[11px] text-[#6B7280] mt-0.5 line-clamp-1">
+                  {review.location}
                 </p>
               </div>
             </article>
