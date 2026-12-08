@@ -92,19 +92,19 @@ export const EXPLORE_OFFERINGS: OfferingCard[] = [
     title: "LED & Designer Mirrors",
     subtitle: "Backlit, Laser-Etched & SS PVD Mirrors",
     href: "/products/collection/led-mirror",
-    image: "https://prismglass1.ragecoffee.in/wp-content/uploads/2026/06/92-2.png",
+    image: "/images/prism/dd3cc704-92-2.png",
   },
   {
     title: "Doors & Partitions",
     subtitle: "Aluminium Doors, Synchro & SS PVD Partitions",
     href: "/products/doors",
-    image: "https://prismglass1.ragecoffee.in/wp-content/uploads/2026/08/Synchro-Sliding-Partition.webp",
+    image: "/images/prism/da3646df-Synchro-Sliding-Partition.webp",
   },
   {
     title: "Wardrobes & Showers",
     subtitle: "Aluminium Closets & PVD Shower Cubicles",
     href: "/products/collection/aluminium-wardrobe",
-    image: "https://prismglass1.ragecoffee.in/wp-content/uploads/2026/06/Openable-wardrobe-image.png",
+    image: "/images/prism/c674c02b-Openable-wardrobe-image.png",
   },
 ];
 

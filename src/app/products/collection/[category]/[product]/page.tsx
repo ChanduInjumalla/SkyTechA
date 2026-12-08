@@ -30,12 +30,20 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const cat = getPrismCategory(category);
   const prod = getPrismProduct(category, product);
   if (!cat || !prod) return {};
+  const title = `${prod.name} | ${cat.name} | SkyTech Aluminium`;
+  const description =
+    prod.shortDescription ||
+    prod.description ||
+    `${prod.name} in ${cat.name} by SkyTech Aluminium Hyderabad.`;
+  const image = prod.images[0] || cat.image;
   return {
-    title: `${prod.name} | ${cat.name} | SkyTech Aluminium`,
-    description:
-      prod.shortDescription ||
-      prod.description ||
-      `${prod.name} in ${cat.name} by SkyTech Aluminium Hyderabad.`,
+    title,
+    description,
+    openGraph: {
+      title,
+      description,
+      images: image ? [{ url: image, alt: prod.name }] : undefined,
+    },
   };
 }
 
@@ -49,5 +57,48 @@ export default async function PrismProductDetailPage({ params }: PageProps) {
     .filter((p) => p.id !== prod.id)
     .slice(0, 4);
 
-  return <PrismProductDetailView category={cat} product={prod} related={related} />;
+  const jsonLd = [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://skytechwindows.com" },
+        { "@type": "ListItem", position: 2, name: "Products", item: "https://skytechwindows.com/products" },
+        {
+          "@type": "ListItem",
+          position: 3,
+          name: cat.name,
+          item: `https://skytechwindows.com/products/collection/${cat.slug}`,
+        },
+        {
+          "@type": "ListItem",
+          position: 4,
+          name: prod.name,
+          item: `https://skytechwindows.com/products/collection/${cat.slug}/${prod.slug}`,
+        },
+      ],
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      name: prod.name,
+      category: cat.name,
+      description:
+        prod.shortDescription ||
+        prod.description ||
+        `${prod.name} in ${cat.name} by SkyTech Aluminium Hyderabad.`,
+      image: prod.images.length > 0 ? prod.images : [cat.image],
+      brand: { "@type": "Brand", name: "SkyTech Aluminium" },
+    },
+  ];
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <PrismProductDetailView category={cat} product={prod} related={related} />
+    </>
+  );
 }

@@ -50,7 +50,7 @@ export const MAIN_CATEGORIES: MainCategoryDefinition[] = [
     headline: "Architectural Aluminium Door Systems",
     description:
       "Full-height hinged and architectural aluminium door profiles across Urban, Vogue, Vogue Plus, Finesse, and Finesse Plus series.",
-    cardImage: "https://prismglass1.ragecoffee.in/wp-content/uploads/2026/08/Synchro-Sliding-Partition.webp",
+    cardImage: "/images/prism/da3646df-Synchro-Sliding-Partition.webp",
     bannerImage: "/products/categories/doors-banner.svg",
     href: "/products/doors",
     modelCount: 12,
