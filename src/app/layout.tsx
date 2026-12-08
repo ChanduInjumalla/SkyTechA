@@ -4,6 +4,7 @@ import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import FloatingWhatsApp from "@/components/ui/FloatingWhatsApp";
+import { BUSINESS_INFO } from "@/content/business";
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -37,6 +38,19 @@ export const metadata: Metadata = {
   description:
     "Leading architectural systems in Hyderabad. Aluminium Domal windows, slim profile doors, 16x45 telescopic partitions, structural glazing, ACP/HPL cladding and turnkey interior execution.",
   metadataBase: new URL("https://skytechwindows.com"),
+  alternates: {
+    canonical: "./",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
   icons: {
     icon: [
       { url: "/icon.png", type: "image/png" },
@@ -46,6 +60,8 @@ export const metadata: Metadata = {
     ],
   },
   openGraph: {
+    type: "website",
+    siteName: "SkyTech Aluminium",
     title: "SkyTech Aluminium | Precision Aluminium & Architectural Systems",
     description:
       "Bespoke aluminium windows, ventilators, doors, structural glazing, and turnkey architectural interiors in Hyderabad.",
@@ -57,6 +73,13 @@ export const metadata: Metadata = {
         alt: "SkyTech Aluminium Logo",
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "SkyTech Aluminium | Precision Aluminium & Architectural Systems",
+    description:
+      "Bespoke aluminium windows, ventilators, doors, structural glazing, and turnkey architectural interiors in Hyderabad.",
+    images: ["/images/logo/skytech-logo-dark.jpg"],
   },
   keywords: [
     "aluminium windows Hyderabad",
@@ -81,6 +104,31 @@ export default function RootLayout({
       className={`${fontDisplay.variable} ${fontBody.variable} ${fontMono.variable}`}
     >
       <body className="min-h-screen flex flex-col bg-[#FAF9F5] text-[#1F1F1F] selection:bg-[#E23744]/20 selection:text-[#E23744] antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "HomeAndConstructionBusiness",
+              name: BUSINESS_INFO.name,
+              description: BUSINESS_INFO.tagline,
+              url: "https://skytechwindows.com",
+              telephone: `+91-${BUSINESS_INFO.mobile}`,
+              email: BUSINESS_INFO.email,
+              image: "https://skytechwindows.com/images/logo/skytech-logo-dark.jpg",
+              sameAs: [BUSINESS_INFO.instagram],
+              address: {
+                "@type": "PostalAddress",
+                streetAddress: `${BUSINESS_INFO.address.street}, ${BUSINESS_INFO.address.colony}`,
+                addressLocality: BUSINESS_INFO.address.area,
+                addressRegion: BUSINESS_INFO.address.state,
+                postalCode: BUSINESS_INFO.address.pincode,
+                addressCountry: "IN",
+              },
+              areaServed: BUSINESS_INFO.serviceAreas,
+            }),
+          }}
+        />
         {/* Skip to Main Content Link for A11y */}
         <a
           href="#main-content"
