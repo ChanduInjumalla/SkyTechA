@@ -31,12 +31,36 @@ const NAME_FIXES: Record<string, string> = {
   "framless-shower": "Frameless Shower",
 };
 
-export const PRISM_CATEGORIES: PrismCategory[] = (rawCatalog.categories as PrismCategory[]).map(
-  (c) => ({
+const CATEGORY_ORDER = [
+  "led-mirror",
+  "designer-mirror",
+  "aluminium-wardrobe",
+  "aluminium-partition",
+  "ss-pvd-shower-cubicle",
+  "ss-pvd-fix-partition",
+  "stain-glass",
+  "fabric-lamination-glass",
+  "3d-embossed-glass",
+  "pdlc-glass",
+  "aluminium-shower-cubicle",
+  "synchro-sliding-partition",
+  "framless-shower",
+  "openable-wardrobe-series",
+  "sliding-wardrobe",
+  "shelf-series",
+  "wardrobe-accessories",
+];
+
+export const PRISM_CATEGORIES: PrismCategory[] = (rawCatalog.categories as PrismCategory[])
+  .map((c) => ({
     ...c,
     name: NAME_FIXES[c.slug] ?? c.name,
-  })
-);
+  }))
+  .sort((a, b) => {
+    const ia = CATEGORY_ORDER.indexOf(a.slug);
+    const ib = CATEGORY_ORDER.indexOf(b.slug);
+    return (ia === -1 ? 999 : ia) - (ib === -1 ? 999 : ib);
+  });
 
 export const PRISM_PRODUCTS: PrismProduct[] = rawCatalog.products as PrismProduct[];
 

@@ -111,6 +111,13 @@
       "slug": "wardrobe-accessories",
       "count": 13,
       "image": "https://prismglass1.ragecoffee.in/wp-content/uploads/2026/09/Soft-Close-Top-Install-trousers-rack-2.webp"
+    },
+    {
+      "id": 999,
+      "name": "PDLC Smart Glass",
+      "slug": "pdlc-glass",
+      "count": 1,
+      "image": "https://prismglass1.ragecoffee.in/wp-content/uploads/2026/08/PDLC-Glass.png"
     }
   ],
   "products": [
@@ -6525,6 +6532,20 @@
       "description": "",
       "images": [
         "https://prismglass1.ragecoffee.in/wp-content/uploads/2026/05/1-1.png"
+      ],
+      "attributes": []
+    },
+    {
+      "id": 13572,
+      "name": "PDLC Switchable Smart Glass",
+      "slug": "smart-glass",
+      "categories": [
+        "pdlc-glass"
+      ],
+      "shortDescription": "PDLC Glass/Smart Glass/ Switchable Glass PDLC (Polymer Dispersed Liquid Crystal) glass, often referred to as “smart glass” or “switchable glass”, is a cutting-edge product that allows users to alternate between transparent and opaque states on-demand. Incorporating liquid crystal molecules inside a polymer matrix, PDLC glass transitions between clear and frosted with the simple flip of a switch. Applications of PDLC Glass Offices : Meeting rooms, cabins, and partition walls. Homes : Bathroom windows, front doors, and room dividers. Retail Spaces : Changing rooms, showcase displays, and store fronts. Healthcare Facilities : Patient rooms, ICUs, and operational theaters. Hotels & Restaurants : Entrance doors, partition walls, and VIP sections. Customization Options Tailor your PDLC glass to suit specific needs: Sizes : From small windows to expansive glass walls.",
+      "description": "Switchable PDLC Smart Glass transitions instantaneously between transparent and frosted privacy states at the touch of a button.",
+      "images": [
+        "https://prismglass1.ragecoffee.in/wp-content/uploads/2026/08/PDLC-Glass.png"
       ],
       "attributes": []
     }

@@ -20,6 +20,7 @@ const CATEGORY_SUBTITLES: Record<string, string> = {
   "ss-pvd-shower-cubicle": "Luxury PVD finish shower cubicles",
   "framless-shower": "Minimalist toughened glass enclosures",
   "3d-embossed-glass": "Textured architectural feature glass",
+  "pdlc-glass": "Switchable smart privacy glass",
   "fabric-lamination-glass": "Laminated fabric safety & decor glass",
   "stain-glass": "Artistic stained architectural glazing",
 };
