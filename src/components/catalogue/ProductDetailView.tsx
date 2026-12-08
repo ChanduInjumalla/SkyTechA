@@ -112,9 +112,9 @@ export default function ProductDetailView({
 
             {/* Verification Notice */}
             {model.verificationStatus !== "reference-verified" ? (
-              <div className="rounded-xl bg-amber-50 border border-amber-200 p-4 flex items-start gap-3">
-                <ShieldAlert className="w-5 h-5 text-amber-700 shrink-0 mt-0.5" />
-                <div className="text-xs text-amber-900 space-y-1">
+              <div className="rounded-xl bg-[#F6F5F2] border border-[#E5E4DF] p-4 flex items-start gap-3">
+                <ShieldAlert className="w-5 h-5 text-[#434750] shrink-0 mt-0.5" />
+                <div className="text-xs text-[#111317] space-y-1">
                   <p className="font-bold">
                     Preliminary Product Brochure – Technical Specifications Subject to Confirmation
                   </p>

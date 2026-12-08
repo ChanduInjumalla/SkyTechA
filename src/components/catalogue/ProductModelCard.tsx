@@ -4,7 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { ProductModel } from "@/types/catalogue";
 import { getModelUrl, getWhatsAppEnquiryUrl } from "@/content/catalogue";
-import { FileText, Download, MessageCircle, ArrowUpRight, ShieldAlert } from "lucide-react";
+import { FileText, Download, MessageCircle, ArrowUpRight } from "lucide-react";
 
 interface ProductModelCardProps {
   model: ProductModel;
@@ -31,29 +31,20 @@ export default function ProductModelCard({ model, onOpenPdf }: ProductModelCardP
               }
             : undefined
         }
-        className="relative aspect-[4/3] bg-[#F8F9FA] border-b border-gray-100 overflow-hidden cursor-pointer flex items-center justify-center p-4"
+        className="relative aspect-[4/3] bg-[#F4F5F8] border-b border-[#E5E4DF] overflow-hidden cursor-pointer flex items-center justify-center"
       >
         <img
           src={model.mainImage}
           alt={`${model.seriesName} ${model.name}`}
           loading="lazy"
-          className="w-full h-full object-contain transition-transform duration-500 group-hover:scale-105"
+          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
         />
 
-        {/* Top Badges */}
-        <div className="absolute top-3 left-3 right-3 flex items-center justify-between gap-2 pointer-events-none">
-          <span className="px-2.5 py-1 rounded-full bg-white/95 border border-gray-200 text-[11px] font-semibold text-[#1F1F1F] shadow-xs">
+        {/* Top Series Label */}
+        <div className="absolute top-3 left-3 pointer-events-none">
+          <span className="px-2.5 py-1 rounded-md bg-white/95 border border-[#E5E4DF] text-[11px] font-semibold text-[#111317]">
             {model.seriesName}
           </span>
-          {model.verificationStatus !== "reference-verified" && (
-            <span
-              title="Preliminary specification – pending confirmation by SkyTech technical team"
-              className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-50 border border-amber-200 text-[10px] font-semibold text-amber-800"
-            >
-              <ShieldAlert className="w-3 h-3" />
-              Preliminary
-            </span>
-          )}
         </div>
 
         {/* Hover PDF Cue */}
