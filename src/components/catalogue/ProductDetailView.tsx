@@ -50,12 +50,12 @@ export default function ProductDetailView({
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://skytechwindows.com" },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.skytechaluminium.in" },
         ...breadcrumbs.map((b, idx) => ({
           "@type": "ListItem",
           position: idx + 2,
           name: b.label,
-          ...(b.href ? { item: `https://skytechwindows.com${b.href}` } : {}),
+          ...(b.href ? { item: `https://www.skytechaluminium.in${b.href}` } : {}),
         })),
       ],
     },

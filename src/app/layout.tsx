@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   title: "SkyTech Aluminium | Precision Aluminium, uPVC & Architectural Systems Hyderabad",
   description:
     "Leading architectural systems in Hyderabad. Aluminium Domal windows, slim profile doors, 16x45 telescopic partitions, structural glazing, ACP/HPL cladding and turnkey interior execution.",
-  metadataBase: new URL("https://skytechwindows.com"),
+  metadataBase: new URL("https://www.skytechaluminium.in"),
   alternates: {
     canonical: "./",
   },
@@ -124,10 +124,10 @@ export default function RootLayout({
               "@type": "HomeAndConstructionBusiness",
               name: BUSINESS_INFO.name,
               description: BUSINESS_INFO.tagline,
-              url: "https://skytechwindows.com",
+              url: "https://www.skytechaluminium.in",
               telephone: `+91-${BUSINESS_INFO.mobile}`,
               email: BUSINESS_INFO.email,
-              image: "https://skytechwindows.com/images/logo/skytech-logo-dark.jpg",
+              image: "https://www.skytechaluminium.in/images/logo/skytech-logo-dark.jpg",
               sameAs: [BUSINESS_INFO.instagram],
               address: {
                 "@type": "PostalAddress",

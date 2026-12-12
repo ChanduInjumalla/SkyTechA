@@ -9,7 +9,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/admin", "/api/"],
       },
     ],
-    sitemap: "https://skytechwindows.com/sitemap.xml",
-    host: "https://skytechwindows.com",
+    sitemap: "https://www.skytechaluminium.in/sitemap.xml",
+    host: "https://www.skytechaluminium.in",
   };
 }

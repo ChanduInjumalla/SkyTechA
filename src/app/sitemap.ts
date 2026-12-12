@@ -7,7 +7,7 @@ import {
 } from "@/content/catalogue";
 import { PRISM_CATEGORIES, PRISM_PRODUCTS } from "@/content/prismCatalog";
 
-const BASE_URL = "https://skytechwindows.com";
+const BASE_URL = "https://www.skytechaluminium.in";
 
 const LANDING_ROUTES = [
   "/12mm-glass-partitions",

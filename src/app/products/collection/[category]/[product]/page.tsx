@@ -62,19 +62,19 @@ export default async function PrismProductDetailPage({ params }: PageProps) {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://skytechwindows.com" },
-        { "@type": "ListItem", position: 2, name: "Products", item: "https://skytechwindows.com/products" },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.skytechaluminium.in" },
+        { "@type": "ListItem", position: 2, name: "Products", item: "https://www.skytechaluminium.in/products" },
         {
           "@type": "ListItem",
           position: 3,
           name: cat.name,
-          item: `https://skytechwindows.com/products/collection/${cat.slug}`,
+          item: `https://www.skytechaluminium.in/products/collection/${cat.slug}`,
         },
         {
           "@type": "ListItem",
           position: 4,
           name: prod.name,
-          item: `https://skytechwindows.com/products/collection/${cat.slug}/${prod.slug}`,
+          item: `https://www.skytechaluminium.in/products/collection/${cat.slug}/${prod.slug}`,
         },
       ],
     },
