@@ -31,7 +31,9 @@ export default function HelpPage() {
             <ul className="space-y-3 text-sm text-[#434750]">
               <li className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-[#C82333] shrink-0" />
-                <span>+91 {BUSINESS_INFO.mobile} / +91 {BUSINESS_INFO.businessPhone}</span>
+                <a href={`tel:+91${BUSINESS_INFO.mobile}`} className="hover:text-[#C82333]">
+                  Office Direct: +91 {BUSINESS_INFO.businessPhone}
+                </a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-4 h-4 text-[#C82333] shrink-0" />

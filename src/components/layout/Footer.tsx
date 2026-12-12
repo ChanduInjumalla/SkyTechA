@@ -13,7 +13,7 @@ export default function Footer() {
   const currentYear = 2026;
 
   return (
-    <footer className="bg-[#0E1014] border-t border-white/10 text-gray-400 mt-auto">
+    <footer className="bg-[#272A30] border-t border-[#3A3E47] text-gray-300 mt-auto">
 
       {/* Main Footer Directory */}
       <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-8 sm:py-10">
@@ -41,17 +41,19 @@ export default function Footer() {
                 <Phone className="w-4 h-4 text-[#C82333] shrink-0" />
                 <div className="flex flex-wrap gap-x-3 font-medium">
                   <a
-                    href={CONTACT_LINKS.phoneBusiness}
-                    className="hover:text-white transition-colors"
-                  >
-                    Office: {BUSINESS_INFO.businessPhone}
-                  </a>
-                  <span className="text-white/20">|</span>
-                  <a
                     href={CONTACT_LINKS.phoneOwner}
                     className="hover:text-white transition-colors"
                   >
-                    Direct: {BUSINESS_INFO.mobile}
+                    Office Direct: {BUSINESS_INFO.businessPhone}
+                  </a>
+                  <span className="text-white/25">|</span>
+                  <a
+                    href={CONTACT_LINKS.whatsapp}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-white transition-colors"
+                  >
+                    WhatsApp: {BUSINESS_INFO.businessPhone}
                   </a>
                 </div>
               </div>
@@ -232,13 +234,13 @@ export default function Footer() {
         </div>
 
         {/* Bottom Rights & Local Authority Row */}
-        <div className="mt-8 pt-5 border-t border-white/10 flex flex-col md:flex-row items-center justify-between text-xs text-gray-500 gap-3">
+        <div className="mt-8 pt-5 border-t border-white/15 flex flex-col md:flex-row items-center justify-between text-xs text-gray-400 gap-3">
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-            <span>© {currentYear} SKY TECH WINDOWS. All rights reserved.</span>
-            <span className="hidden md:inline text-white/20">•</span>
-            <span>Registration & Fabrication Facility: Hayathnagar Khalsa, Hyderabad</span>
-            <span className="hidden md:inline text-white/20">•</span>
-            <span>Proprietor: Yousuf Shaik</span>
+            <span>© {currentYear} {BUSINESS_INFO.name}. All rights reserved.</span>
+            <span className="hidden md:inline text-white/25">•</span>
+            <span>Registration &amp; Fabrication Facility: Hayathnagar Khalsa, Hyderabad</span>
+            <span className="hidden md:inline text-white/25">•</span>
+            <span>Proprietor: {BUSINESS_INFO.owner}</span>
           </div>
 
           <div className="flex flex-wrap items-center justify-center gap-4 text-xs font-medium">

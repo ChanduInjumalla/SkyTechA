@@ -407,9 +407,9 @@ export default function Header() {
             {/* Mobile / Tablet Toggle & Direct Phone */}
             <div className="flex items-center gap-1.5 sm:gap-2 lg:hidden shrink-0">
               <a
-                href="tel:9494600741"
+                href="tel:+917396991224"
                 className="p-2 sm:p-2.5 bg-gray-100 hover:bg-gray-200 text-[#E23744] rounded-full transition-colors"
-                aria-label="Call Sky Tech Windows"
+                aria-label="Call SkyTech Aluminium"
               >
                 <Phone className="w-4 h-4" />
               </a>

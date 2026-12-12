@@ -65,13 +65,15 @@ export default function ContactUsPage() {
                       href={CONTACT_LINKS.phoneOwner}
                       className="text-sm font-bold text-[#111317] hover:text-[#C82333] transition-colors block"
                     >
-                      +91 {BUSINESS_INFO.mobile} ({BUSINESS_INFO.owner})
+                      Office Direct: +91 {BUSINESS_INFO.businessPhone}
                     </a>
                     <a
-                      href={CONTACT_LINKS.phoneBusiness}
+                      href={CONTACT_LINKS.whatsapp}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="text-xs text-[#434750] hover:text-[#111317] transition-colors"
                     >
-                      Office: +91 {BUSINESS_INFO.businessPhone}
+                      WhatsApp &amp; Calling: +91 {BUSINESS_INFO.businessPhone}
                     </a>
                   </div>
                 </div>

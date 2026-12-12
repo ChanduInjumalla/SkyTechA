@@ -10,6 +10,6 @@ export const metadata: Metadata = {
 };
 
 export default function StudyRoomDesignsPage() {
-  const catalog = getDesignCatalog("office-aluminium-partitions");
+  const catalog = getDesignCatalog("study-room-designs");
   return <DesignCatalogPage catalog={catalog} />;
 }

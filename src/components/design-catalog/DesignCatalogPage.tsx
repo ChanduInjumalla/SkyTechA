@@ -122,7 +122,7 @@ export default function DesignCatalogPage({ catalog }: Props) {
   const handleModalSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     const message = encodeURIComponent(
-      `Hello Yousuf Shaik! I am interested in ${modalMode === "quote" ? "a Quote" : "Free Laser Consultation"} for: ${selectedDesign?.title} (${selectedDesign?.size}).`
+      `Hello SkyTech Aluminium! I am interested in ${modalMode === "quote" ? "a Quote" : "Free Laser Consultation"} for: ${selectedDesign?.title} (${selectedDesign?.size}).`
     );
     window.open(`https://wa.me/917396991224?text=${message}`, "_blank");
     setModalOpen(false);
@@ -552,7 +552,7 @@ export default function DesignCatalogPage({ catalog }: Props) {
                 <CheckCircle className="w-12 h-12 text-green-400 mx-auto mb-3" />
                 <h4 className="text-lg font-bold text-white">Thank You, {formData.name}!</h4>
                 <p className="text-xs text-gray-200 mt-2">
-                  Our engineering lead Yousuf Shaik (+91 73969 91224) has received your request
+                  Our engineering team (Office Direct: +91 94946 00741) has received your request
                   for {formData.area}. Connecting via WhatsApp shortly.
                 </p>
               </div>
@@ -746,7 +746,7 @@ export default function DesignCatalogPage({ catalog }: Props) {
             {/* Form */}
             <form onSubmit={handleModalSubmit} className="p-5 space-y-3.5">
               <p className="text-xs text-[#555555] leading-relaxed">
-                Connect directly with Yousuf Shaik (+91 73969 91224) to lock in factory-direct pricing
+                Connect directly with our SkyTech engineering team (Office Direct: +91 94946 00741) to lock in factory-direct pricing
                 and schedule a zero-cost laser measurement anywhere in Hyderabad.
               </p>
 
@@ -783,7 +783,7 @@ export default function DesignCatalogPage({ catalog }: Props) {
                   className="inline-flex items-center gap-1.5 text-xs text-[#757575] hover:text-[#E23744] font-medium"
                 >
                   <Phone className="w-3.5 h-3.5 text-[#E23744]" />
-                  <span>Or Call Directly: +91 73969 91224</span>
+                  <span>Office Direct: +91 94946 00741</span>
                 </a>
               </div>
             </form>

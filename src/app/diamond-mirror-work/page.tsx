@@ -14,30 +14,30 @@ const MIRROR_COLLECTION = [
   {
     title: "Diamond Grid Beveled Wall Mirror Panelling",
     desc: "Precision CNC V-groove and edge beveled mirror panels bonded with non-acidic neutral cure silicone.",
-    image: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80",
-    price: "₹450 – ₹750 / sq.ft",
+    image: "/images/prism/395b5b86-55.png",
+    price: "Custom Factory Quote",
     specs: "5mm Saint-Gobain Distortion-Free Silver Mirror with 25mm Diamond Bevel Edge",
   },
   {
     title: "Intelligent Touch-Sensor LED Vanity Mirror",
     desc: "CCT adjustable warm-to-cool LED temperature control with anti-fog defogger heating film.",
-    image: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80",
-    price: "From ₹8,500 / piece",
+    image: "/images/prism/d2649a65-91-2.png",
+    price: "Custom Factory Quote",
     specs: "IP44 Waterproof Driver • Frosted Edge Illumination • 50,000 Hours Lifespan",
   },
   {
     title: "Fluted & Tinted Bronze Architectural Mirrors",
     desc: "High-end dining room, foyer and living room feature mirrors in rose gold, grey, and bronze tones.",
-    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
-    price: "₹620 – ₹980 / sq.ft",
+    image: "/images/prism/7fd989c2-54.png",
+    price: "Custom Factory Quote",
     specs: "European Tinted Float Substrate • Anodized Slim Profile Border",
   },
 ];
 
 export default function DiamondMirrorWorkPage() {
   return (
-    <div className="w-full bg-white text-[#1F1F1F]">
-      <section className="bg-gradient-to-b from-[#FAFBFB] to-white py-14 sm:py-20 border-b border-gray-100">
+    <div className="w-full bg-[#FAF9F5] text-[#1F1F1F]">
+      <section className="bg-gradient-to-b from-[#FAF9F5] to-[#FAF9F5] py-14 sm:py-20 border-b border-gray-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-50 text-[#E23744] text-xs font-bold uppercase tracking-wider">
             <Sparkles className="w-3.5 h-3.5" />

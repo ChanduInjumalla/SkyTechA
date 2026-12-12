@@ -23,7 +23,7 @@ export default function AboutUsPage() {
             Crafting Precision Architectural Living in Hyderabad
           </h1>
           <p className="text-sm sm:text-base text-[#555555] max-w-2xl mx-auto leading-relaxed">
-            Founded and directed by <strong>Yousuf Shaik</strong>, Sky Tech Windows bridges the gap
+            Directed by <strong>SkyTech</strong>, SkyTech Aluminium bridges the gap
             between European engineering standards and local factory-direct affordability.
           </p>
         </div>

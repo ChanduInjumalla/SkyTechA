@@ -53,7 +53,7 @@ export default function TermsAndConditionsPage() {
               <a href={`mailto:${BUSINESS_INFO.email}`} className="text-[#C82333] font-medium hover:underline">
                 {BUSINESS_INFO.email}
               </a>{" "}
-              or call +91 {BUSINESS_INFO.mobile}. Disputes are subject to Hyderabad, Telangana jurisdiction.
+              or call Office Direct +91 {BUSINESS_INFO.businessPhone}. Disputes are subject to Hyderabad, Telangana jurisdiction.
             </p>
           </section>
         </div>

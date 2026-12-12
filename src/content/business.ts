@@ -22,12 +22,12 @@ export interface BusinessInfo {
 }
 
 export const BUSINESS_INFO: BusinessInfo = {
-  name: "SKY TECH WINDOWS",
+  name: "SKY TECH ALUMINIUM",
   tagline: "Precision Aluminium, uPVC, Glass & Architectural Interior Systems",
-  owner: "Yousuf Shaik",
+  owner: "SkyTech",
   mobile: "7396991224",
   businessPhone: "9494600741",
-  email: "skytechaluminum@gmail.com",
+  email: "aluminiumskytech@gmail.com",
   instagram: "https://instagram.com/skytechaluminium",
   instagramHandle: "@skytechaluminium",
   address: {
@@ -70,17 +70,17 @@ export const BUSINESS_INFO: BusinessInfo = {
 };
 
 export const CONTACT_LINKS = {
-  phoneBusiness: `tel:+91${BUSINESS_INFO.businessPhone}`,
+  phoneBusiness: `tel:+91${BUSINESS_INFO.mobile}`,
   phoneOwner: `tel:+91${BUSINESS_INFO.mobile}`,
   whatsapp: `https://wa.me/91${BUSINESS_INFO.mobile}?text=${encodeURIComponent(
-    "Hello Sky Tech Windows, I would like to enquire about your aluminium / uPVC / glass / interior services for my project in Hyderabad."
+    "Hello SkyTech Aluminium, I would like to enquire about your aluminium / uPVC / glass / interior services for my project in Hyderabad."
   )}`,
   whatsappWholesale: `https://wa.me/91${BUSINESS_INFO.mobile}?text=${encodeURIComponent(
-    "Hello Sky Tech Windows, I am interested in wholesale aluminium / iron profiles and bulk material enquiry."
+    "Hello SkyTech Aluminium, I am interested in wholesale aluminium / iron profiles and bulk material enquiry."
   )}`,
   email: `mailto:${BUSINESS_INFO.email}`,
   maps: `https://maps.google.com/?q=${encodeURIComponent(
-    "SKY TECH WINDOWS Shiridi Nagar Main Rd Defence Colony Hayathnagar Hyderabad 501505"
+    "SKY TECH ALUMINIUM Shiridi Nagar Main Rd Defence Colony Hayathnagar Khalsa Hyderabad Telangana 501505"
   )}`,
   instagram: BUSINESS_INFO.instagram,
 };

@@ -57,24 +57,21 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "trend-1",
         title: "Modern Scandinavian Kitchen in Pastel Blue & Frost White",
-        image:
-          "https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=80",
         tag: "Most Popular in Kokapet",
         specs: "Acrylic Gloss • Blum Servo-Drive • Quartz Top",
       },
       {
         id: "trend-2",
         title: "Minimalist Handleless Warm Wood & Concrete Finish",
-        image:
-          "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=900&q=80",
         tag: "Gachibowli Top Choice",
         specs: "J-Pull Profile • Anti-Fingerprint Laminate",
       },
       {
         id: "trend-3",
         title: "Grand Island Kitchen in Statuario Marble & Champagne Gold",
-        image:
-          "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&fit=crop&w=900&q=80",
         tag: "Luxury Jubilee Hills Villa",
         specs: "Integrated Breakfast Bar • Tall Pantry Unit",
       },
@@ -92,8 +89,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "k-1",
         title: "Modern Open Kitchen in Warm Walnut & Frost White",
-        image:
-          "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80",
         size: "Size: 15x12 feet",
         specs: "710 BWP Marine Ply • Handleless Gola Profile • Kesseböhmer Pullouts",
         category: "L-Shaped",
@@ -102,8 +98,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "k-2",
         title: "Classic U-Shaped Kitchen in Sage Grey & Mint with Corner Carousel",
-        image:
-          "https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1556912167-f556f1f39fdf?auto=format&fit=crop&w=900&q=80",
         size: "Size: 12x12 feet",
         specs: "PU Matte Finish • Magic Corner Shelves • Chimney Duct Concealment",
         category: "U-Shaped",
@@ -112,8 +107,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "k-3",
         title: "Modern L-Shaped Kitchen in Royal Blue with Brass Knurled Handles",
-        image:
-          "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80",
         size: "Size: 14x12 feet",
         specs: "High Gloss Acrylic • Fluted Glass Overhead Cabinets • Spice Racks",
         category: "L-Shaped",
@@ -122,8 +116,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "k-4",
         title: "Contemporary Island Kitchen in Yellow & Black Matte Backsplash",
-        image:
-          "https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1687946939402-a02bfa7af289?auto=format&fit=crop&w=900&q=80",
         size: "Size: 12x10 feet",
         specs: "Anti-Scratch Acrylic • Built-In Microwave Cavity • LED Strips",
         category: "Parallel / Island",
@@ -132,8 +125,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "k-5",
         title: "Luxury Island Kitchen in Walnut with Quartz Breakfast Counter",
-        image:
-          "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=900&q=80",
         size: "Size: 16x14 feet",
         specs: "Under-Counter Storage • Wine Rack Inset • Blum Tandembox Drawers",
         category: "Parallel / Island",
@@ -142,8 +134,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "k-6",
         title: "Modern Open Kitchen in Cappuccino with Breakfast Peninsula",
-        image:
-          "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=900&q=80",
         size: "Size: 16x14 feet",
         specs: "Warm Cappuccino Acrylic • Soft Close Blum Hinges • Recessed Profiles",
         category: "Parallel / Island",
@@ -152,8 +143,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "k-7",
         title: "Contemporary U-Shaped Kitchen in Olive Green with Built-in Ovens",
-        image:
-          "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1588854337236-6889d631faa8?auto=format&fit=crop&w=900&q=80",
         size: "Size: 16x14 feet",
         specs: "Olive Green Matte PU • Dual Height Counters • Deep Wicker Baskets",
         category: "U-Shaped",
@@ -162,8 +152,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "k-8",
         title: "Minimalist Straight Line Kitchen in Pure White for 2BHK Apartments",
-        image:
-          "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1602028667128-a6cb1b40190d?auto=format&fit=crop&w=900&q=80",
         size: "Size: 10x8 feet",
         specs: "Compact Space Saving • Rolling Shutter Appliance Garage • Quartz Sink",
         category: "Straight Line",
@@ -172,8 +161,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "k-9",
         title: "Dual-Tone Parallel Kitchen in Charcoal Grey & Natural Birch",
-        image:
-          "https://images.unsplash.com/photo-1588854337236-6889d631faa8?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1759239572496-4ec13e7643d6?auto=format&fit=crop&w=900&q=80",
         size: "Size: 14x9 feet",
         specs: "Double Prep Counters • Pull-out Pantry Larder • Heavy Duty Sliders",
         category: "Parallel / Island",
@@ -182,8 +170,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "k-10",
         title: "High-Gloss Acrylic Kitchen in Burgundy & Champagne with Profile Glass",
-        image:
-          "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1620086464194-5127366b51ea?auto=format&fit=crop&w=900&q=80",
         size: "Size: 13x11 feet",
         specs: "2mm Edge Banding • Aluminium Profile Shutter Frames • Motion Sensor Lights",
         category: "Acrylic Finish",
@@ -192,8 +179,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "k-11",
         title: "Italian Style Handleless Kitchen in Cashmere & Terrazzo Inset",
-        image:
-          "https://images.unsplash.com/photo-1502005229762-ee152da915ba?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/flagged/photo-1556438758-df7b9e0c0fe4?auto=format&fit=crop&w=900&q=80",
         size: "Size: 15x11 feet",
         specs: "Velvet Touch PU • 100% BWP Marine Plywood • Integrated Dishwasher",
         category: "PU Lacquer",
@@ -202,8 +188,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "k-12",
         title: "Industrial Modern Kitchen with Matte Black Hardware & Fluted Glass",
-        image:
-          "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1556909172-54557c7e4fb7?auto=format&fit=crop&w=900&q=80",
         size: "Size: 14x13 feet",
         specs: "Anodized Black Handles • Fluted Overhead Displays • Granular Quartz",
         category: "L-Shaped",
@@ -212,8 +197,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "k-13",
         title: "Contemporary Minimalist Kitchen with Warm Wooden Breakfast Bar",
-        image:
-          "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1565538810643-b5bdb714032a?auto=format&fit=crop&w=900&q=80",
         size: "Size: 15x13 feet",
         specs: "Seamless Quartz Edge • Blum Soft-Close Hinges • Spice Bottle Pull-Out",
         category: "Parallel / Island",
@@ -222,8 +206,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "k-14",
         title: "Modern European Kitchen in Dove Grey with Fluted Wall Panelling",
-        image:
-          "https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=900&q=80",
         size: "Size: 13x10 feet",
         specs: "Moisture Resistant HDHMR • Hidden Cutlery Trays • Stainless Steel Sink",
         category: "L-Shaped",
@@ -270,24 +253,21 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "trend-w1",
         title: "Floor-to-Ceiling Tinted Glass Wardrobe with Black Slim Profile",
-        image:
-          "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=800&q=80",
+        image: "/images/prism/dedd944f-1-2.webp",
         tag: "Banjara Hills Favorite",
         specs: "Grey Tint Glass • Warm LED Strip • Concealed Pivots",
       },
       {
         id: "trend-w2",
         title: "Walk-In Master Wardrobe with Integrated Jewellery Vanity Island",
-        image:
-          "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80",
+        image: "/images/prism/7a0e1994-1-1.webp",
         tag: "Luxury Villa Choice",
         specs: "Velvet Drawers • Dual Hanging • Glass Top Island",
       },
       {
         id: "trend-w3",
         title: "Minimalist 3-Door Sliding Wardrobe with Fluted Acoustic Panels",
-        image:
-          "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=800&q=80",
+        image: "/images/prism/90016d21-1.webp",
         tag: "High Rise Kokapet Apartments",
         specs: "Silent Sliding Track • Anti-Collision Buffers",
       },
@@ -305,8 +285,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "w-1",
         title: "Modern 4-Door Glass Profile Wardrobe with Champagne Trim",
-        image:
-          "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=800&q=80",
+        image: "/images/prism/204297b2-updated-size.webp",
         size: "Size: 10x9 feet",
         specs: "Bronze Tint Toughened Glass • Anodized Aluminium Frame • Sensor LED",
         category: "Glass Profile",
@@ -315,8 +294,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "w-2",
         title: "Contemporary Minimalist 3-Door Sliding Wardrobe in Ash White",
-        image:
-          "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=800&q=80",
+        image: "/images/prism/cffdc8e5-1086-x-1448-px.png",
         size: "Size: 8x9 feet",
         specs: "Heavy Duty Synchronized Track • Full Loft • Anti-Wobble Rollers",
         category: "Sliding Door",
@@ -325,8 +303,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "w-3",
         title: "Luxury Walk-In Closet with Open Shelving & Dedicated Shoe Display",
-        image:
-          "https://images.unsplash.com/photo-1558997519-83ea9252def8?auto=format&fit=crop&w=800&q=80",
+        image: "/images/prism/dccd2b6b-Main.webp",
         size: "Size: 12x10 feet",
         specs: "710 BWP Plywood • Velvet Lined Trays • Integrated Accent Downlights",
         category: "Walk-In Wardrobes",
@@ -335,8 +312,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "w-4",
         title: "Floor-to-Ceiling Fluted Glass Wardrobe with Sleek Black Profile",
-        image:
-          "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=800&q=80",
+        image: "/images/prism/891f8a12-updated.webp",
         size: "Size: 9x9 feet",
         specs: "Mori Fluted Toughened Glass • Blum Soft Close • Telescopic Tie Pull",
         category: "Glass Profile",
@@ -345,8 +321,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "w-5",
         title: "Master Bedroom Upholstered & Wood Grain Wardrobe with Vanity Table",
-        image:
-          "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80",
+        image: "/images/prism/e214f148-1086-px-x-height-1448-px.webp",
         size: "Size: 11x9 feet",
         specs: "Integrated Backlit Mirror • Drawers with Digital Lock • Soft Hinge",
         category: "Built-in Vanity",
@@ -355,8 +330,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "w-6",
         title: "Scandinavian Open Concept Wardrobe with Modular Storage Bins",
-        image:
-          "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80",
+        image: "/images/prism/dd1d4501-Main-image.webp",
         size: "Size: 8x8 feet",
         specs: "Natural Oak Finish • Heavy Load Hanging Rods • Adjustable Shelves",
         category: "Hinged Door",
@@ -365,8 +339,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "w-7",
         title: "Ultra-Sleek Smoked Mirror Sliding Wardrobe with Concealed Edge Grip",
-        image:
-          "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=800&q=80",
+        image: "/images/prism/ca689368-maine-page.webp",
         size: "Size: 10x9.5 feet",
         specs: "Belgian Smoked Mirror • Zero Vibration Dampers • Full Height Loft",
         category: "Sliding Door",
@@ -375,8 +348,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "w-8",
         title: "Classic Walnut Veneer 4-Door Wardrobe with Brushed Brass Handles",
-        image:
-          "https://images.unsplash.com/photo-1540518614846-7ede433c4ef3?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1662986788510-54df238c001e?auto=format&fit=crop&w=900&q=80",
         size: "Size: 8x9 feet",
         specs: "Natural Walnut Finish • 165° Wide Opening Hinges • Secret Locker",
         category: "Hinged Door",
@@ -385,8 +357,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "w-9",
         title: "Custom Dressing Suite with Central Glass Top Jewellery Counter",
-        image:
-          "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1782730951536-d81badeca960?auto=format&fit=crop&w=900&q=80",
         size: "Size: 14x12 feet",
         specs: "Modular Island • Multi-Level Accessory Dividers • Full Perimeter LED",
         category: "Walk-In Wardrobes",
@@ -395,8 +366,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "w-10",
         title: "Telescopic 3-Track Slim Glass Wardrobe for Master Suites",
-        image:
-          "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1786455588397-ae836807cb16?auto=format&fit=crop&w=900&q=80",
         size: "Size: 12x9 feet",
         specs: "Overlapping Synchronized Slide • 10-Year Track Guarantee • Grey Poly",
         category: "Sliding Door",
@@ -405,8 +375,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "w-11",
         title: "High Gloss White Acrylic Wardrobe with Rose Gold Groove Profile",
-        image:
-          "https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1558997519-83ea9252edf8?auto=format&fit=crop&w=900&q=80",
         size: "Size: 9x9 feet",
         specs: "Anti-Yellowing UV Coat • Soft Pull Drawers • Saree Hanging Rails",
         category: "Hinged Door",
@@ -415,8 +384,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "w-12",
         title: "Smart Ergonomic Wardrobe with Pull-Down Clothes Lift & Trouser Rack",
-        image:
-          "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80",
+        image: "/images/prism/dedd944f-1-2.webp",
         size: "Size: 10x9 feet",
         specs: "Hydraulic Clothes Hanger Lift • Stainless Steel Trouser Organizer",
         category: "With Loft",
@@ -458,24 +426,21 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "trend-win1",
         title: "Domal 27mm 3-Track Sliding Window with Integrated Mosquito Mesh",
-        image:
-          "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
         tag: "Most Popular in Hyderabad",
         specs: "EPDM Gaskets • 6mm Toughened Glass • Stainless Steel Mesh",
       },
       {
         id: "trend-win2",
         title: "Floor-to-Ceiling Panoramic Slim Profile Balcony Slider",
-        image:
-          "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?auto=format&fit=crop&w=900&q=80",
         tag: "High-Rise Kokapet Towers",
         specs: "Zero Sill Flush Track • Multi-Point Security Locks",
       },
       {
         id: "trend-win3",
         title: "Heavy-Duty Acoustic Casement Window with Double Glazing (DGU)",
-        image:
-          "https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80",
         tag: "Road Noise Cancellation",
         specs: "35dB Sound Reduction • Friction Stay Hinges • Dual Beading",
       },
@@ -493,8 +458,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "win-1",
         title: "Domal 27mm 3-Track Sliding Window with Stainless Mesh",
-        image:
-          "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
         size: "Size: 6x5 feet",
         specs: "Virgin Aluminium • Interlock Sealing • Anti-Lift Blocks",
         category: "Domal Series",
@@ -503,8 +467,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "win-2",
         title: "Panoramic 4-Panel Sliding Glass Door for Living Balcony",
-        image:
-          "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80",
         size: "Size: 12x8 feet",
         specs: "Heavy Weight Carrying Rollers • 8mm Saint-Gobain Toughened",
         category: "Balcony Sliding Doors",
@@ -513,8 +476,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "win-3",
         title: "Acoustic Double Glazed (DGU) Casement Window in Charcoal Black",
-        image:
-          "https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80",
         size: "Size: 5x4 feet",
         specs: "5mm + 12A + 5mm Argon Filled Glass • 38dB Noise Reduction",
         category: "Acoustic DGU",
@@ -523,8 +485,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "win-4",
         title: "Ultra-Slim Sightline Minimalist Sliding Window System",
-        image:
-          "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=900&q=80",
         size: "Size: 10x8 feet",
         specs: "18mm Central Interlock • Concealed Outer Frame In Wall",
         category: "Sliding Windows",
@@ -533,8 +494,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "win-5",
         title: "Modern Villa Casement Window with Integrated Grille Inset",
-        image:
-          "https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
         size: "Size: 5x5 feet",
         specs: "Architectural Powder Coat 80 Microns • Child Safety Latches",
         category: "Casement Windows",
@@ -543,8 +503,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "win-6",
         title: "European Tilt & Turn Acoustic Window for Master Bedroom",
-        image:
-          "https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80",
         size: "Size: 4x5 feet",
         specs: "Dual Axis Roto Hardware • Micro-Ventilation Draft Mode",
         category: "Tilt & Turn",
@@ -553,8 +512,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "win-7",
         title: "Corner Glass Sliding System for Panoramic Balconies",
-        image:
-          "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1541123437800-1bb1317badc2?auto=format&fit=crop&w=900&q=80",
         size: "Size: 10x10 feet L-Shape",
         specs: "Pillared or Pillarless 90° Joint • Weatherproof Compression Seal",
         category: "Sliding Windows",
@@ -563,8 +521,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "win-8",
         title: "High-Rise Villa Architectural Bay Window with Integrated Bench",
-        image:
-          "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
         size: "Size: 8x6 feet",
         specs: "Heavy Structural Steel Sub-Frame • Low-E Tint Heat Rejection",
         category: "Domal Series",
@@ -606,24 +563,21 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "trend-g1",
         title: "Frameless Walk-In Shower Partition with Matte Black Stabilizer Bar",
-        image:
-          "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80",
+        image: "/images/prism/c281a761-8-2.webp",
         tag: "Modern Master Bathrooms",
         specs: "10mm / 12mm Saint-Gobain Toughened • Anti-Limescale Coating",
       },
       {
         id: "trend-g2",
         title: "Corner L-Shaped Shower Enclosure with Soft Close Pivot Door",
-        image:
-          "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=800&q=80",
+        image: "/images/prism/dfc95c85-7-2.webp",
         tag: "Luxury Villa En-Suite",
         specs: "Brass Hinges • Magnetic Splash Seals • Floor Retainer",
       },
       {
         id: "trend-g3",
         title: "Acoustic Glass Office Cabin Partition with Black Aluminium Framework",
-        image:
-          "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80",
+        image: "/images/prism/f7211d3f-6-2.webp",
         tag: "Hitec City Commercial",
         specs: "12mm Acoustic Interlayer • Concealed Floor Spring Door",
       },
@@ -640,8 +594,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "g-1",
         title: "Minimalist Frameless Walk-In Shower Glass Screen",
-        image:
-          "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80",
+        image: "/images/prism/a99985a0-5-2.webp",
         size: "Size: 6.5x3.5 feet",
         specs: "12mm Toughened • SS304 Wall Clamps • Clear Shield Nano Coating",
         category: "Walk-In Partitions",
@@ -650,8 +603,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "g-2",
         title: "L-Shaped Corner Glass Shower Enclosure with Brushed Gold Hardware",
-        image:
-          "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=800&q=80",
+        image: "/images/prism/7bd308b0-4-2.webp",
         size: "Size: 4x4x6.5 feet",
         specs: "Solid Brass Hinges • Magnetic Leakproof Beading • Towel Bar Grip",
         category: "Shower Cubicles",
@@ -660,8 +612,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "g-3",
         title: "Modern Minimalist White Marble Bathroom Glass Partition",
-        image:
-          "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=800&q=80",
+        image: "/images/prism/a5a282a8-3-2.webp",
         size: "Size: 7x4 feet",
         specs: "Recessed U-Channel • Seamless Floor Transition • Polish Beveled Edge",
         category: "Walk-In Partitions",
@@ -670,8 +621,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "g-4",
         title: "Industrial Black Grid Shower Partition with Tempered Safety Glass",
-        image:
-          "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=800&q=80",
+        image: "/images/prism/fd847630-2-2.webp",
         size: "Size: 6.5x4 feet",
         specs: "Ceramic Frit Printed Black Grid • Heavy Gauge Aluminium Trim",
         category: "Shower Cubicles",
@@ -680,8 +630,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "g-5",
         title: "Commercial Office Glass Cabin Partitions with Frameless Pivot Doors",
-        image:
-          "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80",
+        image: "/images/prism/e8dc000b-1-1.webp",
         size: "Size: 20x9 feet",
         specs: "Dorma Floor Spring • Glass-to-Glass Silicone Joint • Privacy Frosting",
         category: "Office Partitions",
@@ -690,8 +639,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "g-6",
         title: "Executive Conference Room Acoustic Double Glass Partition",
-        image:
-          "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=80",
+        image: "/images/prism/da3646df-Synchro-Sliding-Partition.webp",
         size: "Size: 24x9 feet",
         specs: "Double Toughened Glass • Sound Reduction Rating 42dB • Black Profile",
         category: "Office Partitions",
@@ -700,8 +648,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "g-7",
         title: "Fluted Toughened Privacy Glass Partition for Living & Dining Separation",
-        image:
-          "https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&fit=crop&w=800&q=80",
+        image: "/images/prism/30e27ce9-Sliding-Folding-with-Hinges.webp",
         size: "Size: 8x8.5 feet",
         specs: "Mori Fluted Profile • Slim 20mm Champagne Frame • Floor Pivot",
         category: "Fluted Privacy Glass",
@@ -710,8 +657,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "g-8",
         title: "Sliding Glass Shower Door with Top Roller Hanging Track",
-        image:
-          "https://images.unsplash.com/photo-1527192491265-7e15c55b1ed2?auto=format&fit=crop&w=800&q=80",
+        image: "/images/prism/d01c1d51-Sliding-Folding-Door.webp",
         size: "Size: 5x6.5 feet",
         specs: "Solid Stainless Steel Tubular Rail • Anti-Jump Wheel Guides",
         category: "Sliding Glass Doors",
@@ -753,24 +699,21 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "trend-i1",
         title: "Fluted Marble TV Unit with Floating Console & Concealed Ambient LED",
-        image:
-          "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1591965293284-79d4586f4520?auto=format&fit=crop&w=900&q=80",
         tag: "Top Living Room Style",
         specs: "Statuary Marble Slab • Charcoal Fluted Panels • Blum Drawer Runners",
       },
       {
         id: "trend-i2",
         title: "Master Bedroom with Full-Height Fabric Panelling & Pendant Sconces",
-        image:
-          "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=900&q=80",
         tag: "Most Loved Master Bedroom",
         specs: "Acoustic Velvet Headboard • Warm 3000K Lighting • Floating Nightstands",
       },
       {
         id: "trend-i3",
         title: "Open Plan Living & Dining Partition with Integrated Bar Counter",
-        image:
-          "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=80",
         tag: "Villa Special",
         specs: "Brass Inset Details • Tinted Glass Shelves • Bar Stool Inset",
       },
@@ -788,8 +731,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "i-1",
         title: "Contemporary Minimalist Living Room with Fluted Accent Wall",
-        image:
-          "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=900&q=80",
         size: "Size: 18x14 feet",
         specs: "Charcoal Charcoal Louvers • Backlit Display Shelves • Cove Ceiling",
         category: "Living Rooms",
@@ -798,8 +740,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "i-2",
         title: "Hotel Luxury Master Bedroom with Headboard Acoustic Panelling",
-        image:
-          "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=900&q=80",
         size: "Size: 16x13 feet",
         specs: "Custom King Bed • Floating Bedside Units • Integrated Wardrobe",
         category: "Master Bedrooms",
@@ -808,8 +749,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "i-3",
         title: "Architectural Gypsum False Ceiling with Magnetic Track Lights",
-        image:
-          "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=900&q=80",
         size: "Size: 22x16 feet",
         specs: "Saint-Gobain Gyproc Sheets • 48V Magnetic Track • Dimmable COB",
         category: "False Ceilings",
@@ -818,8 +758,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "i-4",
         title: "Modern Floating TV Entertainment Unit with Stone Veneer Backdrop",
-        image:
-          "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80",
         size: "Size: 12x9 feet",
         specs: "Wire Concealment Conduit • Soundbar Niche • Matte PU Finish",
         category: "TV Units",
@@ -828,8 +767,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "i-5",
         title: "Grand Entrance Foyer with Accent Mirror & Console Storage",
-        image:
-          "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=900&q=80",
         size: "Size: 8x6 feet",
         specs: "Shoe Storage with Air Vents • Key Holder Inset • Warm Spotlights",
         category: "Living Rooms",
@@ -838,8 +776,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "i-6",
         title: "Modern Dining Room with Fluted Glass Divider & Crockery Unit",
-        image:
-          "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1750420556288-d0e32a6f517b?auto=format&fit=crop&w=900&q=80",
         size: "Size: 14x12 feet",
         specs: "Push-to-Open Glass Shutters • Wine Glass Hanger • LED Backlit",
         category: "Dining Areas",
@@ -848,8 +785,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "i-7",
         title: "Traditional-Meets-Modern CNC Cut Pooja Mandir with Profile Glass Door",
-        image:
-          "https://images.unsplash.com/photo-1541123437800-1bb1317badc2?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1687941544146-351d41b57cbd?auto=format&fit=crop&w=900&q=80",
         size: "Size: 6x8 feet",
         specs: "Corian Backlit Jali • Brass Bell Insets • Deep Storage Drawers",
         category: "Pooja Rooms",
@@ -858,8 +794,7 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       {
         id: "i-8",
         title: "Scandinavian Guest Bedroom with Built-In Study Desk & Wardrobe",
-        image:
-          "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1558442069-3213d209b19f?auto=format&fit=crop&w=900&q=80",
         size: "Size: 12x11 feet",
         specs: "Multi-Functional Study Table • Book Rack • Ergonomic Cable Routing",
         category: "Master Bedrooms",
@@ -981,6 +916,464 @@ export const CATALOGS: Record<string, DesignCatalog> = {
       },
     ],
   },
+  "master-bedroom-designs": {
+    slug: "master-bedroom-designs",
+    title: "Master & Guest Bedroom Designs",
+    shortTitle: "Bedroom Designs",
+    totalResults: "120+",
+    descriptionHeading: "About Bedroom Designs",
+    description: "Serene master and guest bedroom interiors with acoustic soundproof windows, upholstered headboard panelling, and integrated wardrobe storage.",
+    expandedDescription: "Engineered at our Hayathnagar facility in Hyderabad with precision laser site calibration, moisture-resistant substrates, and a 10-year structural warranty.",
+    startingPrice: "Custom Factory Quote",
+    startingEmi: "Direct Factory",
+    heroFeaturedImage: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=900&q=80",
+    trendingHeadline: "Trending Bedroom Designs",
+    trendingSubheadline: "Completed installations & architectural concepts for modern Hyderabad homes.",
+    trendingDesigns: [
+      {
+        id: "master-bedroom-designs-tr-1",
+        title: "Modern Master Suite with Upholstered Headboard & Warm Cove Lighting",
+        image: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=900&q=80",
+        tag: "Popular",
+        specs: "Custom Laser Measurement Included",
+      },
+      {
+        id: "master-bedroom-designs-tr-2",
+        title: "Minimalist Neutral Bedroom with Soundproof Balcony Slider",
+        image: "https://images.unsplash.com/photo-1750420556288-d0e32a6f517b?auto=format&fit=crop&w=900&q=80",
+        tag: "Popular",
+        specs: "Custom Laser Measurement Included",
+      },
+      {
+        id: "master-bedroom-designs-tr-3",
+        title: "Accent Wall Master Bedroom with Fluted Timber Panels",
+        image: "https://images.unsplash.com/photo-1687941544146-351d41b57cbd?auto=format&fit=crop&w=900&q=80",
+        tag: "Popular",
+        specs: "Custom Laser Measurement Included",
+      },
+    ],
+    filterCategories: ["All", "Master Suite", "Guest Bedroom", "Acoustic Headboard"],
+    designs: [
+      {
+        id: "master-bedroom-designs-1",
+        title: "Modern Master Suite with Upholstered Headboard & Warm Cove Lighting",
+        image: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=900&q=80",
+        size: "12x14 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "Master Suite",
+      },
+      {
+        id: "master-bedroom-designs-2",
+        title: "Minimalist Neutral Bedroom with Soundproof Balcony Slider",
+        image: "https://images.unsplash.com/photo-1750420556288-d0e32a6f517b?auto=format&fit=crop&w=900&q=80",
+        size: "13x15 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "Guest Bedroom",
+      },
+      {
+        id: "master-bedroom-designs-3",
+        title: "Accent Wall Master Bedroom with Fluted Timber Panels",
+        image: "https://images.unsplash.com/photo-1687941544146-351d41b57cbd?auto=format&fit=crop&w=900&q=80",
+        size: "14x16 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "Acoustic Headboard",
+      },
+      {
+        id: "master-bedroom-designs-4",
+        title: "Executive Dark-Toned Suite with Recessed Ambient Lighting",
+        image: "https://images.unsplash.com/photo-1558442069-3213d209b19f?auto=format&fit=crop&w=900&q=80",
+        size: "15x17 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "Master Suite",
+      },
+      {
+        id: "master-bedroom-designs-5",
+        title: "Cozy Guest Bedroom with Built-in Sliding Wardrobe",
+        image: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
+        size: "16x18 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "Guest Bedroom",
+      },
+      {
+        id: "master-bedroom-designs-6",
+        title: "Sunlit Villa Bedroom with Floor-to-Ceiling Casement Glazing",
+        image: "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=900&q=80",
+        size: "17x19 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "Acoustic Headboard",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do you provide free on-site laser measurement in Hyderabad?",
+        answer: "Yes, our SkyTech Aluminium engineering team provides complimentary laser surveys across Hyderabad and Hayathnagar.",
+      },
+      {
+        question: "What warranty is included?",
+        answer: "Every installation includes up to a 10-year structural and hardware warranty.",
+      },
+    ],
+  },
+  "kids-bedroom-designs": {
+    slug: "kids-bedroom-designs",
+    title: "Kids Bedroom Designs",
+    shortTitle: "Kids Bedrooms",
+    totalResults: "120+",
+    descriptionHeading: "About Kids Bedrooms",
+    description: "Playful, safe, and ergonomic kids bedroom interiors featuring rounded joinery edges, study nooks, and modular toy and book storage.",
+    expandedDescription: "Engineered at our Hayathnagar facility in Hyderabad with precision laser site calibration, moisture-resistant substrates, and a 10-year structural warranty.",
+    startingPrice: "Custom Factory Quote",
+    startingEmi: "Direct Factory",
+    heroFeaturedImage: "https://images.unsplash.com/photo-1687946803051-51da173a9f55?auto=format&fit=crop&w=900&q=80",
+    trendingHeadline: "Trending Kids Bedrooms",
+    trendingSubheadline: "Completed installations & architectural concepts for modern Hyderabad homes.",
+    trendingDesigns: [
+      {
+        id: "kids-bedroom-designs-tr-1",
+        title: "Playful Kids Bedroom with Custom Bookshelf & Toy Storage",
+        image: "https://images.unsplash.com/photo-1687946803051-51da173a9f55?auto=format&fit=crop&w=900&q=80",
+        tag: "Popular",
+        specs: "Custom Laser Measurement Included",
+      },
+      {
+        id: "kids-bedroom-designs-tr-2",
+        title: "Warm Timber Kids Room with Soft Rug & Study Corner",
+        image: "https://images.unsplash.com/photo-1793653768832-1d260dde2917?auto=format&fit=crop&w=900&q=80",
+        tag: "Popular",
+        specs: "Custom Laser Measurement Included",
+      },
+      {
+        id: "kids-bedroom-designs-tr-3",
+        title: "Twin Kids Bedroom with Under-Bed Modular Drawers",
+        image: "https://images.unsplash.com/photo-1771862956412-6ce9a725eb22?auto=format&fit=crop&w=900&q=80",
+        tag: "Popular",
+        specs: "Custom Laser Measurement Included",
+      },
+    ],
+    filterCategories: ["All", "Twin Room", "Study Nook", "Playful Theme"],
+    designs: [
+      {
+        id: "kids-bedroom-designs-1",
+        title: "Playful Kids Bedroom with Custom Bookshelf & Toy Storage",
+        image: "https://images.unsplash.com/photo-1687946803051-51da173a9f55?auto=format&fit=crop&w=900&q=80",
+        size: "12x14 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "Twin Room",
+      },
+      {
+        id: "kids-bedroom-designs-2",
+        title: "Warm Timber Kids Room with Soft Rug & Study Corner",
+        image: "https://images.unsplash.com/photo-1793653768832-1d260dde2917?auto=format&fit=crop&w=900&q=80",
+        size: "13x15 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "Study Nook",
+      },
+      {
+        id: "kids-bedroom-designs-3",
+        title: "Twin Kids Bedroom with Under-Bed Modular Drawers",
+        image: "https://images.unsplash.com/photo-1771862956412-6ce9a725eb22?auto=format&fit=crop&w=900&q=80",
+        size: "14x16 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "Playful Theme",
+      },
+      {
+        id: "kids-bedroom-designs-4",
+        title: "Bright Creative Kids Room with Acoustic Glazed Window",
+        image: "https://images.unsplash.com/photo-1721742147318-e532c6db332e?auto=format&fit=crop&w=900&q=80",
+        size: "15x17 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "Twin Room",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do you provide free on-site laser measurement in Hyderabad?",
+        answer: "Yes, our SkyTech Aluminium engineering team provides complimentary laser surveys across Hyderabad and Hayathnagar.",
+      },
+      {
+        question: "What warranty is included?",
+        answer: "Every installation includes up to a 10-year structural and hardware warranty.",
+      },
+    ],
+  },
+  "study-room-designs": {
+    slug: "study-room-designs",
+    title: "Study Room & Home Office Designs",
+    shortTitle: "Study Rooms",
+    totalResults: "120+",
+    descriptionHeading: "About Study Rooms",
+    description: "Focused home office and study room setups with acoustic glass partitions, ergonomic desk joinery, and built-in book shelving.",
+    expandedDescription: "Engineered at our Hayathnagar facility in Hyderabad with precision laser site calibration, moisture-resistant substrates, and a 10-year structural warranty.",
+    startingPrice: "Custom Factory Quote",
+    startingEmi: "Direct Factory",
+    heroFeaturedImage: "https://images.unsplash.com/photo-1762983870490-63e5ba07105b?auto=format&fit=crop&w=900&q=80",
+    trendingHeadline: "Trending Study Rooms",
+    trendingSubheadline: "Completed installations & architectural concepts for modern Hyderabad homes.",
+    trendingDesigns: [
+      {
+        id: "study-room-designs-tr-1",
+        title: "Minimalist Home Office Desk Setup with Natural Daylight",
+        image: "https://images.unsplash.com/photo-1762983870490-63e5ba07105b?auto=format&fit=crop&w=900&q=80",
+        tag: "Popular",
+        specs: "Custom Laser Measurement Included",
+      },
+      {
+        id: "study-room-designs-tr-2",
+        title: "Executive Dark-Wood Study Room with Acoustic Glazing",
+        image: "https://images.unsplash.com/photo-1749027201411-3826cce29c54?auto=format&fit=crop&w=900&q=80",
+        tag: "Popular",
+        specs: "Custom Laser Measurement Included",
+      },
+      {
+        id: "study-room-designs-tr-3",
+        title: "Sunlit Study Workspace with Custom Wall Shelving",
+        image: "https://images.unsplash.com/photo-1770003354577-82b2a2d09d19?auto=format&fit=crop&w=900&q=80",
+        tag: "Popular",
+        specs: "Custom Laser Measurement Included",
+      },
+    ],
+    filterCategories: ["All", "Home Office", "Acoustic Study", "Executive Desk"],
+    designs: [
+      {
+        id: "study-room-designs-1",
+        title: "Minimalist Home Office Desk Setup with Natural Daylight",
+        image: "https://images.unsplash.com/photo-1762983870490-63e5ba07105b?auto=format&fit=crop&w=900&q=80",
+        size: "12x14 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "Home Office",
+      },
+      {
+        id: "study-room-designs-2",
+        title: "Executive Dark-Wood Study Room with Acoustic Glazing",
+        image: "https://images.unsplash.com/photo-1749027201411-3826cce29c54?auto=format&fit=crop&w=900&q=80",
+        size: "13x15 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "Acoustic Study",
+      },
+      {
+        id: "study-room-designs-3",
+        title: "Sunlit Study Workspace with Custom Wall Shelving",
+        image: "https://images.unsplash.com/photo-1770003354577-82b2a2d09d19?auto=format&fit=crop&w=900&q=80",
+        size: "14x16 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "Executive Desk",
+      },
+      {
+        id: "study-room-designs-4",
+        title: "Glass-Partitioned Private Studio & Conference Corner",
+        image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80",
+        size: "15x17 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "Home Office",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do you provide free on-site laser measurement in Hyderabad?",
+        answer: "Yes, our SkyTech Aluminium engineering team provides complimentary laser surveys across Hyderabad and Hayathnagar.",
+      },
+      {
+        question: "What warranty is included?",
+        answer: "Every installation includes up to a 10-year structural and hardware warranty.",
+      },
+    ],
+  },
+  "living-room-designs": {
+    slug: "living-room-designs",
+    title: "Living Room & False Ceiling Designs",
+    shortTitle: "Living Rooms",
+    totalResults: "120+",
+    descriptionHeading: "About Living Rooms",
+    description: "Curated living room interiors, recessed cove false ceilings, TV feature walls, and panoramic aluminium sliding balcony doors.",
+    expandedDescription: "Engineered at our Hayathnagar facility in Hyderabad with precision laser site calibration, moisture-resistant substrates, and a 10-year structural warranty.",
+    startingPrice: "Custom Factory Quote",
+    startingEmi: "Direct Factory",
+    heroFeaturedImage: "https://images.unsplash.com/photo-1591965293284-79d4586f4520?auto=format&fit=crop&w=900&q=80",
+    trendingHeadline: "Trending Living Rooms",
+    trendingSubheadline: "Completed installations & architectural concepts for modern Hyderabad homes.",
+    trendingDesigns: [
+      {
+        id: "living-room-designs-tr-1",
+        title: "Modern Neutral Living Room with Recessed Cove Ceiling",
+        image: "https://images.unsplash.com/photo-1591965293284-79d4586f4520?auto=format&fit=crop&w=900&q=80",
+        tag: "Popular",
+        specs: "Custom Laser Measurement Included",
+      },
+      {
+        id: "living-room-designs-tr-2",
+        title: "Open-Concept Living & Dining Space with Sliding Glazing",
+        image: "https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=900&q=80",
+        tag: "Popular",
+        specs: "Custom Laser Measurement Included",
+      },
+      {
+        id: "living-room-designs-tr-3",
+        title: "Minimalist Lounge with Designer False Ceiling Lighting",
+        image: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=80",
+        tag: "Popular",
+        specs: "Custom Laser Measurement Included",
+      },
+    ],
+    filterCategories: ["All", "Living Room", "False Ceiling", "TV Unit"],
+    designs: [
+      {
+        id: "living-room-designs-1",
+        title: "Modern Neutral Living Room with Recessed Cove Ceiling",
+        image: "https://images.unsplash.com/photo-1591965293284-79d4586f4520?auto=format&fit=crop&w=900&q=80",
+        size: "12x14 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "Living Room",
+      },
+      {
+        id: "living-room-designs-2",
+        title: "Open-Concept Living & Dining Space with Sliding Glazing",
+        image: "https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=900&q=80",
+        size: "13x15 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "False Ceiling",
+      },
+      {
+        id: "living-room-designs-3",
+        title: "Minimalist Lounge with Designer False Ceiling Lighting",
+        image: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=80",
+        size: "14x16 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "TV Unit",
+      },
+      {
+        id: "living-room-designs-4",
+        title: "Warm Timber & Acoustic Slatted Feature Living Area",
+        image: "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=900&q=80",
+        size: "15x17 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "Living Room",
+      },
+      {
+        id: "living-room-designs-5",
+        title: "Luxury Apartment Living Room with Profile Glass Display",
+        image: "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=900&q=80",
+        size: "16x18 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "False Ceiling",
+      },
+      {
+        id: "living-room-designs-6",
+        title: "Bespoke TV Console Wall with Fluted Louver Backdrops",
+        image: "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=900&q=80",
+        size: "17x19 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "TV Unit",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do you provide free on-site laser measurement in Hyderabad?",
+        answer: "Yes, our SkyTech Aluminium engineering team provides complimentary laser surveys across Hyderabad and Hayathnagar.",
+      },
+      {
+        question: "What warranty is included?",
+        answer: "Every installation includes up to a 10-year structural and hardware warranty.",
+      },
+    ],
+  },
+  "bathroom-designs": {
+    slug: "bathroom-designs",
+    title: "Bathroom Glass Cubicles & LED Mirrors",
+    shortTitle: "Bathroom Designs",
+    totalResults: "120+",
+    descriptionHeading: "About Bathroom Designs",
+    description: "Waterproof SS PVD and frameless toughened glass shower enclosures paired with touch-sensor anti-fog LED vanity mirrors.",
+    expandedDescription: "Engineered at our Hayathnagar facility in Hyderabad with precision laser site calibration, moisture-resistant substrates, and a 10-year structural warranty.",
+    startingPrice: "Custom Factory Quote",
+    startingEmi: "Direct Factory",
+    heroFeaturedImage: "/images/prism/70e295cb-1-Fix-1-sliding.webp",
+    trendingHeadline: "Trending Bathroom Designs",
+    trendingSubheadline: "Completed installations & architectural concepts for modern Hyderabad homes.",
+    trendingDesigns: [
+      {
+        id: "bathroom-designs-tr-1",
+        title: "SS PVD Champagne Gold Toughened Glass Shower Cubicle",
+        image: "/images/prism/70e295cb-1-Fix-1-sliding.webp",
+        tag: "Popular",
+        specs: "Custom Laser Measurement Included",
+      },
+      {
+        id: "bathroom-designs-tr-2",
+        title: "1-Fix 1-Openable Slim Frame Glass Shower Enclosure",
+        image: "/images/prism/c64e956f-1-Fix-1-openable-1.webp",
+        tag: "Popular",
+        specs: "Custom Laser Measurement Included",
+      },
+      {
+        id: "bathroom-designs-tr-3",
+        title: "Corner L-Shape PVD Black Shower Partition",
+        image: "/images/prism/6ddc41ec-swift-Sliding-Folding-Shower.webp",
+        tag: "Popular",
+        specs: "Custom Laser Measurement Included",
+      },
+    ],
+    filterCategories: ["All", "Shower Cubicle", "LED Mirror", "SS PVD Hardware"],
+    designs: [
+      {
+        id: "bathroom-designs-1",
+        title: "SS PVD Champagne Gold Toughened Glass Shower Cubicle",
+        image: "/images/prism/70e295cb-1-Fix-1-sliding.webp",
+        size: "12x14 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "Shower Cubicle",
+      },
+      {
+        id: "bathroom-designs-2",
+        title: "1-Fix 1-Openable Slim Frame Glass Shower Enclosure",
+        image: "/images/prism/c64e956f-1-Fix-1-openable-1.webp",
+        size: "13x15 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "LED Mirror",
+      },
+      {
+        id: "bathroom-designs-3",
+        title: "Corner L-Shape PVD Black Shower Partition",
+        image: "/images/prism/6ddc41ec-swift-Sliding-Folding-Shower.webp",
+        size: "14x16 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "SS PVD Hardware",
+      },
+      {
+        id: "bathroom-designs-4",
+        title: "Frameless Toughened Glass Sliding Shower System",
+        image: "/images/prism/ff2667fc-1-fix-1-slide.webp",
+        size: "15x17 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "Shower Cubicle",
+      },
+      {
+        id: "bathroom-designs-5",
+        title: "Laser-Etched Backlit Smart LED Vanity Mirror",
+        image: "/images/prism/dd3cc704-92-2.png",
+        size: "16x18 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "LED Mirror",
+      },
+      {
+        id: "bathroom-designs-6",
+        title: "Warm & Cool Dual-CCT Anti-Fog LED Bathroom Mirror",
+        image: "/images/prism/d2649a65-91-2.png",
+        size: "17x19 ft",
+        specs: "Factory-Calibrated Finish • 10-Year Warranty",
+        category: "SS PVD Hardware",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do you provide free on-site laser measurement in Hyderabad?",
+        answer: "Yes, our SkyTech Aluminium engineering team provides complimentary laser surveys across Hyderabad and Hayathnagar.",
+      },
+      {
+        question: "What warranty is included?",
+        answer: "Every installation includes up to a 10-year structural and hardware warranty.",
+      },
+    ],
+  },
 };
 
 // Aliases mapping so every single link from the Header and navigation works seamlessly!
@@ -1007,7 +1400,7 @@ const SLUG_ALIASES: Record<string, string> = {
   "aluminium-mosquito-sliding-doors": "aluminium-windows",
 
   // Glass Partitions & Bathrooms
-  "bathroom-designs": "12mm-glass-partitions",
+  "bathroom-designs": "bathroom-designs",
   "12mm-glass-partitions": "12mm-glass-partitions",
   "glass-doors-office": "12mm-glass-partitions",
   "office-aluminium-partitions": "12mm-glass-partitions",
@@ -1016,13 +1409,14 @@ const SLUG_ALIASES: Record<string, string> = {
 
   // Interior Designing
   "interior-designing": "interior-designing",
-  "master-bedroom-designs": "interior-designing",
-  "living-room-designs": "interior-designing",
-  "tv-unit-designs": "interior-designing",
-  "false-ceiling-designs": "interior-designing",
-  "kids-bedroom-designs": "interior-designing",
-  "guest-bedroom-designs": "interior-designing",
-  "dining-room-designs": "interior-designing",
+  "study-room-designs": "study-room-designs",
+  "master-bedroom-designs": "master-bedroom-designs",
+  "living-room-designs": "living-room-designs",
+  "tv-unit-designs": "living-room-designs",
+  "false-ceiling-designs": "living-room-designs",
+  "kids-bedroom-designs": "kids-bedroom-designs",
+  "guest-bedroom-designs": "master-bedroom-designs",
+  "dining-room-designs": "living-room-designs",
   "foyer-designs": "interior-designing",
   "full-home-interiors": "interior-designing",
   "architectural-designing": "interior-designing",

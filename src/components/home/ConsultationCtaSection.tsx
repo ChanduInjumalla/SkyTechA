@@ -34,23 +34,23 @@ export default function ConsultationCtaSection() {
                 variant="primary"
                 size="lg"
                 href={`https://wa.me/91${BUSINESS_INFO.mobile}?text=${encodeURIComponent(
-                  "Hello Yousuf Shaik, I would like to book a free site consultation and estimate for my project in Hyderabad."
+                  "Hello SkyTech Aluminium, I would like to book a free site consultation and estimate for my project in Hyderabad."
                 )}`}
                 isExternal
                 icon={<MessageSquare className="w-5 h-5 text-white" />}
                 className="w-full sm:w-auto bg-[#25D366] hover:bg-[#20BA5A] text-white font-bold px-8 py-4 rounded-full text-sm shadow-xl"
               >
-                Chat with Yousuf Shaik
+                Chat on WhatsApp
               </Button>
 
               <Button
                 variant="secondary"
                 size="lg"
-                href={CONTACT_LINKS.phoneBusiness}
+                href={CONTACT_LINKS.phoneOwner}
                 icon={<Phone className="w-4 h-4 text-[#E23744]" />}
                 className="w-full sm:w-auto bg-white hover:bg-gray-100 text-[#1F1F1F] font-bold px-8 py-4 rounded-full text-sm shadow-lg"
               >
-                Call {BUSINESS_INFO.businessPhone}
+                Office Direct: {BUSINESS_INFO.businessPhone}
               </Button>
             </div>
 

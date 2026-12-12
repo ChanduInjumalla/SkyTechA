@@ -83,11 +83,11 @@ export default function HayathnagarHubPage() {
               <span>Open in Google Maps</span>
             </a>
             <a
-              href="tel:9494600741"
+              href="tel:+917396991224"
               className="px-6 py-3 bg-gray-100 hover:bg-gray-200 text-gray-800 text-sm font-semibold rounded-full transition-colors flex items-center gap-2"
             >
               <Phone className="w-4 h-4" />
-              <span>Call Facility: 9494600741</span>
+              <span>Office Direct: 9494600741</span>
             </a>
           </div>
         </div>
